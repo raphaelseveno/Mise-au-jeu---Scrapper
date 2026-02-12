@@ -1,0 +1,180 @@
+{
+  "api": {
+    "base_url": "https://content.mojp-sgdigital-jel.com",
+    "endpoints": {
+      "time_band_events": "/content-service/api/v1/q/time-band-event-list",
+      "drilldown_tree": "/content-service/api/v1/q/drilldown-tree"
+    },
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "Accept": "application/json, text/plain, */*",
+      "Accept-Language": "en-US,en;q=0.9,fr;q=0.8",
+      "Referer": "https://miseojeuplus.espacejeux.com/",
+      "Origin": "https://miseojeuplus.espacejeux.com"
+    },
+    "request_params": {
+      "maxMarkets": "10",
+      "marketSortsIncluded": "--,CS,DC,DN,HH,HL,MH,MR,WH",
+      "marketGroupTypesIncluded": "CUSTOM_GROUP,MATCH_WINNER_POINT_HANDICAP,MONEYLINE,ROLLING_SPREAD,ROLLING_TOTAL,STATIC_SPREAD,STATIC_TOTAL",
+      "allowedEventSorts": "MTCH",
+      "includeChildMarkets": "true",
+      "prioritisePrimaryMarkets": "true",
+      "includeCommentary": "true",
+      "includeMedia": "true",
+      "maxTotalItems": "60",
+      "maxEventsPerCompetition": "7",
+      "maxCompetitionsPerSportPerBand": "3",
+      "maxEventsForNextToGo": "5",
+      "startTimeOffsetForNextToGo": "600",
+      "lang": "en-CA",
+      "channel": "M"
+    }
+  },
+  "sports": {
+    "hockey": {
+      "name": "Ice Hockey",
+      "node_id": "8",
+      "enabled": true,
+      "display_name": "Hockey",
+      "description": "NHL, AHL, and international hockey",
+      "competitions": {
+        "nhl": {
+          "name": "NHL",
+          "node_id": "574"
+        },
+        "international": {
+          "name": "International",
+          "node_id": "1522"
+        }
+      }
+    },
+    "soccer": {
+      "name": "Soccer",
+      "node_id": "11",
+      "enabled": true,
+      "display_name": "Soccer",
+      "description": "International soccer and football leagues",
+      "competitions": {
+        "mls": {
+          "name": "MLS",
+          "node_id": "599"
+        },
+        "world": {
+          "name": "International",
+          "node_id": "611"
+        }
+      }
+    },
+    "basketball": {
+      "name": "Basketball",
+      "node_id": "5",
+      "enabled": true,
+      "display_name": "Basketball",
+      "description": "NBA, WNBA, and international basketball",
+      "competitions": {
+        "nba": {
+          "name": "NBA",
+          "node_id": "584"
+        },
+        "wnba": {
+          "name": "WNBA",
+          "node_id": "25354"
+        }
+      }
+    },
+    "baseball": {
+      "name": "Baseball",
+      "node_id": "4",
+      "enabled": true,
+      "display_name": "Baseball",
+      "description": "MLB and international baseball",
+      "competitions": {
+        "mlb": {
+          "name": "MLB",
+          "node_id": "597"
+        }
+      }
+    },
+    "football": {
+      "name": "American Football",
+      "node_id": "3",
+      "enabled": true,
+      "display_name": "Football",
+      "description": "NFL and NCAA Football",
+      "competitions": {
+        "nfl": {
+          "name": "NFL",
+          "node_id": "55"
+        },
+        "ncaa": {
+          "name": "NCAA Football",
+          "node_id": "58"
+        }
+      }
+    },
+    "tennis": {
+      "name": "Tennis",
+      "node_id": "12",
+      "enabled": false,
+      "display_name": "Tennis",
+      "description": "ATP, WTA, and Grand Slam tennis",
+      "competitions": {
+        "atp": {
+          "name": "ATP Tour",
+          "node_id": "896"
+        },
+        "wta": {
+          "name": "WTA Tour",
+          "node_id": "47"
+        },
+        "grand_slam": {
+          "name": "Grand Slam",
+          "node_id": "938"
+        }
+      }
+    },
+    "mma": {
+      "name": "Mixed Martial Arts",
+      "node_id": "9",
+      "enabled": false,
+      "display_name": "MMA",
+      "description": "UFC and other MMA promotions",
+      "competitions": {
+        "all": {
+          "name": "All MMA",
+          "node_id": "32"
+        }
+      }
+    },
+    "golf": {
+      "name": "Golf",
+      "node_id": "7",
+      "enabled": false,
+      "display_name": "Golf",
+      "description": "PGA Tour and other golf tours",
+      "competitions": {
+        "pga": {
+          "name": "PGA Tour",
+          "node_id": "23"
+        },
+        "liv": {
+          "name": "LIV Golf",
+          "node_id": "23585"
+        }
+      }
+    }
+  },
+  "scraping": {
+    "ssl_verify": false,
+    "timeout": 30,
+    "max_retries": 3,
+    "retry_delay": 2,
+    "rate_limit_delay": 1
+  },
+  "backup": {
+    "enabled": true,
+    "format": "json",
+    "compress_old_backups": false,
+    "max_backups_per_sport": 100
+  }
+}
