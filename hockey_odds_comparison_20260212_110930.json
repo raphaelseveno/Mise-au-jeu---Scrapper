@@ -1,0 +1,1286 @@
+{
+  "new_events": [
+    {
+      "id": "1123559",
+      "name": "IF Frisk/Asker at Stavanger Oilers",
+      "start_time": "2026-02-12 17:00",
+      "competition": "Unknown",
+      "markets": 4
+    },
+    {
+      "id": "1098834",
+      "name": "Czechia at Switzerland",
+      "start_time": "2026-02-15 11:10",
+      "competition": "Unknown",
+      "markets": 3
+    },
+    {
+      "id": "1108000",
+      "name": "Providence Bruins at Bridgeport Sound Tigers",
+      "start_time": "2026-02-14 22:00",
+      "competition": "Unknown",
+      "markets": 4
+    },
+    {
+      "id": "1108002",
+      "name": "Rochester Americans at Utica Comets",
+      "start_time": "2026-02-14 23:00",
+      "competition": "Unknown",
+      "markets": 4
+    },
+    {
+      "id": "1098836",
+      "name": "Latvia at Denmark",
+      "start_time": "2026-02-15 18:10",
+      "competition": "Unknown",
+      "markets": 3
+    },
+    {
+      "id": "1123296",
+      "name": "Hermes at KeuPa HT",
+      "start_time": "2026-02-12 16:00",
+      "competition": "Unknown",
+      "markets": 5
+    },
+    {
+      "id": "1108006",
+      "name": "Syracuse Crunch at Wilkes-Barre/Scranton Penguins",
+      "start_time": "2026-02-14 23:05",
+      "competition": "Unknown",
+      "markets": 3
+    },
+    {
+      "id": "1122620",
+      "name": "Colorado Eagles at Chicago Wolves",
+      "start_time": "2026-02-15 01:00",
+      "competition": "Unknown",
+      "markets": 4
+    },
+    {
+      "id": "1124512",
+      "name": "Stjernen Hockey at Storhamar Hockey",
+      "start_time": "2026-02-12 17:30",
+      "competition": "Unknown",
+      "markets": 4
+    },
+    {
+      "id": "1123558",
+      "name": "Lorenskog IK at Narvik Ishockeyklubb",
+      "start_time": "2026-02-12 17:30",
+      "competition": "Unknown",
+      "markets": 4
+    },
+    {
+      "id": "1098833",
+      "name": "Denmark at USA",
+      "start_time": "2026-02-14 20:10",
+      "competition": "Unknown",
+      "markets": 2
+    },
+    {
+      "id": "1098840",
+      "name": "France at Canada",
+      "start_time": "2026-02-15 15:40",
+      "competition": "Unknown",
+      "markets": 1
+    },
+    {
+      "id": "1108005",
+      "name": "Cleveland Monsters at Lehigh Valley Phantoms",
+      "start_time": "2026-02-15 00:05",
+      "competition": "Unknown",
+      "markets": 4
+    },
+    {
+      "id": "1123509",
+      "name": "Nidaros Hockey at Valerenga IF",
+      "start_time": "2026-02-12 17:30",
+      "competition": "Unknown",
+      "markets": 1
+    },
+    {
+      "id": "1123508",
+      "name": "Lillehammer IK at IHK Sparta Sarpsborg",
+      "start_time": "2026-02-12 17:30",
+      "competition": "Unknown",
+      "markets": 4
+    }
+  ],
+  "removed_events": [
+    {
+      "id": "1098397",
+      "name": "France at Switzerland",
+      "start_time": "2026-02-12 11:10",
+      "competition": "Unknown"
+    },
+    {
+      "id": "1123128",
+      "name": "Canada (W) at Finland (W)",
+      "start_time": "2026-02-12 13:30",
+      "competition": "Unknown"
+    }
+  ],
+  "odds_changes": [
+    {
+      "event": "HC Slavia Prague at Vhk Vsetin",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "HC Slavia Prague",
+      "old_decimal": 3.65,
+      "new_decimal": 3.5,
+      "change_pct": -4.109589041095888,
+      "old_american": "+265",
+      "new_american": "+250"
+    },
+    {
+      "event": "USA at Latvia",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "USA",
+      "old_decimal": 1.06,
+      "new_decimal": 1.05,
+      "change_pct": -0.9433962264150951,
+      "old_american": "-1666",
+      "new_american": "-1999"
+    },
+    {
+      "event": "USA at Latvia",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Draw",
+      "old_decimal": 11.0,
+      "new_decimal": 12.0,
+      "change_pct": 9.090909090909092,
+      "old_american": "+1000",
+      "new_american": "+1100"
+    },
+    {
+      "event": "USA at Latvia",
+      "market": "Total Goals Over/Under 5.5",
+      "selection": "Under",
+      "old_decimal": 2.7,
+      "new_decimal": 2.6,
+      "change_pct": -3.703703703703707,
+      "old_american": "+170",
+      "new_american": "+160"
+    },
+    {
+      "event": "USA at Latvia",
+      "market": "Total Goals Over/Under 5.5",
+      "selection": "Over",
+      "old_decimal": 1.4,
+      "new_decimal": 1.43,
+      "change_pct": 2.142857142857145,
+      "old_american": "-250",
+      "new_american": "-232"
+    },
+    {
+      "event": "USA at Latvia",
+      "market": "1st Period Total Goals Over/Under 1.5",
+      "selection": "Under",
+      "old_decimal": 2.4,
+      "new_decimal": 2.35,
+      "change_pct": -2.083333333333326,
+      "old_american": "+140",
+      "new_american": "+135"
+    },
+    {
+      "event": "USA at Latvia",
+      "market": "1st Period Total Goals Over/Under 1.5",
+      "selection": "Over",
+      "old_decimal": 1.51,
+      "new_decimal": 1.53,
+      "change_pct": 1.3245033112582794,
+      "old_american": "-196",
+      "new_american": "-188"
+    },
+    {
+      "event": "Hershey Bears at Laval Rocket",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Hershey Bears",
+      "old_decimal": 2.8,
+      "new_decimal": 2.9,
+      "change_pct": 3.5714285714285747,
+      "old_american": "+179",
+      "new_american": "+190"
+    },
+    {
+      "event": "Hershey Bears at Laval Rocket",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Laval Rocket",
+      "old_decimal": 2.05,
+      "new_decimal": 2.0,
+      "change_pct": -2.439024390243894,
+      "old_american": "+104",
+      "new_american": "+100"
+    },
+    {
+      "event": "Hershey Bears at Laval Rocket",
+      "market": "1st Period Winner 3 Way",
+      "selection": "Laval Rocket",
+      "old_decimal": 2.6,
+      "new_decimal": 2.5,
+      "change_pct": -3.8461538461538494,
+      "old_american": "+160",
+      "new_american": "+150"
+    },
+    {
+      "event": "Hershey Bears at Laval Rocket",
+      "market": "Winner 2 Way",
+      "selection": "Hershey Bears",
+      "old_decimal": 2.15,
+      "new_decimal": 2.2,
+      "change_pct": 2.32558139534885,
+      "old_american": "+114",
+      "new_american": "+120"
+    },
+    {
+      "event": "Hershey Bears at Laval Rocket",
+      "market": "Winner 2 Way",
+      "selection": "Laval Rocket",
+      "old_decimal": 1.74,
+      "new_decimal": 1.72,
+      "change_pct": -1.1494252873563229,
+      "old_american": "-135",
+      "new_american": "-138"
+    },
+    {
+      "event": "Tabor at HC Frydek Mistek",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "HC Frydek Mistek",
+      "old_decimal": 2.05,
+      "new_decimal": 2.0,
+      "change_pct": -2.439024390243894,
+      "old_american": "+104",
+      "new_american": "+100"
+    },
+    {
+      "event": "Tabor at HC Frydek Mistek",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Tabor",
+      "old_decimal": 2.75,
+      "new_decimal": 2.8,
+      "change_pct": 1.818181818181812,
+      "old_american": "+175",
+      "new_american": "+179"
+    },
+    {
+      "event": "Tabor at HC Frydek Mistek",
+      "market": "Winner 2 Way",
+      "selection": "HC Frydek Mistek",
+      "old_decimal": 1.63,
+      "new_decimal": 1.61,
+      "change_pct": -1.2269938650306624,
+      "old_american": "-158",
+      "new_american": "-163"
+    },
+    {
+      "event": "Tabor at HC Frydek Mistek",
+      "market": "Winner 2 Way",
+      "selection": "Tabor",
+      "old_decimal": 2.05,
+      "new_decimal": 2.1,
+      "change_pct": 2.4390243902439157,
+      "old_american": "+104",
+      "new_american": "+110"
+    },
+    {
+      "event": "SK Horacka Slavia Trebic at HC Zubr Prerov",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "HC Zubr Prerov",
+      "old_decimal": 2.6,
+      "new_decimal": 2.5,
+      "change_pct": -3.8461538461538494,
+      "old_american": "+160",
+      "new_american": "+150"
+    },
+    {
+      "event": "SK Horacka Slavia Trebic at HC Zubr Prerov",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "SK Horacka Slavia Trebic",
+      "old_decimal": 2.2,
+      "new_decimal": 2.25,
+      "change_pct": 2.2727272727272645,
+      "old_american": "+120",
+      "new_american": "+125"
+    },
+    {
+      "event": "SK Horacka Slavia Trebic at HC Zubr Prerov",
+      "market": "Winner 2 Way",
+      "selection": "HC Zubr Prerov",
+      "old_decimal": 1.93,
+      "new_decimal": 1.91,
+      "change_pct": -1.0362694300518145,
+      "old_american": "-107",
+      "new_american": "-109"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Slovakia",
+      "old_decimal": 1.08,
+      "new_decimal": 1.14,
+      "change_pct": 5.555555555555539,
+      "old_american": "-1249",
+      "new_american": "-714"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Draw",
+      "old_decimal": 10.0,
+      "new_decimal": 8.0,
+      "change_pct": -20.0,
+      "old_american": "+900",
+      "new_american": "+700"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Italy",
+      "old_decimal": 16.0,
+      "new_decimal": 12.0,
+      "change_pct": -25.0,
+      "old_american": "+1500",
+      "new_american": "+1100"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Total Goals Over/Under 5.5",
+      "selection": "Under",
+      "old_decimal": 2.25,
+      "new_decimal": 2.05,
+      "change_pct": -8.888888888888896,
+      "old_american": "+125",
+      "new_american": "+104"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Total Goals Over/Under 5.5",
+      "selection": "Over",
+      "old_decimal": 1.65,
+      "new_decimal": 1.77,
+      "change_pct": 7.27272727272728,
+      "old_american": "-153",
+      "new_american": "-129"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Spread 2.5",
+      "selection": "Slovakia",
+      "old_decimal": 1.33,
+      "new_decimal": 1.47,
+      "change_pct": 10.526315789473676,
+      "old_american": "-303",
+      "new_american": "-212"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Spread 2.5",
+      "selection": "Italy",
+      "old_decimal": 2.9,
+      "new_decimal": 2.45,
+      "change_pct": -15.517241379310336,
+      "old_american": "+190",
+      "new_american": "+145"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Total Goals Over/Under 6.5",
+      "selection": "Under",
+      "old_decimal": 1.61,
+      "new_decimal": 1.54,
+      "change_pct": -4.347826086956525,
+      "old_american": "-163",
+      "new_american": "-185"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Total Goals Over/Under 6.5",
+      "selection": "Over",
+      "old_decimal": 2.2,
+      "new_decimal": 2.3,
+      "change_pct": 4.545454545454529,
+      "old_american": "+120",
+      "new_american": "+129"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Total Goals Over/Under 4.5",
+      "selection": "Under",
+      "old_decimal": 3.65,
+      "new_decimal": 3.25,
+      "change_pct": -10.958904109589039,
+      "old_american": "+265",
+      "new_american": "+225"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Total Goals Over/Under 4.5",
+      "selection": "Over",
+      "old_decimal": 1.25,
+      "new_decimal": 1.31,
+      "change_pct": 4.800000000000004,
+      "old_american": "-400",
+      "new_american": "-322"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Winner 2 Way",
+      "selection": "Slovakia",
+      "old_decimal": 1.03,
+      "new_decimal": 1.06,
+      "change_pct": 2.9126213592233037,
+      "old_american": "-3333",
+      "new_american": "-1666"
+    },
+    {
+      "event": "Slovakia at Italy",
+      "market": "Winner 2 Way",
+      "selection": "Italy",
+      "old_decimal": 12.0,
+      "new_decimal": 9.5,
+      "change_pct": -20.833333333333336,
+      "old_american": "+1100",
+      "new_american": "+850"
+    },
+    {
+      "event": "HC Dukla Jihlava at SC Kolin",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "SC Kolin",
+      "old_decimal": 2.25,
+      "new_decimal": 2.3,
+      "change_pct": 2.2222222222222143,
+      "old_american": "+125",
+      "new_american": "+129"
+    },
+    {
+      "event": "HC Dukla Jihlava at SC Kolin",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "HC Dukla Jihlava",
+      "old_decimal": 2.5,
+      "new_decimal": 2.45,
+      "change_pct": -1.9999999999999927,
+      "old_american": "+150",
+      "new_american": "+145"
+    },
+    {
+      "event": "HC Dukla Jihlava at SC Kolin",
+      "market": "Double Chance",
+      "selection": "SC Kolin or Draw",
+      "old_decimal": 1.43,
+      "new_decimal": 1.44,
+      "change_pct": 0.6993006993007,
+      "old_american": "-232",
+      "new_american": "-227"
+    },
+    {
+      "event": "HC Dukla Jihlava at SC Kolin",
+      "market": "Double Chance",
+      "selection": "Draw or HC Dukla Jihlava",
+      "old_decimal": 1.53,
+      "new_decimal": 1.49,
+      "change_pct": -2.6143790849673225,
+      "old_american": "-188",
+      "new_american": "-204"
+    },
+    {
+      "event": "HC Dukla Jihlava at SC Kolin",
+      "market": "Winner 2 Way",
+      "selection": "SC Kolin",
+      "old_decimal": 1.73,
+      "new_decimal": 1.78,
+      "change_pct": 2.890173410404627,
+      "old_american": "-136",
+      "new_american": "-128"
+    },
+    {
+      "event": "HC Dukla Jihlava at SC Kolin",
+      "market": "Winner 2 Way",
+      "selection": "HC Dukla Jihlava",
+      "old_decimal": 1.91,
+      "new_decimal": 1.87,
+      "change_pct": -2.0942408376963253,
+      "old_american": "-109",
+      "new_american": "-114"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Draw",
+      "old_decimal": 6.0,
+      "new_decimal": 4.75,
+      "change_pct": -20.833333333333336,
+      "old_american": "+500",
+      "new_american": "+375"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Czechia",
+      "old_decimal": 6.75,
+      "new_decimal": 6.25,
+      "change_pct": -7.4074074074074066,
+      "old_american": "+575",
+      "new_american": "+525"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Canada",
+      "old_decimal": 1.29,
+      "new_decimal": 1.38,
+      "change_pct": 6.9767441860465,
+      "old_american": "-344",
+      "new_american": "-263"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Total Goals Over/Under 5.5",
+      "selection": "Under",
+      "old_decimal": 2.3,
+      "new_decimal": 1.29,
+      "change_pct": -43.91304347826087,
+      "old_american": "+129",
+      "new_american": "-344"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Total Goals Over/Under 5.5",
+      "selection": "Over",
+      "old_decimal": 1.56,
+      "new_decimal": 3.15,
+      "change_pct": 101.92307692307692,
+      "old_american": "-178",
+      "new_american": "+215"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Double Chance",
+      "selection": "Czechia or Draw",
+      "old_decimal": 3.5,
+      "new_decimal": 2.75,
+      "change_pct": -21.428571428571427,
+      "old_american": "+250",
+      "new_american": "+175"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Double Chance",
+      "selection": "Czechia or Canada",
+      "old_decimal": 1.1,
+      "new_decimal": 1.12,
+      "change_pct": 1.8181818181818195,
+      "old_american": "-999",
+      "new_american": "-833"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Total Goals Over/Under 4.5",
+      "selection": "Under",
+      "old_decimal": 3.85,
+      "new_decimal": 1.87,
+      "change_pct": -51.42857142857142,
+      "old_american": "+285",
+      "new_american": "-114"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Total Goals Over/Under 4.5",
+      "selection": "Over",
+      "old_decimal": 1.22,
+      "new_decimal": 1.8,
+      "change_pct": 47.54098360655738,
+      "old_american": "-454",
+      "new_american": "-125"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Spread 1.5",
+      "selection": "Canada",
+      "old_decimal": 1.4,
+      "new_decimal": 1.67,
+      "change_pct": 19.28571428571429,
+      "old_american": "-250",
+      "new_american": "-149"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Spread 1.5",
+      "selection": "Czechia",
+      "old_decimal": 2.6,
+      "new_decimal": 2.05,
+      "change_pct": -21.153846153846164,
+      "old_american": "+160",
+      "new_american": "+104"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Winner 2 Way",
+      "selection": "Canada",
+      "old_decimal": 1.19,
+      "new_decimal": 1.16,
+      "change_pct": -2.521008403361347,
+      "old_american": "-526",
+      "new_american": "-625"
+    },
+    {
+      "event": "Canada at Czechia",
+      "market": "Winner 2 Way",
+      "selection": "Czechia",
+      "old_decimal": 5.25,
+      "new_decimal": 4.25,
+      "change_pct": -19.047619047619047,
+      "old_american": "+425",
+      "new_american": "+325"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Iowa Wild",
+      "old_decimal": 2.3,
+      "new_decimal": 2.25,
+      "change_pct": -2.173913043478253,
+      "old_american": "+129",
+      "new_american": "+125"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Springfield Thunderbirds",
+      "old_decimal": 2.4,
+      "new_decimal": 2.5,
+      "change_pct": 4.1666666666666705,
+      "old_american": "+140",
+      "new_american": "+150"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Draw",
+      "old_decimal": 4.0,
+      "new_decimal": 3.85,
+      "change_pct": -3.749999999999998,
+      "old_american": "+300",
+      "new_american": "+285"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "1st Period Winner 3 Way",
+      "selection": "Iowa Wild",
+      "old_decimal": 2.8,
+      "new_decimal": 2.7,
+      "change_pct": -3.5714285714285587,
+      "old_american": "+179",
+      "new_american": "+170"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Double Chance",
+      "selection": "Iowa Wild or Draw",
+      "old_decimal": 1.47,
+      "new_decimal": 1.43,
+      "change_pct": -2.721088435374152,
+      "old_american": "-212",
+      "new_american": "-232"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Double Chance",
+      "selection": "Draw or Springfield Thunderbirds",
+      "old_decimal": 1.51,
+      "new_decimal": 1.53,
+      "change_pct": 1.3245033112582794,
+      "old_american": "-196",
+      "new_american": "-188"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Double Chance",
+      "selection": "Iowa Wild or Springfield Thunderbirds",
+      "old_decimal": 1.16,
+      "new_decimal": 1.18,
+      "change_pct": 1.7241379310344844,
+      "old_american": "-625",
+      "new_american": "-555"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Winner 2 Way",
+      "selection": "Iowa Wild",
+      "old_decimal": 1.87,
+      "new_decimal": 1.8,
+      "change_pct": -3.7433155080213933,
+      "old_american": "-114",
+      "new_american": "-125"
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "market": "Winner 2 Way",
+      "selection": "Springfield Thunderbirds",
+      "old_decimal": 1.87,
+      "new_decimal": 1.95,
+      "change_pct": 4.278074866310152,
+      "old_american": "-114",
+      "new_american": "-105"
+    },
+    {
+      "event": "Jkh GKS Jastrzebie at KH GKS Katowice",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "KH GKS Katowice",
+      "old_decimal": 1.4,
+      "new_decimal": 1.43,
+      "change_pct": 2.142857142857145,
+      "old_american": "-250",
+      "new_american": "-232"
+    },
+    {
+      "event": "Jkh GKS Jastrzebie at KH GKS Katowice",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Jkh GKS Jastrzebie",
+      "old_decimal": 5.25,
+      "new_decimal": 5.0,
+      "change_pct": -4.761904761904762,
+      "old_american": "+425",
+      "new_american": "+400"
+    },
+    {
+      "event": "Jkh GKS Jastrzebie at KH GKS Katowice",
+      "market": "Winner 2 Way",
+      "selection": "KH GKS Katowice",
+      "old_decimal": 1.21,
+      "new_decimal": 1.22,
+      "change_pct": 0.8264462809917362,
+      "old_american": "-476",
+      "new_american": "-454"
+    },
+    {
+      "event": "Jkh GKS Jastrzebie at KH GKS Katowice",
+      "market": "Winner 2 Way",
+      "selection": "Jkh GKS Jastrzebie",
+      "old_decimal": 3.65,
+      "new_decimal": 3.5,
+      "change_pct": -4.109589041095888,
+      "old_american": "+265",
+      "new_american": "+250"
+    },
+    {
+      "event": "San Diego Gulls at Bakersfield Condors",
+      "market": "1st Period Winner 3 Way",
+      "selection": "Bakersfield Condors",
+      "old_decimal": 2.8,
+      "new_decimal": 2.75,
+      "change_pct": -1.7857142857142794,
+      "old_american": "+179",
+      "new_american": "+175"
+    },
+    {
+      "event": "San Diego Gulls at Bakersfield Condors",
+      "market": "Double Chance",
+      "selection": "Bakersfield Condors or San Diego Gulls",
+      "old_decimal": 1.16,
+      "new_decimal": 1.18,
+      "change_pct": 1.7241379310344844,
+      "old_american": "-625",
+      "new_american": "-555"
+    },
+    {
+      "event": "San Diego Gulls at Bakersfield Condors",
+      "market": "Winner 2 Way",
+      "selection": "San Diego Gulls",
+      "old_decimal": 1.87,
+      "new_decimal": 1.91,
+      "change_pct": 2.13903743315507,
+      "old_american": "-114",
+      "new_american": "-109"
+    },
+    {
+      "event": "San Diego Gulls at Bakersfield Condors",
+      "market": "Winner 2 Way",
+      "selection": "Bakersfield Condors",
+      "old_decimal": 1.87,
+      "new_decimal": 1.83,
+      "change_pct": -2.1390374331550817,
+      "old_american": "-114",
+      "new_american": "-120"
+    },
+    {
+      "event": "PSG Berani Zlin at HC Chomutov",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "HC Chomutov",
+      "old_decimal": 2.15,
+      "new_decimal": 2.2,
+      "change_pct": 2.32558139534885,
+      "old_american": "+114",
+      "new_american": "+120"
+    },
+    {
+      "event": "PSG Berani Zlin at HC Chomutov",
+      "market": "Double Chance",
+      "selection": "HC Chomutov or PSG Berani Zlin",
+      "old_decimal": 1.2,
+      "new_decimal": 1.18,
+      "change_pct": -1.6666666666666683,
+      "old_american": "-500",
+      "new_american": "-555"
+    },
+    {
+      "event": "Latvia at Germany",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Germany",
+      "old_decimal": 1.67,
+      "new_decimal": 1.71,
+      "change_pct": 2.3952095808383254,
+      "old_american": "-149",
+      "new_american": "-140"
+    },
+    {
+      "event": "Latvia at Germany",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Latvia",
+      "old_decimal": 4.0,
+      "new_decimal": 3.75,
+      "change_pct": -6.25,
+      "old_american": "+300",
+      "new_american": "+275"
+    },
+    {
+      "event": "Latvia at Germany",
+      "market": "Double Chance",
+      "selection": "Germany or Latvia",
+      "old_decimal": 1.22,
+      "new_decimal": 1.21,
+      "change_pct": -0.8196721311475417,
+      "old_american": "-454",
+      "new_american": "-476"
+    },
+    {
+      "event": "Latvia at Germany",
+      "market": "Double Chance",
+      "selection": "Germany or Draw",
+      "old_decimal": 1.23,
+      "new_decimal": 1.25,
+      "change_pct": 1.6260162601626031,
+      "old_american": "-434",
+      "new_american": "-400"
+    },
+    {
+      "event": "Latvia at Germany",
+      "market": "Winner 2 Way",
+      "selection": "Germany",
+      "old_decimal": 1.43,
+      "new_decimal": 1.44,
+      "change_pct": 0.6993006993007,
+      "old_american": "-232",
+      "new_american": "-227"
+    },
+    {
+      "event": "Sweden at Finland",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Finland",
+      "old_decimal": 3.5,
+      "new_decimal": 3.4,
+      "change_pct": -2.85714285714286,
+      "old_american": "+250",
+      "new_american": "+240"
+    },
+    {
+      "event": "Sweden at Finland",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Sweden",
+      "old_decimal": 1.77,
+      "new_decimal": 1.8,
+      "change_pct": 1.6949152542372896,
+      "old_american": "-129",
+      "new_american": "-125"
+    },
+    {
+      "event": "Sweden at Finland",
+      "market": "Double Chance",
+      "selection": "Finland or Draw",
+      "old_decimal": 1.95,
+      "new_decimal": 1.93,
+      "change_pct": -1.0256410256410264,
+      "old_american": "-105",
+      "new_american": "-107"
+    },
+    {
+      "event": "Sweden at Finland",
+      "market": "Winner 2 Way",
+      "selection": "Sweden",
+      "old_decimal": 1.5,
+      "new_decimal": 1.51,
+      "change_pct": 0.6666666666666672,
+      "old_american": "-200",
+      "new_american": "-196"
+    },
+    {
+      "event": "Czechia at France",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Draw",
+      "old_decimal": 11.0,
+      "new_decimal": 10.0,
+      "change_pct": -9.090909090909092,
+      "old_american": "+1000",
+      "new_american": "+900"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Coachella Valley Firebirds",
+      "old_decimal": 2.25,
+      "new_decimal": 2.1,
+      "change_pct": -6.6666666666666625,
+      "old_american": "+125",
+      "new_american": "+110"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Tucson Roadrunners",
+      "old_decimal": 2.45,
+      "new_decimal": 2.7,
+      "change_pct": 10.20408163265306,
+      "old_american": "+145",
+      "new_american": "+170"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "1st Period Winner 3 Way",
+      "selection": "Coachella Valley Firebirds",
+      "old_decimal": 2.7,
+      "new_decimal": 2.6,
+      "change_pct": -3.703703703703707,
+      "old_american": "+170",
+      "new_american": "+160"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "1st Period Winner 3 Way",
+      "selection": "Tucson Roadrunners",
+      "old_decimal": 2.9,
+      "new_decimal": 3.0,
+      "change_pct": 3.448275862068969,
+      "old_american": "+190",
+      "new_american": "+200"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "Double Chance",
+      "selection": "Coachella Valley Firebirds or Tucson Roadrunners",
+      "old_decimal": 1.16,
+      "new_decimal": 1.18,
+      "change_pct": 1.7241379310344844,
+      "old_american": "-625",
+      "new_american": "-555"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "Double Chance",
+      "selection": "Draw or Tucson Roadrunners",
+      "old_decimal": 1.54,
+      "new_decimal": 1.57,
+      "change_pct": 1.9480519480519498,
+      "old_american": "-185",
+      "new_american": "-175"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "Double Chance",
+      "selection": "Coachella Valley Firebirds or Draw",
+      "old_decimal": 1.44,
+      "new_decimal": 1.4,
+      "change_pct": -2.7777777777777803,
+      "old_american": "-227",
+      "new_american": "-250"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "Winner 2 Way",
+      "selection": "Coachella Valley Firebirds",
+      "old_decimal": 1.77,
+      "new_decimal": 1.71,
+      "change_pct": -3.3898305084745792,
+      "old_american": "-129",
+      "new_american": "-140"
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "market": "Winner 2 Way",
+      "selection": "Tucson Roadrunners",
+      "old_decimal": 1.98,
+      "new_decimal": 2.05,
+      "change_pct": 3.5353535353535275,
+      "old_american": "-102",
+      "new_american": "+104"
+    },
+    {
+      "event": "Denmark at Germany",
+      "market": "Spread -1.5",
+      "selection": "Germany",
+      "old_decimal": 1.91,
+      "new_decimal": 1.83,
+      "change_pct": -4.188481675392662,
+      "old_american": "-109",
+      "new_american": "-120"
+    },
+    {
+      "event": "Denmark at Germany",
+      "market": "Spread -1.5",
+      "selection": "Denmark",
+      "old_decimal": 1.78,
+      "new_decimal": 1.83,
+      "change_pct": 2.8089887640449462,
+      "old_american": "-128",
+      "new_american": "-120"
+    },
+    {
+      "event": "Denmark at Germany",
+      "market": "Total Goals Over/Under 5.5",
+      "selection": "Under",
+      "old_decimal": 1.73,
+      "new_decimal": 1.77,
+      "change_pct": 2.3121387283237014,
+      "old_american": "-136",
+      "new_american": "-129"
+    },
+    {
+      "event": "Denmark at Germany",
+      "market": "Total Goals Over/Under 6.5",
+      "selection": "Under",
+      "old_decimal": 1.43,
+      "new_decimal": 1.4,
+      "change_pct": -2.0979020979020997,
+      "old_american": "-232",
+      "new_american": "-250"
+    },
+    {
+      "event": "Denmark at Germany",
+      "market": "Total Goals Over/Under 4.5",
+      "selection": "Under",
+      "old_decimal": 2.75,
+      "new_decimal": 2.7,
+      "change_pct": -1.818181818181812,
+      "old_american": "+175",
+      "new_american": "+170"
+    },
+    {
+      "event": "Denmark at Germany",
+      "market": "Winner 2 Way",
+      "selection": "Denmark",
+      "old_decimal": 3.15,
+      "new_decimal": 3.25,
+      "change_pct": 3.174603174603177,
+      "old_american": "+215",
+      "new_american": "+225"
+    },
+    {
+      "event": "Calgary Wranglers at Manitoba Moose",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Manitoba Moose",
+      "old_decimal": 2.15,
+      "new_decimal": 2.1,
+      "change_pct": -2.3255813953488293,
+      "old_american": "+114",
+      "new_american": "+110"
+    },
+    {
+      "event": "Calgary Wranglers at Manitoba Moose",
+      "market": "Winner 3 Way (excluding OT and SO)",
+      "selection": "Calgary Wranglers",
+      "old_decimal": 2.6,
+      "new_decimal": 2.7,
+      "change_pct": 3.8461538461538494,
+      "old_american": "+160",
+      "new_american": "+170"
+    },
+    {
+      "event": "Calgary Wranglers at Manitoba Moose",
+      "market": "Double Chance",
+      "selection": "Draw or Calgary Wranglers",
+      "old_decimal": 1.59,
+      "new_decimal": 1.61,
+      "change_pct": 1.2578616352201268,
+      "old_american": "-169",
+      "new_american": "-163"
+    },
+    {
+      "event": "Calgary Wranglers at Manitoba Moose",
+      "market": "Double Chance",
+      "selection": "Manitoba Moose or Draw",
+      "old_decimal": 1.43,
+      "new_decimal": 1.38,
+      "change_pct": -3.4965034965034993,
+      "old_american": "-232",
+      "new_american": "-263"
+    },
+    {
+      "event": "Calgary Wranglers at Manitoba Moose",
+      "market": "Winner 2 Way",
+      "selection": "Manitoba Moose",
+      "old_decimal": 1.77,
+      "new_decimal": 1.69,
+      "change_pct": -4.51977401129944,
+      "old_american": "-129",
+      "new_american": "-144"
+    },
+    {
+      "event": "Calgary Wranglers at Manitoba Moose",
+      "market": "Winner 2 Way",
+      "selection": "Calgary Wranglers",
+      "old_decimal": 2.0,
+      "new_decimal": 2.1,
+      "change_pct": 5.000000000000004,
+      "old_american": "+100",
+      "new_american": "+110"
+    },
+    {
+      "event": "Texas Stars at Grand Rapids Griffins",
+      "market": "1st Period Winner 3 Way",
+      "selection": "Grand Rapids Griffins",
+      "old_decimal": 2.6,
+      "new_decimal": 2.5,
+      "change_pct": -3.8461538461538494,
+      "old_american": "+160",
+      "new_american": "+150"
+    }
+  ],
+  "market_changes": [
+    {
+      "event": "HC Slavia Prague at Vhk Vsetin",
+      "type": "added",
+      "markets": [
+        "Spread -1.5"
+      ]
+    },
+    {
+      "event": "USA at Latvia",
+      "type": "added",
+      "markets": [
+        "Double Chance"
+      ]
+    },
+    {
+      "event": "Tabor at HC Frydek Mistek",
+      "type": "added",
+      "markets": [
+        "Spread -1.5"
+      ]
+    },
+    {
+      "event": "SK Horacka Slavia Trebic at HC Zubr Prerov",
+      "type": "added",
+      "markets": [
+        "Spread 1.5"
+      ]
+    },
+    {
+      "event": "Slovakia at Italy",
+      "type": "added",
+      "markets": [
+        "1st Period Total Goals Over/Under 1.5",
+        "1st Period Winner 3 Way",
+        "Total Goals Over/Under 7.5",
+        "Double Chance"
+      ]
+    },
+    {
+      "event": "HC Dukla Jihlava at SC Kolin",
+      "type": "added",
+      "markets": [
+        "Spread -1.5"
+      ]
+    },
+    {
+      "event": "Canada at Czechia",
+      "type": "added",
+      "markets": [
+        "Spread -0.5",
+        "Spread 2.5",
+        "Total Goals Over/Under 3.5"
+      ]
+    },
+    {
+      "event": "Canada at Czechia",
+      "type": "removed",
+      "markets": [
+        "1st Period Total Goals Over/Under 1.5",
+        "1st Period Winner 3 Way",
+        "Total Goals Over/Under 7.5",
+        "Total Goals Over/Under 6.5"
+      ]
+    },
+    {
+      "event": "Springfield Thunderbirds at Iowa Wild",
+      "type": "added",
+      "markets": [
+        "Spread -2.5",
+        "Spread 1.5",
+        "Spread -1.5",
+        "Total Goals Over/Under 5.5"
+      ]
+    },
+    {
+      "event": "San Diego Gulls at Bakersfield Condors",
+      "type": "added",
+      "markets": [
+        "Spread -1.5"
+      ]
+    },
+    {
+      "event": "Sweden at Finland",
+      "type": "added",
+      "markets": [
+        "1st Period Total Goals Over/Under 1.5",
+        "1st Period Winner 3 Way",
+        "Spread 2.5"
+      ]
+    },
+    {
+      "event": "Sweden at Finland",
+      "type": "removed",
+      "markets": [
+        "Total Goals Over/Under 1.5",
+        "Total Goals Over/Under 8.5",
+        "Total Goals Over/Under 7.5",
+        "Total Goals Over/Under 9.5",
+        "Total Goals Over/Under 2.5",
+        "Total Goals Over/Under 3.5"
+      ]
+    },
+    {
+      "event": "Czechia at France",
+      "type": "added",
+      "markets": [
+        "1st Period Winner 3 Way",
+        "Total Goals Over/Under 5.5",
+        "Total Goals Over/Under 8.5",
+        "Total Goals Over/Under 7.5",
+        "Total Goals Over/Under 6.5",
+        "1st Period Total Goals Over/Under 1.5",
+        "Total Goals Over/Under 4.5"
+      ]
+    },
+    {
+      "event": "HC Stadion Litomerice at HC Rt Torax Poruba",
+      "type": "added",
+      "markets": [
+        "Spread -1.5"
+      ]
+    },
+    {
+      "event": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "type": "added",
+      "markets": [
+        "Spread -2.5",
+        "Spread -1.5",
+        "Spread 1.5",
+        "Total Goals Over/Under 5.5"
+      ]
+    },
+    {
+      "event": "HC Banik Sokolov at HC Dynamo Pardubice B",
+      "type": "added",
+      "markets": [
+        "Spread -1.5"
+      ]
+    }
+  ]
+}
