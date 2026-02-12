@@ -1,516 +1,364 @@
-# Espacejeux Real-Time Odds Scraper
+# Espacejeux Multi-Sport Odds Scraper
 
-A Python-based scraper for extracting real-time betting odds from the Espacejeux (Loto-Québec) sports betting platform. Supports both live and pre-match events with configurable polling intervals and automatic data storage.
+A comprehensive, modular Python scraper for extracting sports betting odds and events from the Espacejeux platform. Supports multiple sports with a clean, extensible architecture.
 
-## Features
+## 🏆 Supported Sports
 
-- **Automated endpoint discovery** using Playwright browser automation
-- **Real-time odds extraction** from API endpoints (not HTML scraping)
-- **Dual mode support**: Live (in-play) and pre-match events
-- **Async operations** using aiohttp for high performance
-- **Configurable polling** intervals (10-30 seconds recommended)
-- **Automatic data storage** as timestamped JSON files
-- **Comprehensive error handling** with retry logic and rate limiting
-- **Filtering capabilities** by sport, league, and odds range
-- **Statistics tracking** for monitoring scraper performance
-- **Multiple run modes**: continuous polling, single fetch, or endpoint testing
+- ✅ **Hockey** - NHL, AHL, and international hockey
+- ✅ **Soccer** - MLS and international soccer leagues
+- ✅ **Basketball** - NBA, WNBA, and international basketball
+- ✅ **Baseball** - MLB and international baseball
+- ⚪ **Football** - NFL, NCAA (configured, ready to use)
+- ⚪ **Tennis** - ATP, WTA, Grand Slam (disabled by default)
+- ⚪ **MMA** - UFC and other promotions (disabled by default)
+- ⚪ **Golf** - PGA Tour, LIV Golf (disabled by default)
 
-## Project Structure
+## 📋 Features
 
-```
-Scrapper V2/
-├── main.py                 # Main entry point with CLI
-├── scraper.py              # Core scraper logic
-├── poller.py               # Polling engine for continuous scraping
-├── utils.py                # Utility functions
-├── discover_endpoints.py   # Automated endpoint discovery (Playwright)
-├── test_endpoints.py       # Endpoint testing script
-├── config.json             # Configuration file
-├── requirements.txt        # Python dependencies
-├── .env.example            # Environment variables template
-├── DISCOVERY.md            # Guide for manual endpoint discovery
-├── README.md               # This file
-├── data/                   # Output directory
-│   ├── live/              # Live events data
-│   └── prematch/          # Pre-match events data
-└── logs/                   # Log files
-    └── scraper.log        # Application logs
-```
+- **Multi-Sport Support**: Scrape any configured sport with a single command
+- **Automatic Backups**: Timestamped backups with configurable retention
+- **Data Comparison**: Track odds changes between scraping runs
+- **Sport Discovery**: Utility to discover new sports from the API
+- **Modular Architecture**: Easy to extend with new sports
+- **Clean Output**: JSON, text reports, and formatted console display
+- **Batch Processing**: Scrape all enabled sports at once
 
-## Prerequisites
+## 🚀 Quick Start
 
-- Python 3.8 or higher
-- pip (Python package installer)
-- Internet connection
-- Browser with DevTools (for API endpoint discovery)
-
-## Installation
-
-### 1. Clone or Download
-
-If you have the project files, navigate to the directory:
+### Installation
 
 ```bash
+# Clone or navigate to the project directory
 cd "Scrapper V2"
-```
 
-### 2. Create Virtual Environment (Recommended)
-
-```bash
-# Create virtual environment
-python3 -m venv venv
-
-# Activate virtual environment
-# On macOS/Linux:
-source venv/bin/activate
-
-# On Windows:
-venv\Scripts\activate
-```
-
-### 3. Install Dependencies
-
-```bash
+# Install dependencies
 pip install -r requirements.txt
-
-# Install Playwright browsers (required for automated discovery)
-playwright install chromium
 ```
 
-## Configuration
-
-### Step 1: Discover API Endpoints
-
-You have two options for discovering API endpoints:
-
-#### Option A: Automated Discovery (Recommended)
-
-Use the automated Playwright script to discover endpoints:
+### Basic Usage
 
 ```bash
-# Run with visible browser (watch it work)
-python discover_endpoints.py
+# Scrape hockey odds
+python3 scrape_sports.py --sport hockey
 
-# Run in headless mode (faster, no GUI)
-python discover_endpoints.py --headless
+# Scrape soccer with backup
+python3 scrape_sports.py --sport soccer --backup
 
-# Automatically update config.json with discovered endpoints
-python discover_endpoints.py --headless --auto-update
+# Scrape all enabled sports
+python3 scrape_sports.py --all
+
+# List available sports
+python3 scrape_sports.py --list-sports
+
+# Quiet mode (minimal output)
+python3 scrape_sports.py --sport basketball --quiet --backup
 ```
 
-The script will:
-- Open the Espacejeux website
-- Navigate and interact with the page
-- Capture all API calls
-- Categorize endpoints (live, prematch, odds, etc.)
-- Save a detailed report to `endpoint_discovery_report.json`
-- Optionally auto-update your `config.json`
+### Compare Odds
 
-#### Option B: Manual Discovery
+```bash
+# Compare two hockey scraping runs
+python3 compare_odds.py data/hockey/backups/hockey_OLD.json data/hockey/current/hockey.json
 
-If automated discovery doesn't work:
+# Works with any sport
+python3 compare_odds.py soccer_old.json soccer_new.json
+```
 
-1. Read the detailed guide: **[DISCOVERY.md](DISCOVERY.md)**
-2. Open https://miseojeuplus.espacejeux.com/sports/en/ in your browser
-3. Open Developer Tools (F12)
-4. Go to the Network tab
-5. Navigate the site and look for API calls
-6. Document the endpoint URLs you find
+### Discover New Sports
 
-### Step 2: Update Configuration
+```bash
+# Find available sports from the API
+python3 discover_sports.py
+```
 
-Edit `config.json` and replace the `PLACEHOLDER` values with actual endpoint paths:
+## 📁 Project Structure
+
+```
+espacejeux-scraper/
+├── config/
+│   └── sports_config.json          # Sport configurations and API settings
+├── core/
+│   ├── scraper.py                  # Generic scraper for all sports
+│   ├── parser.py                   # Event/market/odds parsing
+│   ├── display.py                  # Formatted output
+│   └── comparator.py               # Odds comparison logic
+├── sports/
+│   ├── base_sport.py               # Abstract base class
+│   ├── hockey.py                   # Hockey-specific module
+│   ├── soccer.py                   # Soccer-specific module
+│   ├── basketball.py               # Basketball-specific module
+│   └── baseball.py                 # Baseball-specific module
+├── utils/
+│   ├── helpers.py                  # Utility functions
+│   └── backup.py                   # Backup management
+├── data/                           # Data storage
+│   ├── hockey/
+│   │   ├── current/                # Latest scrape
+│   │   └── backups/                # Timestamped backups
+│   ├── soccer/
+│   ├── basketball/
+│   └── baseball/
+├── scrape_sports.py                # Main CLI tool
+├── compare_odds.py                 # Comparison CLI
+├── discover_sports.py              # Discovery utility
+└── requirements.txt                # Python dependencies
+```
+
+## 🔧 Configuration
+
+### Enable/Disable Sports
+
+Edit `config/sports_config.json`:
 
 ```json
 {
-  "endpoints": {
-    "base_url": "https://miseojeuplus.espacejeux.com",
-    "live_events": "/api/v1/live/events",          // Replace with real path
-    "prematch_events": "/api/v1/prematch/events",  // Replace with real path
-    "event_details": "/api/v1/event/{event_id}",   // Replace with real path
-    "odds_by_event": "/api/v1/odds/{event_id}",    // Replace with real path
-    "sports_list": "/api/v1/sports"                // Replace with real path
-  }
-}
-```
-
-### Step 3: Adjust Settings (Optional)
-
-Customize other settings in `config.json`:
-
-- **Polling intervals**: Adjust `live_interval_seconds` and `prematch_interval_seconds`
-- **Data storage**: Configure output directory and file retention
-- **Filters**: Add sport or league filters
-- **Logging**: Set log level and rotation
-
-## Usage
-
-### Test Endpoints First
-
-Before running the scraper, test that your discovered endpoints work:
-
-```bash
-python test_endpoints.py
-```
-
-This will:
-- Test each configured endpoint
-- Show response structure and data
-- Validate that endpoints are accessible
-- Help debug configuration issues
-
-### Run Modes
-
-#### 1. Continuous Polling (Default)
-
-Continuously fetch odds at configured intervals:
-
-```bash
-python main.py --mode poll
-```
-
-This will run indefinitely until stopped (Ctrl+C).
-
-#### 2. Single Fetch
-
-Fetch data once and exit:
-
-```bash
-# Fetch both live and pre-match
-python main.py --mode once --type both
-
-# Fetch only live events
-python main.py --mode once --type live
-
-# Fetch only pre-match events
-python main.py --mode once --type prematch
-```
-
-#### 3. Test Mode
-
-Test all endpoints and show detailed results:
-
-```bash
-python main.py --mode test
-```
-
-### Advanced Options
-
-```bash
-# Override polling intervals
-python main.py --mode poll --live-interval 10 --prematch-interval 20
-
-# Use custom config file
-python main.py --config my_config.json
-
-# Change log level
-python main.py --log-level DEBUG
-
-# Fetch once without saving (for testing)
-python main.py --mode once --type live --no-save
-
-# Show statistics on exit
-python main.py --mode once --type both --stats
-```
-
-### Running in Background
-
-To run the scraper continuously in the background:
-
-**On macOS/Linux:**
-
-```bash
-# Using nohup
-nohup python main.py --mode poll > output.log 2>&1 &
-
-# Using screen
-screen -S odds_scraper
-python main.py --mode poll
-# Press Ctrl+A then D to detach
-# Reconnect with: screen -r odds_scraper
-
-# Using tmux
-tmux new -s odds_scraper
-python main.py --mode poll
-# Press Ctrl+B then D to detach
-# Reconnect with: tmux attach -t odds_scraper
-```
-
-**On Windows:**
-
-```powershell
-# Run as background job
-Start-Process python -ArgumentList "main.py", "--mode", "poll" -NoNewWindow
-```
-
-## Output Data
-
-### File Structure
-
-Data is saved as timestamped JSON files:
-
-```
-data/
-├── live/
-│   ├── 20260210_143052_live.json
-│   ├── 20260210_143107_live.json
-│   └── ...
-└── prematch/
-    ├── 20260210_143052_prematch.json
-    ├── 20260210_143122_prematch.json
-    └── ...
-```
-
-### JSON Format
-
-Each file contains:
-
-```json
-{
-  "metadata": {
-    "timestamp": "2026-02-10T14:30:52.123456",
-    "data_type": "live",
-    "event_count": 15,
-    "scraper_version": "1.0.0",
-    "source": "Espacejeux"
-  },
-  "events": [
-    {
-      // Event data structure depends on API response
-      // This will contain odds, teams, scores, etc.
+  "sports": {
+    "tennis": {
+      "enabled": true,  // Change to true to enable
+      "node_id": "12",
+      ...
     }
-  ]
-}
-```
-
-## Monitoring
-
-### Logs
-
-Check logs for scraper activity:
-
-```bash
-# View latest logs
-tail -f logs/scraper.log
-
-# View logs with filtering
-grep "ERROR" logs/scraper.log
-grep "SUCCESS" logs/scraper.log
-```
-
-### Statistics
-
-The scraper tracks various metrics:
-
-- Total requests made
-- Successful vs failed requests
-- Rate limiting incidents
-- Events fetched per poll
-- Success rate
-
-View statistics:
-
-```bash
-python main.py --mode once --type both --stats
-```
-
-## Troubleshooting
-
-### Common Issues
-
-#### 1. "Configuration file not found"
-
-**Solution**: Ensure `config.json` exists in the same directory as `main.py`
-
-#### 2. "PLACEHOLDER values in config"
-
-**Solution**: Follow [DISCOVERY.md](DISCOVERY.md) to find real API endpoints
-
-#### 3. "No data received" or "HTTP 404"
-
-**Possible causes**:
-- Incorrect endpoint URLs
-- API structure changed
-- Missing required parameters
-
-**Solution**:
-- Re-run endpoint discovery process
-- Check browser DevTools for current API calls
-- Run `python test_endpoints.py` to diagnose
-
-#### 4. "HTTP 429 - Rate Limited"
-
-**Solution**:
-- Increase polling intervals in config.json
-- Add longer delays between requests
-- Check if you're making too many concurrent requests
-
-#### 5. "HTTP 403 - Forbidden"
-
-**Possible causes**:
-- Missing required headers
-- IP blocking
-- Authentication required
-
-**Solution**:
-- Copy exact headers from browser DevTools
-- Use different User-Agent
-- Check if login is required
-
-#### 6. Import errors
-
-**Solution**:
-```bash
-# Reinstall dependencies
-pip install -r requirements.txt --upgrade
-
-# Or install individually
-pip install aiohttp requests python-dotenv jsonschema tenacity
-```
-
-### Debug Mode
-
-Run with debug logging to see detailed information:
-
-```bash
-python main.py --mode test --log-level DEBUG
-```
-
-## Filtering Data
-
-Configure filters in `config.json` to limit scraped data:
-
-```json
-{
-  "filters": {
-    "sports": ["soccer", "basketball"],  // Only these sports
-    "leagues": ["NBA", "NHL"],            // Only these leagues
-    "min_odds": 1.5,                      // Minimum odds value
-    "max_odds": 10.0                      // Maximum odds value
   }
 }
 ```
 
-Leave arrays empty to fetch all data.
+### Add a New Sport
 
-## Rate Limiting Best Practices
+1. **Discover the node ID**:
+   ```bash
+   python3 discover_sports.py
+   ```
 
-To avoid being blocked:
+2. **Add to config** (`config/sports_config.json`):
+   ```json
+   {
+     "sports": {
+       "your_sport": {
+         "name": "Your Sport",
+         "node_id": "NODE_ID_HERE",
+         "enabled": true,
+         "display_name": "Your Sport",
+         "description": "Description here",
+         "competitions": {}
+       }
+     }
+   }
+   ```
 
-1. **Use reasonable intervals**: 10-30 seconds minimum
-2. **Add delays**: Configure `rate_limit_delay` in config.json
-3. **Respect cooldowns**: When rate-limited, wait before retrying
-4. **Limit concurrency**: Don't make too many parallel requests
-5. **Rotate user agents**: (Advanced) Use different user agent strings
+3. **Create sport module** (`sports/your_sport.py`):
+   ```python
+   from sports.base_sport import BaseSport
 
-## Data Analysis
+   class YourSport(BaseSport):
+       @property
+       def sport_key(self) -> str:
+           return 'your_sport'
+   ```
 
-Example Python script to analyze scraped data:
+4. **Add to scraper** (`scrape_sports.py`):
+   ```python
+   from sports.your_sport import YourSport
 
-```python
-import json
-import glob
-from datetime import datetime
+   SPORTS = {
+       ...
+       'your_sport': YourSport
+   }
+   ```
 
-# Load all live event files
-files = glob.glob('data/live/*.json')
+## 📊 Output Format
 
-for file_path in files:
-    with open(file_path, 'r') as f:
-        data = json.load(f)
+### JSON Structure
 
-        timestamp = data['metadata']['timestamp']
-        event_count = data['metadata']['event_count']
-
-        print(f"[{timestamp}] {event_count} live events")
-
-        # Analyze events
-        for event in data['events']:
-            # Your analysis logic here
-            pass
+```json
+{
+  "generated_at": "2026-02-11T19:27:01.123456",
+  "sport": "Hockey",
+  "total_events": 27,
+  "events_by_band": {
+    "TOMORROW": [...],
+    "UNALLOCATED": [...]
+  },
+  "all_events": [...],
+  "summary": {
+    "total_events": 27,
+    "live_events": 0,
+    "upcoming_events": 27,
+    "total_markets": 189,
+    "avg_markets_per_event": 7.0
+  }
+}
 ```
 
-## Automation
+### Event Structure
 
-### Cron Job (Linux/macOS)
+```json
+{
+  "id": "1098397",
+  "name": "France at Switzerland",
+  "start_time": "2026-02-12 11:10",
+  "day_of_week": "Thursday",
+  "status": "ACTIVE",
+  "live": false,
+  "competition": "International Hockey",
+  "markets": [
+    {
+      "name": "Winner 2 Way",
+      "type": "-",
+      "status": "ACTIVE",
+      "selections": [
+        {
+          "name": "Switzerland",
+          "decimal": 1.04,
+          "american": "-2499",
+          "status": "ACTIVE"
+        }
+      ]
+    }
+  ],
+  "market_count": 9,
+  "cashout_available": true
+}
+```
 
-Run scraper at specific times:
+## 🛠️ Command Line Options
+
+### scrape_sports.py
+
+```
+--sport SPORT           Sport to scrape (hockey, soccer, basketball, baseball)
+--all                   Scrape all enabled sports
+--list-sports           List all available sports
+--backup                Create timestamped backup
+--report                Generate text report file
+--quiet                 Minimal output (no event display)
+--max-backups N         Max backups to keep per sport (default: 100)
+--log-level LEVEL       Logging level (DEBUG, INFO, WARNING, ERROR)
+```
+
+### compare_odds.py
+
+```
+python3 compare_odds.py <old_file.json> <new_file.json>
+```
+
+Output shows:
+- New events added
+- Events removed (finished games)
+- Market structure changes
+- Odds changes with percentage differences
+
+## 📦 Data Files
+
+### Current Data
+- `data/{sport}/current/{sport}.json` - Latest scrape
+
+### Backups
+- `data/{sport}/backups/{sport}_YYYYMMDD_HHMMSS.json` - Timestamped backups
+- Automatically managed with configurable retention
+
+### Reports
+- `data/{sport}/current/{sport}_report.txt` - Text format report (with --report flag)
+
+## 🔍 Troubleshooting
+
+### No events returned
 
 ```bash
-# Edit crontab
-crontab -e
+# Check if sport is enabled
+python3 scrape_sports.py --list-sports
 
-# Add line to run every hour
-0 * * * * cd /path/to/scrapper && /path/to/venv/bin/python main.py --mode once --type both
-
-# Run continuously during business hours (9 AM - 5 PM)
-0 9 * * * cd /path/to/scrapper && /path/to/venv/bin/python main.py --mode poll
-0 17 * * * pkill -f "main.py --mode poll"
+# Enable in config/sports_config.json
+"enabled": true
 ```
 
-### Task Scheduler (Windows)
+### Import errors
 
-1. Open Task Scheduler
-2. Create new task
-3. Set trigger (schedule)
-4. Set action: Run `python.exe` with arguments `main.py --mode poll`
-5. Set working directory to project folder
+```bash
+# Ensure you're in the project root directory
+cd "Scrapper V2"
 
-## Security & Ethics
+# Check Python path
+python3 scrape_sports.py --sport hockey
+```
 
-⚠️ **Important Reminders**:
+### SSL warnings
 
-- This scraper is for **personal, educational, or research use only**
-- Respect the website's Terms of Service and `robots.txt`
-- Do not overload servers with excessive requests
-- Do not use scraped data for commercial purposes without permission
-- Consider using official APIs if available
-- Be aware of legal restrictions on web scraping in your jurisdiction
+SSL warnings for the Espacejeux domain are suppressed by design (self-signed certificate).
 
-## Performance Optimization
+## 🧪 Testing
 
-### Tips for better performance:
+```bash
+# Test each sport individually
+python3 scrape_sports.py --sport hockey --quiet
+python3 scrape_sports.py --sport soccer --quiet
+python3 scrape_sports.py --sport basketball --quiet
 
-1. **Async operations**: The scraper already uses async - don't block it with synchronous code
-2. **Batch requests**: When fetching multiple sports, requests are made concurrently
-3. **Compression**: Enable `compress_old_files` in config for storage savings
-4. **Cleanup**: Set `max_files_per_directory` to automatically remove old data
-5. **Selective scraping**: Use filters to reduce data volume
+# Test with backup and report
+python3 scrape_sports.py --sport hockey --backup --report
 
-## Contributing
+# Test comparison
+python3 scrape_sports.py --sport hockey --backup
+# Wait a few minutes
+python3 scrape_sports.py --sport hockey --backup
+python3 compare_odds.py data/hockey/backups/hockey_*.json
+```
 
-To extend or customize:
+## 📝 Development
 
-1. **Add new endpoints**: Update `config.json` and add methods to `scraper.py`
-2. **Custom filters**: Modify `filter_data_by_config()` in `utils.py`
-3. **New output formats**: Extend `save_json()` in `utils.py` to support CSV, etc.
-4. **Notifications**: Implement in `poller.py` to send alerts on errors or events
+### Architecture
 
-## License
+The project follows a modular architecture:
 
-This project is provided as-is for educational purposes. Users are responsible for ensuring their use complies with all applicable laws and terms of service.
+1. **Core Layer**: Sport-agnostic scraping, parsing, and display logic
+2. **Sport Layer**: Sport-specific implementations (minimal, inherits from base)
+3. **Utils Layer**: Backup management, helpers, utilities
+4. **CLI Layer**: User-facing command-line tools
 
-## Support
+### Adding Features
+
+- **New market types**: Extend `core/parser.py`
+- **Custom display**: Modify `core/display.py`
+- **Sport-specific logic**: Add methods to sport classes in `sports/`
+- **New CLI options**: Update `scrape_sports.py`
+
+## 📄 License
+
+This project is for educational and personal use. Respect Espacejeux's terms of service and rate limits.
+
+## 🤝 Contributing
+
+This is a personal project, but suggestions for improvements are welcome:
+
+1. Discover new sports using `discover_sports.py`
+2. Add configuration to `config/sports_config.json`
+3. Create sport module in `sports/`
+4. Test thoroughly
+5. Document your changes
+
+## ✨ Version History
+
+### v2.0.0 (2026-02-11)
+- **Complete refactoring** from single-sport to multi-sport architecture
+- **Modular design** with core, sports, and utils layers
+- **8 sports configured** (4 enabled by default)
+- **Automatic backups** with retention management
+- **Comparison tool** for tracking odds changes
+- **Discovery utility** for finding new sports
+- **Clean CLI** with intuitive commands
+
+### v1.0.0 (Initial)
+- Basic hockey scraper (NHL only)
+- Single-file implementation
+- Manual backup management
+
+## 📞 Support
 
 For issues or questions:
-
-1. Check [DISCOVERY.md](DISCOVERY.md) for endpoint discovery help
-2. Review logs in `logs/scraper.log`
-3. Run `python test_endpoints.py` to diagnose issues
-4. Enable DEBUG logging for detailed information
-
-## Version History
-
-### v1.0.0 (2026-02-10)
-- Initial release
-- Live and pre-match event scraping
-- Async operations with aiohttp
-- Configurable polling intervals
-- JSON output with timestamps
-- Comprehensive error handling
-- Statistics tracking
-- Multiple run modes
+1. Check this README thoroughly
+2. Review `config/sports_config.json` for configuration
+3. Use `--log-level DEBUG` for detailed output
+4. Check git history for working examples
 
 ---
 
-**Built with Python** | **Powered by aiohttp**
+**Made with ⚡ for sports betting enthusiasts**
