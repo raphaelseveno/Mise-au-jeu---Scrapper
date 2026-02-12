@@ -1,0 +1,498 @@
+{
+  "data": {
+    "drilldownNodes": [
+      {
+        "id": "2",
+        "levelNumber": 1,
+        "name": "Sports",
+        "alternativeNames": [],
+        "drilldownNodeIsDisplayed": true,
+        "displayOrder": 0,
+        "channels": [
+          "I"
+        ],
+        "refRecordType": "drilldownTag",
+        "refRecordId": "2",
+        "code": null,
+        "drilldownNodes": [
+          {
+            "id": "8",
+            "levelNumber": 2,
+            "name": "Hockey",
+            "alternativeNames": [],
+            "drilldownNodeIsDisplayed": true,
+            "displayOrder": -10,
+            "channels": [
+              "I"
+            ],
+            "refRecordType": "drilldownTag",
+            "refRecordId": "8",
+            "code": "ice-hockey",
+            "drilldownNodes": [
+              {
+                "id": "572",
+                "levelNumber": 3,
+                "name": "Am\u00e9rique du Nord",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": -20,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "572",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "574",
+                    "levelNumber": 4,
+                    "name": "NHL",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": -10,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "574",
+                    "code": "ice-hockey"
+                  },
+                  {
+                    "id": "22856",
+                    "levelNumber": 4,
+                    "name": "AHL",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": -2,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "22856",
+                    "code": "ice-hockey"
+                  },
+                  {
+                    "id": "21968",
+                    "levelNumber": 4,
+                    "name": "NCAA",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": -1,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "21968",
+                    "code": "ice-hockey"
+                  },
+                  {
+                    "id": "24733",
+                    "levelNumber": 4,
+                    "name": "LPHF",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "24733",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1522",
+                "levelNumber": 3,
+                "name": "Monde",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": -2,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1522",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "25927",
+                    "levelNumber": 4,
+                    "name": "Jeux Olympiques",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": -1,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "25936",
+                    "code": "ice-hockey"
+                  },
+                  {
+                    "id": "26463",
+                    "levelNumber": 4,
+                    "name": "Jeux Olympiques, Femmes",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": -1,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "26478",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1460",
+                "levelNumber": 3,
+                "name": "Europ\u00e9en",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": -1,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1460",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "22625",
+                    "levelNumber": 4,
+                    "name": "Ligue des Champions",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 20,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "22625",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "21990",
+                "levelNumber": 3,
+                "name": "Angleterre",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "21990",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "25330",
+                    "levelNumber": 4,
+                    "name": "Angleterre Ligue Elite",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "25330",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1220",
+                "levelNumber": 3,
+                "name": "Finlande",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1220",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "1263",
+                    "levelNumber": 4,
+                    "name": "Finlande Liiga",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "1263",
+                    "code": "ice-hockey"
+                  },
+                  {
+                    "id": "1221",
+                    "levelNumber": 4,
+                    "name": "Finlande Mestis",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "1221",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1233",
+                "levelNumber": 3,
+                "name": "France",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1233",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "1234",
+                    "levelNumber": 4,
+                    "name": "France Ligue Magnus",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "1234",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1304",
+                "levelNumber": 3,
+                "name": "Norv\u00e8ge",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1304",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "1305",
+                    "levelNumber": 4,
+                    "name": "Norv\u00e8ge GET-ligaen",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "1305",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "25565",
+                "levelNumber": 3,
+                "name": "Pologne",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "25570",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "25566",
+                    "levelNumber": 4,
+                    "name": "Pologne Extraliga",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "25571",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1261",
+                "levelNumber": 3,
+                "name": "Slovaquie",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1261",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "1262",
+                    "levelNumber": 4,
+                    "name": "Slovaquie Extraliga",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "1262",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1265",
+                "levelNumber": 3,
+                "name": "Suisse",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1265",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "1266",
+                    "levelNumber": 4,
+                    "name": "Suisse LNA",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "1266",
+                    "code": "ice-hockey"
+                  },
+                  {
+                    "id": "25671",
+                    "levelNumber": 4,
+                    "name": "Suisse Swiss League",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "25677",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "927",
+                "levelNumber": 3,
+                "name": "Su\u00e8de",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "927",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "928",
+                    "levelNumber": 4,
+                    "name": "Su\u00e8de SHL",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "928",
+                    "code": "ice-hockey"
+                  }
+                ]
+              },
+              {
+                "id": "1031",
+                "levelNumber": 3,
+                "name": "Tch\u00e9quie",
+                "alternativeNames": [],
+                "drilldownNodeIsDisplayed": true,
+                "displayOrder": 0,
+                "channels": [
+                  "I"
+                ],
+                "refRecordType": "drilldownTag",
+                "refRecordId": "1031",
+                "code": "ice-hockey",
+                "drilldownNodes": [
+                  {
+                    "id": "25564",
+                    "levelNumber": 4,
+                    "name": "R\u00e9publique tch\u00e8que Chance Liga",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "25569",
+                    "code": "ice-hockey"
+                  },
+                  {
+                    "id": "1032",
+                    "levelNumber": 4,
+                    "name": "R\u00e9publique tch\u00e8que Extraliga",
+                    "alternativeNames": [],
+                    "drilldownNodeIsDisplayed": true,
+                    "displayOrder": 0,
+                    "channels": [
+                      "I"
+                    ],
+                    "refRecordType": "drilldownTag",
+                    "refRecordId": "1032",
+                    "code": "ice-hockey"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "extensions": null,
+  "errors": []
+}

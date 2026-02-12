@@ -1,0 +1,28 @@
+# Core HTTP and Async Libraries
+aiohttp==3.9.1
+requests==2.31.0
+asyncio==3.4.3
+
+# Environment and Configuration
+python-dotenv==1.0.0
+
+# Data Handling
+python-dateutil==2.8.2
+
+# Logging and Monitoring
+colorlog==6.8.0
+
+# Optional: WebSocket support (if needed for real-time data)
+websockets==12.0
+
+# Optional: Data validation
+jsonschema==4.20.0
+
+# Optional: Rate limiting
+ratelimit==2.2.1
+
+# Optional: Retry logic
+tenacity==8.2.3
+
+# Browser automation for endpoint discovery
+playwright==1.42.0

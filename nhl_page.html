@@ -1,0 +1,706 @@
+﻿
+<!DOCTYPE html>
+<html>
+    <head>
+
+	  <script src="/mel/.resources/lq-entete-commun/webresources/js/sdk-privacy.js"></script>
+	  
+	  <script>
+		/** 
+		 * Fonction responsable de gérer le consentement des événements personnalisés avant d'être poussé dans GTM 
+		 * vendorId : identifiant du vendeur (IAB/SDK ID) https://developers.didomi.io/cmp/web-sdk/third-parties/custom-integrations/tag-managers/google-tag-manager/configure-the-didomi-gtm-integration 
+		 * eventObjectToPush: l'événement personnalisé passer à GTM ex: {event: 'ga-depot', montant: 'montant'} 
+		 */ 
+		function gtmCustomEventByVendor(vendorId, eventObjToPush) { 
+		  window.dataLayer = window.dataLayer || []; 
+		  window.didomiOnReady = window.didomiOnReady || []; 
+		  window.didomiOnReady.push(function (Didomi) { 
+		    const consentStatus = Didomi.getUserStatus().vendors.global_consent.enabled.includes(vendorId); 
+		    const vendorsWithKnownConsentStatus = Object.values(Didomi.getUserStatus().vendors.global_consent).flat(); 
+		    if (consentStatus === true) { 
+		      console.log('consentement autorisé pour le vendeur :', vendorId, ' event ->', eventObjToPush); 
+		      dataLayer.push(eventObjToPush); 
+		    } else if (!vendorsWithKnownConsentStatus.includes(vendorId)) { 
+		      console.log('consentement NON autorisé pour :', vendorId, ' event ->', eventObjToPush); 
+		      Didomi.on('consent.changed', function () { 
+		        if (Didomi.getUserStatus().vendors.global_consent.enabled.includes(vendorId) === true) { 
+		          dataLayer.push(eventObjToPush); 
+		        } 
+		      }); 
+		    } 
+		  }); 
+		} 
+	  </script>
+
+    <meta charset=utf-8>
+    <meta http-equiv=X-UA-Compatible content="IE=edge">
+    <meta name=viewport content="width=device-width,initial-scale=1">
+    <link rel="icon" type="image/png" href="/favicon.png?v=2" sizes="32x32">
+    <title>Mise-o-jeu+</title>
+	<meta name="description" content="Mise-o-jeu+">
+
+    <link rel="manifest" id="manifest-link">
+    <!--link rel="manifest" id="manifest-link" href="/manifest.json?lang=fr"-->
+    <!--link rel="manifest" id="manifest-link" href="/ressources/static/manifest-4e6dc0b922de7b3122f4f66a60bfebaa.json"-->
+
+    <meta name="theme-color" content="#fefefe">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Mise-o-jeu+">
+
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+    <meta name="apple-itunes-app" content="app-id=6477622152, app-argument="https://miseojeuplus.espacejeux.com/fr/comment-jouer/application-web">
+
+    <!-- link rel="apple-touch-icon" href="/ressources/static/img/icone_180X180-372aeb3a29cb9ad52a463ca6b6ef4554.png" type="image/png" -->
+
+ 
+    <link rel="apple-touch-icon" sizes="152x152" href="/ressources/static/img/icone_152X152-7c63e993a3c0e771018cb8e04f905977.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="167x167" href="/ressources/static/img/icone_167X167-4ff77c5205b493f009602c472751ef14.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/ressources/static/img/icone_180X180-372aeb3a29cb9ad52a463ca6b6ef4554.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="192x192" href="/ressources/static/img/icone_192X192-9fce443ff985445c006085edf8ea253f.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="512x512" href="/ressources/static/img/icone_512X512-f10dabfd6260d36fe81d669b814d8b8c.png" type="image/png">
+  
+    
+<!--        
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+-->
+    <link rel="mask-icon" href="/ressources/static/img/logo_moj-bb9ce5f3df4ac1696eb3598a113836fb.png" color="#4DBA87">
+
+    <link href=/ressources/static/css/app-de06216ba9b7d3582a5d25bb6bae7d38.css rel=preload as=style>
+    <link href=/ressources/static/js/app-c4873bfa3854768f2eeaa88663de0e92.js rel=preload as=script>
+    <link href=/ressources/static/js/chunk-vendors-9635a22f0180b3d490f4c4dfd3cedbfe.js rel=preload as=script>
+    <link href=/ressources/static/css/app-de06216ba9b7d3582a5d25bb6bae7d38.css rel=stylesheet>
+		
+		<link rel="stylesheet" type="text/css" href="/mel/.resources/lq-entete-commun/webresources/css/barreportail-app.css" media="all" />
+		
+	    <script>
+	      var urlInfo = "https://miseojeuplus.lotoquebec.com";
+	      var urlTransac = "https://miseojeuplus.espacejeux.com";
+	      var urlEspacejeux = "https://www.espacejeux.com";
+	      var urlMoj = "https://miseojeu.espacejeux.com";
+	      var urlSportsbook = "https://assets.mojp-sgdigital-jel.com";
+	      var pathDigitalPortal = "/sports/digitalPortal.js";
+	      var isDevMode = false;
+          var isStandalone = (window.matchMedia('(display-mode: standalone)').matches);
+          var userAgent = navigator.userAgent.toLowerCase();
+          if (userAgent.indexOf("android") > -1){
+          const urlParams = new URLSearchParams(location.search);
+          const urlStandalone = urlParams.get('standalone');
+          if (urlStandalone) {
+            sessionStorage.setItem("urlStandalone",urlStandalone);
+          }
+          if (sessionStorage.getItem("urlStandalone") == "true") {
+            isStandalone = true;
+          }
+        }
+	    </script>
+	    
+		<script>
+			// Pour charger des scripts
+			function chargementScript(url, callback){
+			    var script = document.createElement("script")
+			    script.type = "text/javascript";
+          script.async = true;
+				script.id = 'mel';
+			    if (script.readyState){  //IE
+			        script.onreadystatechange = function(){
+			            if (script.readyState == "loaded" ||
+			                    script.readyState == "complete"){
+			                script.onreadystatechange = null;				
+			                callback();
+			            }
+			        };
+			    } else {  //Autre
+			        script.onload = function(){
+			            callback();
+			        };
+			    }
+			    script.src = url;
+			    document.getElementsByTagName("head")[0].appendChild(script);
+			}
+		</script>
+
+
+		<script>
+
+		(function(window, document, tagName, globalVar, filename, eventNames, betslipEventNames, cssLoadedEvents) {
+			'use strict';
+			window[globalVar] = window[globalVar] || {
+			q: [],
+			e: [],
+			// Betslip events queue.
+			b: [],
+			// Events for loaded CSS.
+			c: [],
+			l: eventNames,
+			// Betslip event names monitored
+			o: betslipEventNames,
+			// CSS loaded event names monitored.
+			a: cssLoadedEvents,
+			load: function(e, n, c) {
+				window[globalVar].q.push([e, n, c])
+			},
+			h: function(event) {
+				window[globalVar].e.push(event)
+			},
+			// Betslip event handler.
+			g: function(event) {
+				window[globalVar].b.push(event)
+			},
+			// Css loaded event handler.
+			d: function (event) {
+				window[globalVar].c.push(event)
+			}
+			};
+			for (var i in eventNames) {
+			window.addEventListener(eventNames[i], window[globalVar].h);
+			}
+			for (var k in betslipEventNames) {
+			window.addEventListener(betslipEventNames[k], window[globalVar].g);
+			}
+			for (var m in cssLoadedEvents) {
+			window.addEventListener(cssLoadedEvents[m], window[globalVar].d)
+			}
+			var f = document.getElementsByTagName(tagName)[0],
+			j = document.createElement(tagName);
+			j.async = true;
+			j.src = filename + '?' + Date.now();
+			f.parentNode.insertBefore(j, f)
+		})
+
+      (window, document, 'script', 'SGDPortal', urlSportsbook + pathDigitalPortal,
+			[ 'portal.geolocation.statusChanged','portal.login.statusChanged' ],
+			[ 'ob.slip.addleg', 'ob.slip.removeleg' ],
+			[ '@spa/css-loaded' ]
+			);
+    </script>
+
+	<script>
+
+      // Code required to test the geocheck events
+      var Casino = { events: { trigger: function(){}}}
+
+      function activate(product) {
+
+        function removePlayerApiClass() {
+          document
+            .querySelector('#main-content-region')
+            .classList.remove('player-api-helper')
+        }
+
+        /*document
+        .querySelector('header')
+        .querySelectorAll('.product')
+          .forEach(el => el.classList.remove('active'))
+
+        document.querySelector('#product-' + product).classList.add('active')*/
+
+        switch(product) {
+        case 'sportsbook':
+          SGDPortal.load(
+            '#main-content-region',
+            'sportsbook',
+            {
+              // TT: this is an example of how the host page can provide configuration
+              //     to the loaded app
+              route: '/sports/'
+            }
+          )
+          removePlayerApiClass()
+          break;
+        /*case 'quiz':
+          SGDPortal.load(
+            '#main-content-region',
+            'sportsbook',
+            {
+              route: '/quiz'
+            }
+          )
+          removePlayerApiClass()
+          break;
+        case 'bracket-challenge':
+          SGDPortal.load(
+            '#main-content-region',
+            'sportsbook',
+            {
+              route: 'BracketChallenge'
+            }
+          )
+          removePlayerApiClass()
+          break;
+        case 'account-activity':
+          SGDPortal.load(
+            '#main-content-region',
+            'account-activity'
+          )
+          removePlayerApiClass()
+          break;
+        case 'my-promotions':
+          SGDPortal.load(
+            '#main-content-region',
+            // This is other way how promotions widget can be implemented
+            // 'sportsbook',
+            // {
+            //   route: '/promotions'
+            // }
+            'my-promotions',
+            {
+              displayOption: 'promotions'
+            }
+          )
+          removePlayerApiClass()
+          break;
+        case 'native-bet-manager':
+          SGDPortal.load(
+            '#main-content-region',
+            'sportsbook',
+            {
+              route: 'NativeBetManager'
+            }
+          )
+          removePlayerApiClass()
+          break;
+        case 'native-menu':
+          SGDPortal.load(
+            '#main-content-region',
+            'sportsbook',
+            {
+              route: 'NativeMenus'
+            }
+          )
+          removePlayerApiClass()
+          break;
+        case 'login':
+          SGDPortal.load(
+            '#main-content-region',
+            'player-api-helper'
+          )
+          document
+            .querySelector('#main-content-region')
+            .classList.add('player-api-helper')
+          break;*/
+        }
+
+      }
+
+      (function addEventListener() {
+        var eventsToListen = [
+          '@sgd/account-activity/READY',
+          '@sgd/my-promotions/READY',
+          '@sgd/headless-sportsbook/content/CMS_CONTENT_READY',
+          '@sgd/headless-sportsbook/route/NOT_FOUND'
+        ]
+
+        eventsToListen.forEach(function (eventType) {
+          window.addEventListener(eventType, function eventCallback () {
+              var sgdLoading = document.querySelector('.sgd-loading');
+              if(sgdLoading){
+                sgdLoading.style.display = 'none';
+              }
+              window.removeEventListener(eventType, eventCallback);
+          })
+        })
+      })()
+
+      window.dispatchEvent(new CustomEvent('portal.geolocation.statusChanged', { detail: { isValid: true } }))
+
+    </script>
+
+		<script type="text/javascript" >
+			if ('serviceWorker' in navigator) {
+				navigator.serviceWorker.register('/service-worker', { scope: '/' }).then(function(reg) {
+					// registration worked
+					console.log('Registration succeeded. Scope is ' + reg.scope);
+				}).catch(function(error) {
+					// registration failed
+					console.log('Registration failed with ' + error);
+				});
+			};
+		</script>
+    </head>
+    <body>
+
+      <noscript>
+        <div role="alert" aria-live="polite" aria-atomic="true" class="alert alert-dismissible alert-info" style="color: white !important; background-color: #e6001f !important; border-color: white; margin: 0 !important; text-align: center;">
+	        <p style="font-size: 0.7rem; margin-bottom: 0;">JavaScript doit être activé dans votre navigateur Web pour consulter le site adéquatement.</p>
+	        <p style="font-size: 0.7rem; margin-bottom: 0;">You’ll need to enable Javascript in your web browser to navigate the site properly.</p>
+	    </div>
+      </noscript>
+
+
+      <div id="container-banniere"></div>
+
+      <div id="menuBarre">
+		  </div>
+
+	  
+	  <script>
+	  
+		function changementLangueLQ(langueURL) {
+			//console.log("changementLangueLQ document.location.pathname="+document.location.pathname); 
+			//console.log("changementLangueLQ langueURL="+langueURL);
+			//lien LQ changement du lien de test et click
+			var nodeTestChangementLangue = document.getElementById("testChangementLangue");
+		    if(nodeTestChangementLangue){
+		    	nodeTestChangementLangue.href = langueURL;
+		    	nodeTestChangementLangue.click();
+		    }
+		    
+		    //lien dans la barre de connexion
+		    var nodeChangementLangue = document.getElementById("translatedUrl");
+		    if(nodeChangementLangue){
+		    	nodeChangementLangue.href = langueURL;
+		    	nodeChangementLangue.click();
+		    }
+		}
+		
+		function changementLangueSportsbook() {
+			//console.log("changementLangueSportsbook document.location.pathname="+document.location.pathname); 
+			
+			var langueActuelle = localStorage.getItem('SGDLocale').slice(0,2);
+			//console.log('changementLangueSportsbook langueActuelle: '+langueActuelle);
+			var langueToChange = 'fr';
+			if(langueActuelle === 'fr'){
+				langueToChange = 'en';
+			} 
+			//console.log('changementLangueSportsbook will dispatch languageChangeEvt: '+langueToChange);
+			const languageChangeEvt = new CustomEvent("changeLanguage",{detail:langueToChange});
+			window.dispatchEvent(languageChangeEvt);
+			
+			//preventing from following the href link: 
+		    var nodeChangementLangue = document.getElementById("translatedUrl");
+		    if(nodeChangementLangue){
+		    	nodeChangementLangue.href = 'javascript:void(0);';
+		    }
+			
+			return false;
+			
+		}
+
+	  </script>				
+	
+    <style>
+      #banniere-installation {
+        background-color: #fff;
+        text-align: center;
+        height:0;
+        overflow: hidden;
+        transition: height 1s;
+        font-size: 0.7rem;
+      }
+      #banniere-installation.open {
+        height: 125px;
+      }
+      #banniere-installation.no-show {
+        display: none !important;
+      }
+      #fermer-installation {
+        float: right;
+        border: 0px;
+        background-color: transparent;
+        font-weight: 700;
+        margin-top: 10px;
+        margin-right: 5px;
+        color: #15232c;
+        font-size: 1rem;
+      }
+      .contenu-installation {
+        display: inline-block;
+        padding: 10px 0px 10px 10px;
+        margin: 22px 0px 0px 0px;
+        font-weight: 700;
+      }
+      #installer-app-no-reminder {
+
+      }
+      #logo-installation {
+        vertical-align: top;
+        margin-top: 34px;
+        width: 62px;
+      }
+      #installation-app {
+        border: 2px solid #e6001f;
+        background-color: transparent;
+        font-size: 80%;
+        font-family: 'Graduate', Helvetica;
+        display: inline-block;
+        padding: 5px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+      }
+      #label-installer-app-no-reminder {
+        display:inline-block;
+        margin-left: 6px;
+        font-size: 80%;
+        font-weight: 400;
+      }
+      #installer-app-no-reminder {
+        vertical-align: middle;
+      }
+      @media only screen and (min-width: 330px) {
+        #banniere-installation {
+          font-size: 0.8rem;
+        }
+
+      }
+      @media only screen and (min-width: 380px) {
+        #banniere-installation {
+          font-size: 1rem;
+        }
+
+      }
+    </style>
+    
+    <section id="banniere-installation">
+        <button id="fermer-installation">X</button>
+        <form>
+            <img id="logo-installation" src="/ressources/static/img/icone.png" />
+            <div class="contenu-installation"><span id="texte-installation">NOUVELLE APPLICATION WEB!</span><br/>
+                <button id="installation-app">INSTALLEZ-LA MAINTENANT</button><br/>
+            </div>
+          
+        </form>
+    </section>
+
+		<div id="container-entete"></div>
+
+        <main id="container"></main>
+
+		<div id="container-pied"></div>
+
+    <script src=/ressources/static/js/app-c4873bfa3854768f2eeaa88663de0e92.js></script>
+    <script src=/ressources/static/js/chunk-vendors-9635a22f0180b3d490f4c4dfd3cedbfe.js></script>
+
+    <script>
+      document.documentElement.lang = mojpMenu.$children[0].$i18n.locale;
+      document.getElementById("manifest-link").setAttribute("href","/manifest.json?lang="+mojpMenu.$children[0].$i18n.locale);
+      var deferredPrompt;
+      var addBtn = document.querySelector('#installation-app');
+      var textInstall = document.querySelector('#texte-installation');
+      var closeBtn = document.querySelector('#fermer-installation');
+      var addBanner = document.getElementById("banniere-installation");
+
+      var cookieNePlusAfficher = "mojpNePlusAfficher";
+      var timeoutNePlusAfficher = 14 * 60 *  60 * 24; // Temps en secondes
+
+      function renderBanniereInstallation(libellesBanniererInstallation) {
+        addBtn.innerHTML = libellesBanniererInstallation.bouton;
+        textInstall.innerHTML = libellesBanniererInstallation.texte;
+      }
+
+      function setCookie(cname, cvalue, seconds) {
+        const d = new Date();
+        d.setTime(d.getTime() + (seconds * 1000));
+        let expires = "expires="+d.toUTCString();
+        document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+      }
+
+      function getCookie(cname) {
+        let name = cname + "=";
+        let ca = document.cookie.split(';');
+        for(let i = 0; i < ca.length; i++) {
+          let c = ca[i];
+          while (c.charAt(0) == ' ') {
+            c = c.substring(1);
+          }
+          if (c.indexOf(name) == 0) {
+            return c.substring(name.length, c.length);
+          }
+        }
+        return "";
+      }
+
+      closeBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        setCookie(cookieNePlusAfficher, "true", timeoutNePlusAfficher); // pour iOS et Android
+        addBanner.classList.remove("open");
+      });
+
+      if (userAgent.indexOf("iphone;") > -1 ||
+          userAgent.indexOf("ipad;") > -1 ||
+          userAgent.indexOf("ipod touch;") > -1) {
+
+          if (getCookie(cookieNePlusAfficher) === "true") {
+              document.getElementById("banniere-installation").classList.add("no-show");
+          }
+
+          addBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+
+            setCookie(cookieNePlusAfficher, "true", timeoutNePlusAfficher);
+
+            if (mojpMenu.$children[0].$i18n.locale === "en") {
+              location.href = "https://apps.apple.com/ca/app/mise-o-jeu/id6477622152?l=en-CA";
+            }
+            else {
+              location.href = "https://apps.apple.com/ca/app/mise-o-jeu/id6477622152?l=fr-CA";
+            }
+          });
+          renderBanniereInstallation(mojpMenu.$children[0].$i18n.messages[mojpMenu.$children[0].$i18n.locale]["banniereInstallationIOS"]);
+          addBanner.classList.add("open");
+      }
+      else if (userAgent.indexOf("android") > -1) {
+
+          if (getCookie(cookieNePlusAfficher) === "true") {
+              document.getElementById("banniere-installation").classList.add("no-show");
+          }
+
+          addBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+
+            setCookie(cookieNePlusAfficher, "true", timeoutNePlusAfficher);
+
+            if (mojpMenu.$children[0].$i18n.locale === "en") {
+              location.href = "https://play.google.com/store/apps/details?id=com.lotoquebec.miseojeuplus&hl=en&gl=CA";
+            }
+            else {
+              location.href = "https://play.google.com/store/apps/details?id=com.lotoquebec.miseojeuplus&hl=fr_CA&gl=CA";
+            }
+          });
+          renderBanniereInstallation(mojpMenu.$children[0].$i18n.messages[mojpMenu.$children[0].$i18n.locale]["banniereInstallationAndroid"]);
+          addBanner.classList.add("open");
+      }
+    </script>
+
+
+    <script src=/ressources/static/js/jquery-3.5.0.min-12108007906290015100837a6a61e9f4.js></script>
+    <script src="/mel/.resources/lq-entete-commun/webresources/js/redirect-commun.js"></script>
+    <script type="text/javascript" charset="utf-8" src='https://www.espacejeux.com/__ob/ob/js/iam-service.js?v465464654'></script>
+		<script type="text/javascript" charset="utf-8" src='https://www.espacejeux.com/__ob/ob/js/loginNav.js?v465464654'></script>
+		<script type="text/javascript" charset="utf-8" src='https://www.espacejeux.com/__ob/ob/js/header.js?v465464654'></script>
+    
+		<script>
+      var pushState = history.pushState;
+      history.pushState = function () {
+          pushState.apply(history, arguments);
+      /*  majChangeLangue();  */
+          window.sessionStorage.setItem("route",document.location.pathname);
+      };
+
+      window.addEventListener('onpopstate',majChangeLangue);
+
+      function majChangeLangue() {
+        if(document.location.pathname.indexOf("/sports/") == 0){
+          
+	      var langueChangement = "en";
+	      if (mojpMenu.$children[0].$i18n.locale === "en"){
+	        langueChangement = "fr";
+	      }
+	
+	      var path = document.location.pathname;
+	      var newPath = '';
+	      if (path.includes("sports/en")){
+	        newPath = path.replace('/en','');
+	      }
+	      if (path.includes("sports/fr")){
+	        newPath = path.replace('/fr','');
+	      }
+	
+	      if (newPath === ''){
+	        newPath = path;
+	      }
+          
+          //alert(newPath+"/"+langueChangement);
+          window.sessionStorage.setItem("changementLangueURL",newPath+"/"+langueChangement);
+          var nodeChangementLangue = document.getElementById("translatedUrl");
+          if(nodeChangementLangue){
+            nodeChangementLangue.href = window.sessionStorage.getItem("changementLangueURL");
+          }
+        }
+      };
+
+      // Chargement de la barre PCU
+      var changeLangueEvent = null;
+
+      var barreSiteId = (isStandalone) ? "MJTM" : "MJTP";
+
+      chargementScript("/mel/.resources/lq-entete-commun/webresources/js/charger-entete.js?site_id="+barreSiteId+"&lang="+mojpMenu.$children[0].$i18n.locale+"&trx=true&tagid=menuBarre", function(){
+        initApresChargement(function(){
+
+
+		var nodeChangementLangue = document.getElementById("translatedUrl");        
+	    if(nodeChangementLangue){
+	    	//console.log("chargementScript nodeChangementLangue: "+nodeChangementLangue);
+	    	
+	    	var changementLangueURL = window.sessionStorage.getItem("changementLangueURL");
+	    	//console.log("chargementScript changementLangueURL: "+changementLangueURL);
+	    	if (changementLangueURL)
+		    	if(changementLangueURL.startsWith('/sports')) {
+		    		nodeChangementLangue.setAttribute( "onClick", "javascript:changementLangueSportsbook();" );
+		    		nodeChangementLangue.href = 'javascript:void(0);';
+		    	} else {
+		    		nodeChangementLangue.href = "javascript:changementLangueLQ('" + changementLangueURL + "');";
+		    	}
+	    	
+	    }
+	    
+        
+//         var nodeChangementLangue = document.getElementById("translatedUrl");
+//          if(nodeChangementLangue){
+//              nodeChangementLangue.href = window.sessionStorage.getItem("changementLangueURL");
+//          }
+
+          $("a[href='#']").not(".mel-btn-deconnexion").attr('href','javascript:return false;');
+        });
+      });
+
+    document.addEventListener('ob.betslip.betPlaced', function(e) {
+      // Prevent Chrome 67 and earlier from automatically showing the prompt
+      e.preventDefault();
+      LQ_updateBalance();
+    });
+
+    document.addEventListener('ob.cashout.success', function(e) {
+      // Prevent Chrome 67 and earlier from automatically showing the prompt
+      e.preventDefault();
+      LQ_updateBalance();
+    });
+    
+    document.addEventListener('ejEventLogin', function(e) {
+      // Prevent Chrome 67 and earlier from automatically showing the prompt
+      e.preventDefault();
+      //Ajout d'un delai en attendant un correctif permanent
+      setTimeout(function() {
+          var event = document.createEvent('Event');
+          event.initEvent('portal.login.statusChanged', true, true);
+          document.dispatchEvent(event);
+      }, 2000);
+    });
+/*    
+	window.addEventListener("changeLanguage", (evt) => {
+	  const languageId = evt.detail;
+	  console.log('languageId: '+languageId);
+	  
+	});	  
+*/	  
+    
+		</script>
+		
+    <script type="text/javascript">
+		/*
+		(function(e,a){var i=e.length,y=5381,k='script',s=window,v=document,o=v.createElement(k);for(;i;){i-=1;y=(y*33)^e.charCodeAt(i)}y='_EA_'+(y>>>=0);(function(e,a,s,y){s[a]=s[a]||function(){(s[y]=s[y]||[]).push(arguments);s[y].eah=e;};}(e,a,s,y));i=new Date/1E7|0;o.ea=y;y=i%26;o.async=1;o.src='//'+e+'/'+String.fromCharCode(97+y,122-y,65+y)+(i%1E3)+'.js?2';s=v.getElementsByTagName(k)[0];s.parentNode.insertBefore(o,s);})('ssrlot.lotoquebec.com','EA_push');
+		
+		var path = window.location.pathname;
+		var pagegroup = path.split("/")[2] ? path.split("/")[2] : path.split("/")[1];
+		
+		var EA_datalayer = [
+		// Information Page
+		"path",path,
+		"pagegroup",pagegroup,
+		"EPM_lang",mojpMenu.$children[0].$i18n.locale,
+		"tag_code","TAG_1",
+		
+		// désactiver la fonctionnalité Eulerian Privacy Manager
+		"enoepm","1"
+
+		];
+		
+		EA_push(EA_datalayer) ;
+		*/
+	</script>
+
+
+    </body>
+</html>

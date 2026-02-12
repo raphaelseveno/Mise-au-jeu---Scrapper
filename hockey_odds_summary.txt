@@ -1,0 +1,93 @@
+HOCKEY ODDS SUMMARY
+================================================================================
+
+Total Events: 27
+Generated: 2026-02-11 18:48:24
+
+
+TOMORROW (6 events):
+----------------------------------------
+  • France at Switzerland
+    2026-02-12 11:10 - Unknown
+    9 markets available
+  • Canada at Czechia
+    2026-02-12 15:40 - Unknown
+    10 markets available
+  • Denmark at Germany
+    2026-02-12 20:10 - Unknown
+    10 markets available
+  • USA at Latvia
+    2026-02-12 20:10 - Unknown
+    9 markets available
+  • Canada (W) at Finland (W)
+    2026-02-12 13:30 - Unknown
+    6 markets available
+  • Hermes at KeuPa HT
+    2026-02-12 16:00 - Unknown
+    4 markets available
+
+UNALLOCATED (21 events):
+----------------------------------------
+  • Hershey Bears at Laval Rocket
+    2026-02-14 00:00 - Unknown
+    5 markets available
+  • Texas Stars at Grand Rapids Griffins
+    2026-02-14 00:00 - Unknown
+    6 markets available
+  • Springfield Thunderbirds at Iowa Wild
+    2026-02-14 01:00 - Unknown
+    4 markets available
+  • San Diego Gulls at Bakersfield Condors
+    2026-02-14 03:00 - Unknown
+    4 markets available
+  • Tucson Roadrunners at Coachella Valley Firebirds
+    2026-02-14 03:00 - Unknown
+    4 markets available
+  • Calgary Wranglers at Manitoba Moose
+    2026-02-14 20:00 - Unknown
+    4 markets available
+  • Hartford Wolf Pack at Charlotte Checkers
+    2026-02-14 21:00 - Unknown
+    4 markets available
+  • Slovakia at Italy
+    2026-02-13 11:10 - Unknown
+    6 markets available
+  • Sweden at Finland
+    2026-02-13 11:10 - Unknown
+    5 markets available
+  • Czechia at France
+    2026-02-13 15:40 - Unknown
+    3 markets available
+  • Switzerland at Canada
+    2026-02-13 20:10 - Unknown
+    5 markets available
+  • Latvia at Germany
+    2026-02-14 11:10 - Unknown
+    2 markets available
+  • Slovakia at Sweden
+    2026-02-14 11:10 - Unknown
+    3 markets available
+  • Italy at Finland
+    2026-02-14 15:40 - Unknown
+    1 markets available
+  • HC Dukla Jihlava at SC Kolin
+    2026-02-14 15:00 - Unknown
+    2 markets available
+  • HC Stadion Litomerice at HC Rt Torax Poruba
+    2026-02-14 15:00 - Unknown
+    2 markets available
+  • HC Banik Sokolov at HC Dynamo Pardubice B
+    2026-02-14 16:00 - Unknown
+    3 markets available
+  • HC Slavia Prague at Vhk Vsetin
+    2026-02-14 16:00 - Unknown
+    2 markets available
+  • SK Horacka Slavia Trebic at HC Zubr Prerov
+    2026-02-14 16:00 - Unknown
+    3 markets available
+  • Tabor at HC Frydek Mistek
+    2026-02-14 16:00 - Unknown
+    3 markets available
+  • PSG Berani Zlin at HC Chomutov
+    2026-02-14 16:30 - Unknown
+    3 markets available

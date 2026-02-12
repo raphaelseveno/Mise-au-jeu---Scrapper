@@ -1,0 +1,6676 @@
+{
+  "generated_at": "2026-02-11T18:48:24.707696",
+  "total_events": 27,
+  "events_by_band": {
+    "TOMORROW": [
+      {
+        "id": "1098397",
+        "name": "France at Switzerland",
+        "start_time": "2026-02-12 11:10",
+        "day_of_week": "Thursday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Switzerland",
+                "decimal": 1.04,
+                "american": "-2499",
+                "fractional": "1/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "France",
+                "decimal": 11.0,
+                "american": "+1000",
+                "fractional": "10/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "France",
+                "decimal": 15.0,
+                "american": "+1400",
+                "fractional": "14/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Switzerland",
+                "decimal": 1.1,
+                "american": "-999",
+                "fractional": "1/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 9.0,
+                "american": "+800",
+                "fractional": "8/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 5.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.87,
+                "american": "-114",
+                "fractional": "87/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.93,
+                "american": "-107",
+                "fractional": "93/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "France",
+                "decimal": 8.5,
+                "american": "+750",
+                "fractional": "15/2",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 3.4,
+                "american": "+240",
+                "fractional": "12/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Switzerland",
+                "decimal": 1.51,
+                "american": "-196",
+                "fractional": "51/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Total Goals Over/Under 1.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 1.91,
+                "american": "-109",
+                "fractional": "91/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.8,
+                "american": "-125",
+                "fractional": "4/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Switzerland or France",
+                "decimal": 1.03,
+                "american": "-3333",
+                "fractional": "3/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or France",
+                "decimal": 6.5,
+                "american": "+550",
+                "fractional": "11/2",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 4.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.36,
+                "american": "-277",
+                "fractional": "9/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 2.9,
+                "american": "+190",
+                "fractional": "19/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 6.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.44,
+                "american": "-227",
+                "fractional": "11/25",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 7.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.2,
+                "american": "-500",
+                "fractional": "1/5",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 9,
+        "cashout_available": true
+      },
+      {
+        "id": "1098395",
+        "name": "Canada at Czechia",
+        "start_time": "2026-02-12 15:40",
+        "day_of_week": "Thursday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Canada",
+                "decimal": 1.19,
+                "american": "-526",
+                "fractional": "19/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Czechia",
+                "decimal": 5.25,
+                "american": "+425",
+                "fractional": "17/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Czechia",
+                "decimal": 6.75,
+                "american": "+575",
+                "fractional": "23/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 6.0,
+                "american": "+500",
+                "fractional": "5/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada",
+                "decimal": 1.29,
+                "american": "-344",
+                "fractional": "29/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 6.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 1.77,
+                "american": "-129",
+                "fractional": "77/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 2.05,
+                "american": "+104",
+                "fractional": "21/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread 1.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Czechia",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 3.15,
+                "american": "+215",
+                "fractional": "43/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada",
+                "decimal": 1.73,
+                "american": "-136",
+                "fractional": "73/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Czechia",
+                "decimal": 5.5,
+                "american": "+450",
+                "fractional": "9/2",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Total Goals Over/Under 1.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.65,
+                "american": "-153",
+                "fractional": "13/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 2.1,
+                "american": "+110",
+                "fractional": "11/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Czechia or Draw",
+                "decimal": 3.5,
+                "american": "+250",
+                "fractional": "5/2",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or Canada",
+                "decimal": 1.08,
+                "american": "-1249",
+                "fractional": "2/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Czechia or Canada",
+                "decimal": 1.1,
+                "american": "-999",
+                "fractional": "1/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 4.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 3.85,
+                "american": "+285",
+                "fractional": "57/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.22,
+                "american": "-454",
+                "fractional": "11/50",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 7.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 3.0,
+                "american": "+200",
+                "fractional": "2/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.33,
+                "american": "-303",
+                "fractional": "33/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 5.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.56,
+                "american": "-178",
+                "fractional": "14/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 2.3,
+                "american": "+129",
+                "fractional": "13/10",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 10,
+        "cashout_available": true
+      },
+      {
+        "id": "1098396",
+        "name": "Denmark at Germany",
+        "start_time": "2026-02-12 20:10",
+        "day_of_week": "Thursday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Denmark",
+                "decimal": 3.15,
+                "american": "+215",
+                "fractional": "43/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Germany",
+                "decimal": 1.36,
+                "american": "-277",
+                "fractional": "9/25",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Germany",
+                "decimal": 1.57,
+                "american": "-175",
+                "fractional": "57/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Denmark",
+                "decimal": 4.25,
+                "american": "+325",
+                "fractional": "13/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.5,
+                "american": "+350",
+                "fractional": "7/2",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 5.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 2.1,
+                "american": "+110",
+                "fractional": "11/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.73,
+                "american": "-136",
+                "fractional": "73/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread -1.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Germany",
+                "decimal": 1.91,
+                "american": "-109",
+                "fractional": "91/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Denmark",
+                "decimal": 1.78,
+                "american": "-128",
+                "fractional": "39/50",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 2.7,
+                "american": "+170",
+                "fractional": "17/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Denmark",
+                "decimal": 4.25,
+                "american": "+325",
+                "fractional": "13/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Germany",
+                "decimal": 2.15,
+                "american": "+114",
+                "fractional": "23/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Total Goals Over/Under 1.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 1.77,
+                "american": "-129",
+                "fractional": "77/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.95,
+                "american": "-105",
+                "fractional": "19/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw or Denmark",
+                "decimal": 2.25,
+                "american": "+125",
+                "fractional": "5/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Germany or Draw",
+                "decimal": 1.2,
+                "american": "-500",
+                "fractional": "1/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Germany or Denmark",
+                "decimal": 1.18,
+                "american": "-555",
+                "fractional": "9/50",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 6.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 1.43,
+                "american": "-232",
+                "fractional": "43/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 2.7,
+                "american": "+170",
+                "fractional": "17/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 4.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 2.75,
+                "american": "+175",
+                "fractional": "7/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 3.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.2,
+                "american": "-500",
+                "fractional": "1/5",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 10,
+        "cashout_available": true
+      },
+      {
+        "id": "1098393",
+        "name": "USA at Latvia",
+        "start_time": "2026-02-12 20:10",
+        "day_of_week": "Thursday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "USA",
+                "decimal": 1.03,
+                "american": "-3333",
+                "fractional": "3/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Latvia",
+                "decimal": 12.0,
+                "american": "+1100",
+                "fractional": "11/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Latvia",
+                "decimal": 17.0,
+                "american": "+1600",
+                "fractional": "16/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 11.0,
+                "american": "+1000",
+                "fractional": "10/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "USA",
+                "decimal": 1.06,
+                "american": "-1666",
+                "fractional": "3/50",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 6.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 2.0,
+                "american": "+100",
+                "fractional": "1/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.8,
+                "american": "-125",
+                "fractional": "4/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread 2.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Latvia",
+                "decimal": 3.5,
+                "american": "+250",
+                "fractional": "5/2",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "USA",
+                "decimal": 1.25,
+                "american": "-400",
+                "fractional": "1/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 3.85,
+                "american": "+285",
+                "fractional": "57/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Latvia",
+                "decimal": 9.0,
+                "american": "+800",
+                "fractional": "8/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "USA",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Total Goals Over/Under 1.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.51,
+                "american": "-196",
+                "fractional": "51/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 2.4,
+                "american": "+140",
+                "fractional": "7/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 5.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 2.7,
+                "american": "+170",
+                "fractional": "17/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 7.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 2.5,
+                "american": "+150",
+                "fractional": "6/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.47,
+                "american": "-212",
+                "fractional": "47/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 8.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 3.65,
+                "american": "+265",
+                "fractional": "53/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.25,
+                "american": "-400",
+                "fractional": "1/4",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 9,
+        "cashout_available": true
+      },
+      {
+        "id": "1123128",
+        "name": "Canada (W) at Finland (W)",
+        "start_time": "2026-02-12 13:30",
+        "day_of_week": "Thursday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "26478",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Canada (W)",
+                "decimal": 1.0,
+                "american": "N/A",
+                "fractional": "N/A",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Finland (W)",
+                "decimal": 19.0,
+                "american": "+1800",
+                "fractional": "18/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Finland (W)",
+                "decimal": 23.0,
+                "american": "+2200",
+                "fractional": "22/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 17.0,
+                "american": "+1600",
+                "fractional": "16/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada (W)",
+                "decimal": 1.01,
+                "american": "-9999",
+                "fractional": "1/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 6.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 1.57,
+                "american": "-175",
+                "fractional": "57/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 2.45,
+                "american": "+145",
+                "fractional": "29/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada (W)",
+                "decimal": 1.33,
+                "american": "-303",
+                "fractional": "33/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Finland (W)",
+                "decimal": 12.0,
+                "american": "+1100",
+                "fractional": "11/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Total Goals Over/Under 1.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 2.05,
+                "american": "+104",
+                "fractional": "21/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.69,
+                "american": "-144",
+                "fractional": "69/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 4.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.31,
+                "american": "-322",
+                "fractional": "31/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 3.15,
+                "american": "+215",
+                "fractional": "43/20",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 6,
+        "cashout_available": true
+      },
+      {
+        "id": "1123296",
+        "name": "Hermes at KeuPa HT",
+        "start_time": "2026-02-12 16:00",
+        "day_of_week": "Thursday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "1221",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Hermes",
+                "decimal": 1.59,
+                "american": "-169",
+                "fractional": "59/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "KeuPa HT",
+                "decimal": 2.1,
+                "american": "+110",
+                "fractional": "11/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Hermes",
+                "decimal": 1.98,
+                "american": "-102",
+                "fractional": "49/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "KeuPa HT",
+                "decimal": 2.8,
+                "american": "+179",
+                "fractional": "9/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread 1.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "KeuPa HT",
+                "decimal": 1.38,
+                "american": "-263",
+                "fractional": "19/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Hermes",
+                "decimal": 2.7,
+                "american": "+170",
+                "fractional": "17/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "KeuPa HT or Draw",
+                "decimal": 1.63,
+                "american": "-158",
+                "fractional": "63/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or Hermes",
+                "decimal": 1.36,
+                "american": "-277",
+                "fractional": "9/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "KeuPa HT or Hermes",
+                "decimal": 1.18,
+                "american": "-555",
+                "fractional": "9/50",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 4,
+        "cashout_available": true
+      }
+    ],
+    "UNALLOCATED": [
+      {
+        "id": "1107995",
+        "name": "Hershey Bears at Laval Rocket",
+        "start_time": "2026-02-14 00:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "22856",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Laval Rocket",
+                "decimal": 1.74,
+                "american": "-135",
+                "fractional": "37/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Hershey Bears",
+                "decimal": 2.15,
+                "american": "+114",
+                "fractional": "23/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Hershey Bears",
+                "decimal": 2.8,
+                "american": "+179",
+                "fractional": "9/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Laval Rocket",
+                "decimal": 2.05,
+                "american": "+104",
+                "fractional": "21/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 5.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Over",
+                "decimal": 1.91,
+                "american": "-109",
+                "fractional": "91/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Under",
+                "decimal": 1.78,
+                "american": "-128",
+                "fractional": "39/50",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Hershey Bears",
+                "decimal": 3.15,
+                "american": "+215",
+                "fractional": "43/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Laval Rocket",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw or Hershey Bears",
+                "decimal": 1.65,
+                "american": "-153",
+                "fractional": "13/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Laval Rocket or Draw",
+                "decimal": 1.36,
+                "american": "-277",
+                "fractional": "9/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Laval Rocket or Hershey Bears",
+                "decimal": 1.16,
+                "american": "-625",
+                "fractional": "4/25",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 5,
+        "cashout_available": true
+      },
+      {
+        "id": "1107994",
+        "name": "Texas Stars at Grand Rapids Griffins",
+        "start_time": "2026-02-14 00:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "22856",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Texas Stars",
+                "decimal": 2.15,
+                "american": "+114",
+                "fractional": "23/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Grand Rapids Griffins",
+                "decimal": 1.65,
+                "american": "-153",
+                "fractional": "13/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Texas Stars",
+                "decimal": 2.8,
+                "american": "+179",
+                "fractional": "9/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Grand Rapids Griffins",
+                "decimal": 2.0,
+                "american": "+100",
+                "fractional": "1/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 5.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 1.8,
+                "american": "-125",
+                "fractional": "4/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.91,
+                "american": "-109",
+                "fractional": "91/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread -1.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Grand Rapids Griffins",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Texas Stars",
+                "decimal": 1.44,
+                "american": "-227",
+                "fractional": "11/25",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Texas Stars",
+                "decimal": 3.15,
+                "american": "+215",
+                "fractional": "43/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Grand Rapids Griffins",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Grand Rapids Griffins or Draw",
+                "decimal": 1.36,
+                "american": "-277",
+                "fractional": "9/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or Texas Stars",
+                "decimal": 1.67,
+                "american": "-149",
+                "fractional": "67/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Grand Rapids Griffins or Texas Stars",
+                "decimal": 1.16,
+                "american": "-625",
+                "fractional": "4/25",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 6,
+        "cashout_available": true
+      },
+      {
+        "id": "1107996",
+        "name": "Springfield Thunderbirds at Iowa Wild",
+        "start_time": "2026-02-14 01:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "22856",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Iowa Wild",
+                "decimal": 1.87,
+                "american": "-114",
+                "fractional": "87/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Springfield Thunderbirds",
+                "decimal": 1.87,
+                "american": "-114",
+                "fractional": "87/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Springfield Thunderbirds",
+                "decimal": 2.4,
+                "american": "+140",
+                "fractional": "7/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Iowa Wild",
+                "decimal": 2.3,
+                "american": "+129",
+                "fractional": "13/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Iowa Wild",
+                "decimal": 2.8,
+                "american": "+179",
+                "fractional": "9/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Springfield Thunderbirds",
+                "decimal": 2.9,
+                "american": "+190",
+                "fractional": "19/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw or Springfield Thunderbirds",
+                "decimal": 1.51,
+                "american": "-196",
+                "fractional": "51/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Iowa Wild or Draw",
+                "decimal": 1.47,
+                "american": "-212",
+                "fractional": "47/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Iowa Wild or Springfield Thunderbirds",
+                "decimal": 1.16,
+                "american": "-625",
+                "fractional": "4/25",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 4,
+        "cashout_available": true
+      },
+      {
+        "id": "1108001",
+        "name": "San Diego Gulls at Bakersfield Condors",
+        "start_time": "2026-02-14 03:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "22856",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Bakersfield Condors",
+                "decimal": 1.87,
+                "american": "-114",
+                "fractional": "87/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "San Diego Gulls",
+                "decimal": 1.87,
+                "american": "-114",
+                "fractional": "87/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Bakersfield Condors",
+                "decimal": 2.3,
+                "american": "+129",
+                "fractional": "13/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "San Diego Gulls",
+                "decimal": 2.4,
+                "american": "+140",
+                "fractional": "7/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Bakersfield Condors",
+                "decimal": 2.8,
+                "american": "+179",
+                "fractional": "9/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "San Diego Gulls",
+                "decimal": 2.8,
+                "american": "+179",
+                "fractional": "9/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Bakersfield Condors or Draw",
+                "decimal": 1.49,
+                "american": "-204",
+                "fractional": "49/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or San Diego Gulls",
+                "decimal": 1.49,
+                "american": "-204",
+                "fractional": "49/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Bakersfield Condors or San Diego Gulls",
+                "decimal": 1.16,
+                "american": "-625",
+                "fractional": "4/25",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 4,
+        "cashout_available": true
+      },
+      {
+        "id": "1107999",
+        "name": "Tucson Roadrunners at Coachella Valley Firebirds",
+        "start_time": "2026-02-14 03:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "22856",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Tucson Roadrunners",
+                "decimal": 1.98,
+                "american": "-102",
+                "fractional": "49/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Coachella Valley Firebirds",
+                "decimal": 1.77,
+                "american": "-129",
+                "fractional": "77/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Coachella Valley Firebirds",
+                "decimal": 2.25,
+                "american": "+125",
+                "fractional": "5/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Tucson Roadrunners",
+                "decimal": 2.45,
+                "american": "+145",
+                "fractional": "29/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Tucson Roadrunners",
+                "decimal": 2.9,
+                "american": "+190",
+                "fractional": "19/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Coachella Valley Firebirds",
+                "decimal": 2.7,
+                "american": "+170",
+                "fractional": "17/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw or Tucson Roadrunners",
+                "decimal": 1.54,
+                "american": "-185",
+                "fractional": "27/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Coachella Valley Firebirds or Tucson Roadrunners",
+                "decimal": 1.16,
+                "american": "-625",
+                "fractional": "4/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Coachella Valley Firebirds or Draw",
+                "decimal": 1.44,
+                "american": "-227",
+                "fractional": "11/25",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 4,
+        "cashout_available": true
+      },
+      {
+        "id": "1108003",
+        "name": "Calgary Wranglers at Manitoba Moose",
+        "start_time": "2026-02-14 20:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "22856",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Manitoba Moose",
+                "decimal": 1.77,
+                "american": "-129",
+                "fractional": "77/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Calgary Wranglers",
+                "decimal": 2.0,
+                "american": "+100",
+                "fractional": "1/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Calgary Wranglers",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Manitoba Moose",
+                "decimal": 2.15,
+                "american": "+114",
+                "fractional": "23/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Calgary Wranglers",
+                "decimal": 3.0,
+                "american": "+200",
+                "fractional": "2/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Manitoba Moose",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw or Calgary Wranglers",
+                "decimal": 1.59,
+                "american": "-169",
+                "fractional": "59/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Manitoba Moose or Calgary Wranglers",
+                "decimal": 1.16,
+                "american": "-625",
+                "fractional": "4/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Manitoba Moose or Draw",
+                "decimal": 1.43,
+                "american": "-232",
+                "fractional": "43/100",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 4,
+        "cashout_available": true
+      },
+      {
+        "id": "1107997",
+        "name": "Hartford Wolf Pack at Charlotte Checkers",
+        "start_time": "2026-02-14 21:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "22856",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Charlotte Checkers",
+                "decimal": 1.44,
+                "american": "-227",
+                "fractional": "11/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Hartford Wolf Pack",
+                "decimal": 2.7,
+                "american": "+170",
+                "fractional": "17/10",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Charlotte Checkers",
+                "decimal": 1.69,
+                "american": "-144",
+                "fractional": "69/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.25,
+                "american": "+325",
+                "fractional": "13/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Hartford Wolf Pack",
+                "decimal": 3.65,
+                "american": "+265",
+                "fractional": "53/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "1st Period Winner 3 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 2.7,
+                "american": "+170",
+                "fractional": "17/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Hartford Wolf Pack",
+                "decimal": 3.75,
+                "american": "+275",
+                "fractional": "11/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Charlotte Checkers",
+                "decimal": 2.2,
+                "american": "+120",
+                "fractional": "6/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Charlotte Checkers or Hartford Wolf Pack",
+                "decimal": 1.14,
+                "american": "-714",
+                "fractional": "7/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Charlotte Checkers or Draw",
+                "decimal": 1.22,
+                "american": "-454",
+                "fractional": "11/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or Hartford Wolf Pack",
+                "decimal": 2.0,
+                "american": "+100",
+                "fractional": "1/1",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 4,
+        "cashout_available": true
+      },
+      {
+        "id": "1103771",
+        "name": "Slovakia at Italy",
+        "start_time": "2026-02-13 11:10",
+        "day_of_week": "Friday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Italy",
+                "decimal": 12.0,
+                "american": "+1100",
+                "fractional": "11/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Slovakia",
+                "decimal": 1.03,
+                "american": "-3333",
+                "fractional": "3/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Italy",
+                "decimal": 16.0,
+                "american": "+1500",
+                "fractional": "15/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Slovakia",
+                "decimal": 1.08,
+                "american": "-1249",
+                "fractional": "2/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 10.0,
+                "american": "+900",
+                "fractional": "9/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 5.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 2.25,
+                "american": "+125",
+                "fractional": "5/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.65,
+                "american": "-153",
+                "fractional": "13/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread 2.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Italy",
+                "decimal": 2.9,
+                "american": "+190",
+                "fractional": "19/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Slovakia",
+                "decimal": 1.33,
+                "american": "-303",
+                "fractional": "33/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 4.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 3.65,
+                "american": "+265",
+                "fractional": "53/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 1.25,
+                "american": "-400",
+                "fractional": "1/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Total Goals Over/Under 6.5",
+            "type": "L",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Under",
+                "decimal": 1.61,
+                "american": "-163",
+                "fractional": "61/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Over",
+                "decimal": 2.2,
+                "american": "+120",
+                "fractional": "6/5",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 6,
+        "cashout_available": true
+      },
+      {
+        "id": "1098837",
+        "name": "Sweden at Finland",
+        "start_time": "2026-02-13 11:10",
+        "day_of_week": "Friday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Sweden",
+                "decimal": 1.5,
+                "american": "-200",
+                "fractional": "1/2",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Finland",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 4.25,
+                "american": "+325",
+                "fractional": "13/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Sweden",
+                "decimal": 1.77,
+                "american": "-129",
+                "fractional": "77/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Finland",
+                "decimal": 3.5,
+                "american": "+250",
+                "fractional": "5/2",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread 1.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Finland",
+                "decimal": 1.54,
+                "american": "-185",
+                "fractional": "27/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Sweden",
+                "decimal": 2.25,
+                "american": "+125",
+                "fractional": "5/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw or Sweden",
+                "decimal": 1.29,
+                "american": "-344",
+                "fractional": "29/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Finland or Draw",
+                "decimal": 1.95,
+                "american": "-105",
+                "fractional": "19/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Finland or Sweden",
+                "decimal": 1.2,
+                "american": "-500",
+                "fractional": "1/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread 2.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Finland",
+                "decimal": 1.29,
+                "american": "-344",
+                "fractional": "29/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Sweden",
+                "decimal": 3.25,
+                "american": "+225",
+                "fractional": "9/4",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 5,
+        "cashout_available": true
+      },
+      {
+        "id": "1103772",
+        "name": "Czechia at France",
+        "start_time": "2026-02-13 15:40",
+        "day_of_week": "Friday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Czechia",
+                "decimal": 1.04,
+                "american": "-2499",
+                "fractional": "1/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "France",
+                "decimal": 11.0,
+                "american": "+1000",
+                "fractional": "10/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "France",
+                "decimal": 15.0,
+                "american": "+1400",
+                "fractional": "14/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 11.0,
+                "american": "+1000",
+                "fractional": "10/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Czechia",
+                "decimal": 1.08,
+                "american": "-1249",
+                "fractional": "2/25",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread 2.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "France",
+                "decimal": 3.25,
+                "american": "+225",
+                "fractional": "9/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Czechia",
+                "decimal": 1.29,
+                "american": "-344",
+                "fractional": "29/100",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 3,
+        "cashout_available": true
+      },
+      {
+        "id": "1098831",
+        "name": "Switzerland at Canada",
+        "start_time": "2026-02-13 20:10",
+        "day_of_week": "Friday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Canada",
+                "decimal": 1.22,
+                "american": "-454",
+                "fractional": "11/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Switzerland",
+                "decimal": 5.0,
+                "american": "+400",
+                "fractional": "4/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 6.0,
+                "american": "+500",
+                "fractional": "5/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada",
+                "decimal": 1.29,
+                "american": "-344",
+                "fractional": "29/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Switzerland",
+                "decimal": 7.0,
+                "american": "+600",
+                "fractional": "6/1",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread -2.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Canada",
+                "decimal": 1.8,
+                "american": "-125",
+                "fractional": "4/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Switzerland",
+                "decimal": 1.87,
+                "american": "-114",
+                "fractional": "87/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw or Switzerland",
+                "decimal": 3.5,
+                "american": "+250",
+                "fractional": "5/2",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada or Draw",
+                "decimal": 1.06,
+                "american": "-1666",
+                "fractional": "3/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Canada or Switzerland",
+                "decimal": 1.11,
+                "american": "-909",
+                "fractional": "11/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Spread -1.5",
+            "type": "H",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Canada",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Switzerland",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 5,
+        "cashout_available": true
+      },
+      {
+        "id": "1098843",
+        "name": "Latvia at Germany",
+        "start_time": "2026-02-14 11:10",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Germany",
+                "decimal": 1.61,
+                "american": "-163",
+                "fractional": "61/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Latvia",
+                "decimal": 2.35,
+                "american": "+135",
+                "fractional": "27/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 4.25,
+                "american": "+325",
+                "fractional": "13/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Latvia",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Germany",
+                "decimal": 1.67,
+                "american": "-149",
+                "fractional": "67/100",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 2,
+        "cashout_available": true
+      },
+      {
+        "id": "1098842",
+        "name": "Slovakia at Sweden",
+        "start_time": "2026-02-14 11:10",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Sweden",
+                "decimal": 1.14,
+                "american": "-714",
+                "fractional": "7/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Slovakia",
+                "decimal": 5.75,
+                "american": "+475",
+                "fractional": "19/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Sweden",
+                "decimal": 1.26,
+                "american": "-384",
+                "fractional": "13/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 6.25,
+                "american": "+525",
+                "fractional": "21/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Slovakia",
+                "decimal": 7.5,
+                "american": "+650",
+                "fractional": "13/2",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Sweden or Slovakia",
+                "decimal": 1.1,
+                "american": "-999",
+                "fractional": "1/10",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or Slovakia",
+                "decimal": 3.65,
+                "american": "+265",
+                "fractional": "53/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Sweden or Draw",
+                "decimal": 1.05,
+                "american": "-1999",
+                "fractional": "1/20",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 3,
+        "cashout_available": true
+      },
+      {
+        "id": "1098835",
+        "name": "Italy at Finland",
+        "start_time": "2026-02-14 15:40",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25936",
+        "markets": [
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 17.0,
+                "american": "+1600",
+                "fractional": "16/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Finland",
+                "decimal": 1.02,
+                "american": "-4999",
+                "fractional": "1/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Italy",
+                "decimal": 21.0,
+                "american": "+2000",
+                "fractional": "20/1",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 1,
+        "cashout_available": true
+      },
+      {
+        "id": "1120683",
+        "name": "HC Dukla Jihlava at SC Kolin",
+        "start_time": "2026-02-14 15:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25569",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "SC Kolin",
+                "decimal": 1.73,
+                "american": "-136",
+                "fractional": "73/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Dukla Jihlava",
+                "decimal": 1.91,
+                "american": "-109",
+                "fractional": "91/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 3.75,
+                "american": "+275",
+                "fractional": "11/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "SC Kolin",
+                "decimal": 2.25,
+                "american": "+125",
+                "fractional": "5/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Dukla Jihlava",
+                "decimal": 2.5,
+                "american": "+150",
+                "fractional": "6/4",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 2,
+        "cashout_available": true
+      },
+      {
+        "id": "1122582",
+        "name": "HC Stadion Litomerice at HC Rt Torax Poruba",
+        "start_time": "2026-02-14 15:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25569",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Rt Torax Poruba",
+                "decimal": 1.54,
+                "american": "-185",
+                "fractional": "27/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Stadion Litomerice",
+                "decimal": 2.25,
+                "american": "+125",
+                "fractional": "5/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Stadion Litomerice",
+                "decimal": 3.0,
+                "american": "+200",
+                "fractional": "2/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Rt Torax Poruba",
+                "decimal": 1.91,
+                "american": "-109",
+                "fractional": "91/100",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 2,
+        "cashout_available": true
+      },
+      {
+        "id": "1120686",
+        "name": "HC Banik Sokolov at HC Dynamo Pardubice B",
+        "start_time": "2026-02-14 16:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25569",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Dynamo Pardubice B",
+                "decimal": 1.29,
+                "american": "-344",
+                "fractional": "29/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Banik Sokolov",
+                "decimal": 3.15,
+                "american": "+215",
+                "fractional": "43/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Banik Sokolov",
+                "decimal": 4.25,
+                "american": "+325",
+                "fractional": "13/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Dynamo Pardubice B",
+                "decimal": 1.53,
+                "american": "-188",
+                "fractional": "53/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.5,
+                "american": "+350",
+                "fractional": "7/2",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Dynamo Pardubice B or HC Banik Sokolov",
+                "decimal": 1.14,
+                "american": "-714",
+                "fractional": "7/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Dynamo Pardubice B or Draw",
+                "decimal": 1.14,
+                "american": "-714",
+                "fractional": "7/50",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or HC Banik Sokolov",
+                "decimal": 2.3,
+                "american": "+129",
+                "fractional": "13/10",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 3,
+        "cashout_available": true
+      },
+      {
+        "id": "1124189",
+        "name": "HC Slavia Prague at Vhk Vsetin",
+        "start_time": "2026-02-14 16:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25569",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Slavia Prague",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Vhk Vsetin",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Vhk Vsetin",
+                "decimal": 1.71,
+                "american": "-140",
+                "fractional": "71/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 4.0,
+                "american": "+300",
+                "fractional": "3/1",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Slavia Prague",
+                "decimal": 3.65,
+                "american": "+265",
+                "fractional": "53/20",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 2,
+        "cashout_available": true
+      },
+      {
+        "id": "1123302",
+        "name": "SK Horacka Slavia Trebic at HC Zubr Prerov",
+        "start_time": "2026-02-14 16:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25569",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Zubr Prerov",
+                "decimal": 1.93,
+                "american": "-107",
+                "fractional": "93/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "SK Horacka Slavia Trebic",
+                "decimal": 1.73,
+                "american": "-136",
+                "fractional": "73/100",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Zubr Prerov",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "SK Horacka Slavia Trebic",
+                "decimal": 2.2,
+                "american": "+120",
+                "fractional": "6/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 3.75,
+                "american": "+275",
+                "fractional": "11/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Zubr Prerov or SK Horacka Slavia Trebic",
+                "decimal": 1.2,
+                "american": "-500",
+                "fractional": "1/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or SK Horacka Slavia Trebic",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Zubr Prerov or Draw",
+                "decimal": 1.53,
+                "american": "-188",
+                "fractional": "53/100",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 3,
+        "cashout_available": true
+      },
+      {
+        "id": "1120685",
+        "name": "Tabor at HC Frydek Mistek",
+        "start_time": "2026-02-14 16:00",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25569",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Frydek Mistek",
+                "decimal": 1.63,
+                "american": "-158",
+                "fractional": "63/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Tabor",
+                "decimal": 2.05,
+                "american": "+104",
+                "fractional": "21/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "Draw",
+                "decimal": 3.85,
+                "american": "+285",
+                "fractional": "57/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Tabor",
+                "decimal": 2.75,
+                "american": "+175",
+                "fractional": "7/4",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Frydek Mistek",
+                "decimal": 2.05,
+                "american": "+104",
+                "fractional": "21/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Frydek Mistek or Draw",
+                "decimal": 1.36,
+                "american": "-277",
+                "fractional": "9/25",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or Tabor",
+                "decimal": 1.63,
+                "american": "-158",
+                "fractional": "63/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Frydek Mistek or Tabor",
+                "decimal": 1.18,
+                "american": "-555",
+                "fractional": "9/50",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 3,
+        "cashout_available": true
+      },
+      {
+        "id": "1121508",
+        "name": "PSG Berani Zlin at HC Chomutov",
+        "start_time": "2026-02-14 16:30",
+        "day_of_week": "Saturday",
+        "status": "ACTIVE",
+        "live": false,
+        "competition": "Unknown",
+        "competition_id": "25569",
+        "markets": [
+          {
+            "name": "Winner 2 Way",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Chomutov",
+                "decimal": 1.69,
+                "american": "-144",
+                "fractional": "69/100",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "PSG Berani Zlin",
+                "decimal": 1.95,
+                "american": "-105",
+                "fractional": "19/20",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Winner 3 Way (excluding OT and SO)",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "PSG Berani Zlin",
+                "decimal": 2.6,
+                "american": "+160",
+                "fractional": "8/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Chomutov",
+                "decimal": 2.15,
+                "american": "+114",
+                "fractional": "23/20",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw",
+                "decimal": 3.75,
+                "american": "+275",
+                "fractional": "11/4",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "name": "Double Chance",
+            "type": "-",
+            "status": "ACTIVE",
+            "selections": [
+              {
+                "name": "HC Chomutov or Draw",
+                "decimal": 1.4,
+                "american": "-250",
+                "fractional": "2/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "HC Chomutov or PSG Berani Zlin",
+                "decimal": 1.2,
+                "american": "-500",
+                "fractional": "1/5",
+                "status": "ACTIVE"
+              },
+              {
+                "name": "Draw or PSG Berani Zlin",
+                "decimal": 1.56,
+                "american": "-178",
+                "fractional": "14/25",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ],
+        "market_count": 3,
+        "cashout_available": true
+      }
+    ]
+  },
+  "all_events": [
+    {
+      "id": "1098397",
+      "name": "France at Switzerland",
+      "start_time": "2026-02-12 11:10",
+      "day_of_week": "Thursday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Switzerland",
+              "decimal": 1.04,
+              "american": "-2499",
+              "fractional": "1/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "France",
+              "decimal": 11.0,
+              "american": "+1000",
+              "fractional": "10/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "France",
+              "decimal": 15.0,
+              "american": "+1400",
+              "fractional": "14/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Switzerland",
+              "decimal": 1.1,
+              "american": "-999",
+              "fractional": "1/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 9.0,
+              "american": "+800",
+              "fractional": "8/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 5.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.87,
+              "american": "-114",
+              "fractional": "87/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.93,
+              "american": "-107",
+              "fractional": "93/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "France",
+              "decimal": 8.5,
+              "american": "+750",
+              "fractional": "15/2",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 3.4,
+              "american": "+240",
+              "fractional": "12/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Switzerland",
+              "decimal": 1.51,
+              "american": "-196",
+              "fractional": "51/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Total Goals Over/Under 1.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 1.91,
+              "american": "-109",
+              "fractional": "91/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.8,
+              "american": "-125",
+              "fractional": "4/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Switzerland or France",
+              "decimal": 1.03,
+              "american": "-3333",
+              "fractional": "3/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or France",
+              "decimal": 6.5,
+              "american": "+550",
+              "fractional": "11/2",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 4.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.36,
+              "american": "-277",
+              "fractional": "9/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 2.9,
+              "american": "+190",
+              "fractional": "19/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 6.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.44,
+              "american": "-227",
+              "fractional": "11/25",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 7.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.2,
+              "american": "-500",
+              "fractional": "1/5",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 9,
+      "cashout_available": true
+    },
+    {
+      "id": "1098395",
+      "name": "Canada at Czechia",
+      "start_time": "2026-02-12 15:40",
+      "day_of_week": "Thursday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Canada",
+              "decimal": 1.19,
+              "american": "-526",
+              "fractional": "19/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Czechia",
+              "decimal": 5.25,
+              "american": "+425",
+              "fractional": "17/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Czechia",
+              "decimal": 6.75,
+              "american": "+575",
+              "fractional": "23/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 6.0,
+              "american": "+500",
+              "fractional": "5/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada",
+              "decimal": 1.29,
+              "american": "-344",
+              "fractional": "29/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 6.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 1.77,
+              "american": "-129",
+              "fractional": "77/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 2.05,
+              "american": "+104",
+              "fractional": "21/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread 1.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Czechia",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 3.15,
+              "american": "+215",
+              "fractional": "43/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada",
+              "decimal": 1.73,
+              "american": "-136",
+              "fractional": "73/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Czechia",
+              "decimal": 5.5,
+              "american": "+450",
+              "fractional": "9/2",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Total Goals Over/Under 1.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.65,
+              "american": "-153",
+              "fractional": "13/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 2.1,
+              "american": "+110",
+              "fractional": "11/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Czechia or Draw",
+              "decimal": 3.5,
+              "american": "+250",
+              "fractional": "5/2",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or Canada",
+              "decimal": 1.08,
+              "american": "-1249",
+              "fractional": "2/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Czechia or Canada",
+              "decimal": 1.1,
+              "american": "-999",
+              "fractional": "1/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 4.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 3.85,
+              "american": "+285",
+              "fractional": "57/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.22,
+              "american": "-454",
+              "fractional": "11/50",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 7.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 3.0,
+              "american": "+200",
+              "fractional": "2/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.33,
+              "american": "-303",
+              "fractional": "33/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 5.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.56,
+              "american": "-178",
+              "fractional": "14/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 2.3,
+              "american": "+129",
+              "fractional": "13/10",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 10,
+      "cashout_available": true
+    },
+    {
+      "id": "1098396",
+      "name": "Denmark at Germany",
+      "start_time": "2026-02-12 20:10",
+      "day_of_week": "Thursday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Denmark",
+              "decimal": 3.15,
+              "american": "+215",
+              "fractional": "43/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Germany",
+              "decimal": 1.36,
+              "american": "-277",
+              "fractional": "9/25",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Germany",
+              "decimal": 1.57,
+              "american": "-175",
+              "fractional": "57/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Denmark",
+              "decimal": 4.25,
+              "american": "+325",
+              "fractional": "13/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.5,
+              "american": "+350",
+              "fractional": "7/2",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 5.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 2.1,
+              "american": "+110",
+              "fractional": "11/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.73,
+              "american": "-136",
+              "fractional": "73/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread -1.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Germany",
+              "decimal": 1.91,
+              "american": "-109",
+              "fractional": "91/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Denmark",
+              "decimal": 1.78,
+              "american": "-128",
+              "fractional": "39/50",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 2.7,
+              "american": "+170",
+              "fractional": "17/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Denmark",
+              "decimal": 4.25,
+              "american": "+325",
+              "fractional": "13/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Germany",
+              "decimal": 2.15,
+              "american": "+114",
+              "fractional": "23/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Total Goals Over/Under 1.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 1.77,
+              "american": "-129",
+              "fractional": "77/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.95,
+              "american": "-105",
+              "fractional": "19/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw or Denmark",
+              "decimal": 2.25,
+              "american": "+125",
+              "fractional": "5/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Germany or Draw",
+              "decimal": 1.2,
+              "american": "-500",
+              "fractional": "1/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Germany or Denmark",
+              "decimal": 1.18,
+              "american": "-555",
+              "fractional": "9/50",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 6.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 1.43,
+              "american": "-232",
+              "fractional": "43/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 2.7,
+              "american": "+170",
+              "fractional": "17/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 4.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 2.75,
+              "american": "+175",
+              "fractional": "7/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 3.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.2,
+              "american": "-500",
+              "fractional": "1/5",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 10,
+      "cashout_available": true
+    },
+    {
+      "id": "1098393",
+      "name": "USA at Latvia",
+      "start_time": "2026-02-12 20:10",
+      "day_of_week": "Thursday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "USA",
+              "decimal": 1.03,
+              "american": "-3333",
+              "fractional": "3/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Latvia",
+              "decimal": 12.0,
+              "american": "+1100",
+              "fractional": "11/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Latvia",
+              "decimal": 17.0,
+              "american": "+1600",
+              "fractional": "16/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 11.0,
+              "american": "+1000",
+              "fractional": "10/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "USA",
+              "decimal": 1.06,
+              "american": "-1666",
+              "fractional": "3/50",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 6.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 2.0,
+              "american": "+100",
+              "fractional": "1/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.8,
+              "american": "-125",
+              "fractional": "4/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread 2.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Latvia",
+              "decimal": 3.5,
+              "american": "+250",
+              "fractional": "5/2",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "USA",
+              "decimal": 1.25,
+              "american": "-400",
+              "fractional": "1/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 3.85,
+              "american": "+285",
+              "fractional": "57/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Latvia",
+              "decimal": 9.0,
+              "american": "+800",
+              "fractional": "8/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "USA",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Total Goals Over/Under 1.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.51,
+              "american": "-196",
+              "fractional": "51/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 2.4,
+              "american": "+140",
+              "fractional": "7/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 5.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 2.7,
+              "american": "+170",
+              "fractional": "17/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 7.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 2.5,
+              "american": "+150",
+              "fractional": "6/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.47,
+              "american": "-212",
+              "fractional": "47/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 8.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 3.65,
+              "american": "+265",
+              "fractional": "53/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.25,
+              "american": "-400",
+              "fractional": "1/4",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 9,
+      "cashout_available": true
+    },
+    {
+      "id": "1123128",
+      "name": "Canada (W) at Finland (W)",
+      "start_time": "2026-02-12 13:30",
+      "day_of_week": "Thursday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "26478",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Canada (W)",
+              "decimal": 1.0,
+              "american": "N/A",
+              "fractional": "N/A",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Finland (W)",
+              "decimal": 19.0,
+              "american": "+1800",
+              "fractional": "18/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Finland (W)",
+              "decimal": 23.0,
+              "american": "+2200",
+              "fractional": "22/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 17.0,
+              "american": "+1600",
+              "fractional": "16/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada (W)",
+              "decimal": 1.01,
+              "american": "-9999",
+              "fractional": "1/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 6.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 1.57,
+              "american": "-175",
+              "fractional": "57/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 2.45,
+              "american": "+145",
+              "fractional": "29/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada (W)",
+              "decimal": 1.33,
+              "american": "-303",
+              "fractional": "33/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Finland (W)",
+              "decimal": 12.0,
+              "american": "+1100",
+              "fractional": "11/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Total Goals Over/Under 1.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 2.05,
+              "american": "+104",
+              "fractional": "21/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.69,
+              "american": "-144",
+              "fractional": "69/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 4.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.31,
+              "american": "-322",
+              "fractional": "31/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 3.15,
+              "american": "+215",
+              "fractional": "43/20",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 6,
+      "cashout_available": true
+    },
+    {
+      "id": "1123296",
+      "name": "Hermes at KeuPa HT",
+      "start_time": "2026-02-12 16:00",
+      "day_of_week": "Thursday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "1221",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Hermes",
+              "decimal": 1.59,
+              "american": "-169",
+              "fractional": "59/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "KeuPa HT",
+              "decimal": 2.1,
+              "american": "+110",
+              "fractional": "11/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Hermes",
+              "decimal": 1.98,
+              "american": "-102",
+              "fractional": "49/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "KeuPa HT",
+              "decimal": 2.8,
+              "american": "+179",
+              "fractional": "9/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread 1.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "KeuPa HT",
+              "decimal": 1.38,
+              "american": "-263",
+              "fractional": "19/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Hermes",
+              "decimal": 2.7,
+              "american": "+170",
+              "fractional": "17/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "KeuPa HT or Draw",
+              "decimal": 1.63,
+              "american": "-158",
+              "fractional": "63/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or Hermes",
+              "decimal": 1.36,
+              "american": "-277",
+              "fractional": "9/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "KeuPa HT or Hermes",
+              "decimal": 1.18,
+              "american": "-555",
+              "fractional": "9/50",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 4,
+      "cashout_available": true
+    },
+    {
+      "id": "1107995",
+      "name": "Hershey Bears at Laval Rocket",
+      "start_time": "2026-02-14 00:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "22856",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Laval Rocket",
+              "decimal": 1.74,
+              "american": "-135",
+              "fractional": "37/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Hershey Bears",
+              "decimal": 2.15,
+              "american": "+114",
+              "fractional": "23/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Hershey Bears",
+              "decimal": 2.8,
+              "american": "+179",
+              "fractional": "9/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Laval Rocket",
+              "decimal": 2.05,
+              "american": "+104",
+              "fractional": "21/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 5.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Over",
+              "decimal": 1.91,
+              "american": "-109",
+              "fractional": "91/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Under",
+              "decimal": 1.78,
+              "american": "-128",
+              "fractional": "39/50",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Hershey Bears",
+              "decimal": 3.15,
+              "american": "+215",
+              "fractional": "43/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Laval Rocket",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw or Hershey Bears",
+              "decimal": 1.65,
+              "american": "-153",
+              "fractional": "13/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Laval Rocket or Draw",
+              "decimal": 1.36,
+              "american": "-277",
+              "fractional": "9/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Laval Rocket or Hershey Bears",
+              "decimal": 1.16,
+              "american": "-625",
+              "fractional": "4/25",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 5,
+      "cashout_available": true
+    },
+    {
+      "id": "1107994",
+      "name": "Texas Stars at Grand Rapids Griffins",
+      "start_time": "2026-02-14 00:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "22856",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Texas Stars",
+              "decimal": 2.15,
+              "american": "+114",
+              "fractional": "23/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Grand Rapids Griffins",
+              "decimal": 1.65,
+              "american": "-153",
+              "fractional": "13/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Texas Stars",
+              "decimal": 2.8,
+              "american": "+179",
+              "fractional": "9/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Grand Rapids Griffins",
+              "decimal": 2.0,
+              "american": "+100",
+              "fractional": "1/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 5.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 1.8,
+              "american": "-125",
+              "fractional": "4/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.91,
+              "american": "-109",
+              "fractional": "91/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread -1.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Grand Rapids Griffins",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Texas Stars",
+              "decimal": 1.44,
+              "american": "-227",
+              "fractional": "11/25",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Texas Stars",
+              "decimal": 3.15,
+              "american": "+215",
+              "fractional": "43/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Grand Rapids Griffins",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Grand Rapids Griffins or Draw",
+              "decimal": 1.36,
+              "american": "-277",
+              "fractional": "9/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or Texas Stars",
+              "decimal": 1.67,
+              "american": "-149",
+              "fractional": "67/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Grand Rapids Griffins or Texas Stars",
+              "decimal": 1.16,
+              "american": "-625",
+              "fractional": "4/25",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 6,
+      "cashout_available": true
+    },
+    {
+      "id": "1107996",
+      "name": "Springfield Thunderbirds at Iowa Wild",
+      "start_time": "2026-02-14 01:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "22856",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Iowa Wild",
+              "decimal": 1.87,
+              "american": "-114",
+              "fractional": "87/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Springfield Thunderbirds",
+              "decimal": 1.87,
+              "american": "-114",
+              "fractional": "87/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Springfield Thunderbirds",
+              "decimal": 2.4,
+              "american": "+140",
+              "fractional": "7/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Iowa Wild",
+              "decimal": 2.3,
+              "american": "+129",
+              "fractional": "13/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Iowa Wild",
+              "decimal": 2.8,
+              "american": "+179",
+              "fractional": "9/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Springfield Thunderbirds",
+              "decimal": 2.9,
+              "american": "+190",
+              "fractional": "19/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw or Springfield Thunderbirds",
+              "decimal": 1.51,
+              "american": "-196",
+              "fractional": "51/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Iowa Wild or Draw",
+              "decimal": 1.47,
+              "american": "-212",
+              "fractional": "47/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Iowa Wild or Springfield Thunderbirds",
+              "decimal": 1.16,
+              "american": "-625",
+              "fractional": "4/25",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 4,
+      "cashout_available": true
+    },
+    {
+      "id": "1108001",
+      "name": "San Diego Gulls at Bakersfield Condors",
+      "start_time": "2026-02-14 03:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "22856",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Bakersfield Condors",
+              "decimal": 1.87,
+              "american": "-114",
+              "fractional": "87/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "San Diego Gulls",
+              "decimal": 1.87,
+              "american": "-114",
+              "fractional": "87/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Bakersfield Condors",
+              "decimal": 2.3,
+              "american": "+129",
+              "fractional": "13/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "San Diego Gulls",
+              "decimal": 2.4,
+              "american": "+140",
+              "fractional": "7/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Bakersfield Condors",
+              "decimal": 2.8,
+              "american": "+179",
+              "fractional": "9/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "San Diego Gulls",
+              "decimal": 2.8,
+              "american": "+179",
+              "fractional": "9/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Bakersfield Condors or Draw",
+              "decimal": 1.49,
+              "american": "-204",
+              "fractional": "49/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or San Diego Gulls",
+              "decimal": 1.49,
+              "american": "-204",
+              "fractional": "49/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Bakersfield Condors or San Diego Gulls",
+              "decimal": 1.16,
+              "american": "-625",
+              "fractional": "4/25",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 4,
+      "cashout_available": true
+    },
+    {
+      "id": "1107999",
+      "name": "Tucson Roadrunners at Coachella Valley Firebirds",
+      "start_time": "2026-02-14 03:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "22856",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Tucson Roadrunners",
+              "decimal": 1.98,
+              "american": "-102",
+              "fractional": "49/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Coachella Valley Firebirds",
+              "decimal": 1.77,
+              "american": "-129",
+              "fractional": "77/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Coachella Valley Firebirds",
+              "decimal": 2.25,
+              "american": "+125",
+              "fractional": "5/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Tucson Roadrunners",
+              "decimal": 2.45,
+              "american": "+145",
+              "fractional": "29/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Tucson Roadrunners",
+              "decimal": 2.9,
+              "american": "+190",
+              "fractional": "19/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Coachella Valley Firebirds",
+              "decimal": 2.7,
+              "american": "+170",
+              "fractional": "17/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw or Tucson Roadrunners",
+              "decimal": 1.54,
+              "american": "-185",
+              "fractional": "27/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Coachella Valley Firebirds or Tucson Roadrunners",
+              "decimal": 1.16,
+              "american": "-625",
+              "fractional": "4/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Coachella Valley Firebirds or Draw",
+              "decimal": 1.44,
+              "american": "-227",
+              "fractional": "11/25",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 4,
+      "cashout_available": true
+    },
+    {
+      "id": "1108003",
+      "name": "Calgary Wranglers at Manitoba Moose",
+      "start_time": "2026-02-14 20:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "22856",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Manitoba Moose",
+              "decimal": 1.77,
+              "american": "-129",
+              "fractional": "77/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Calgary Wranglers",
+              "decimal": 2.0,
+              "american": "+100",
+              "fractional": "1/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Calgary Wranglers",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Manitoba Moose",
+              "decimal": 2.15,
+              "american": "+114",
+              "fractional": "23/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Calgary Wranglers",
+              "decimal": 3.0,
+              "american": "+200",
+              "fractional": "2/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Manitoba Moose",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw or Calgary Wranglers",
+              "decimal": 1.59,
+              "american": "-169",
+              "fractional": "59/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Manitoba Moose or Calgary Wranglers",
+              "decimal": 1.16,
+              "american": "-625",
+              "fractional": "4/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Manitoba Moose or Draw",
+              "decimal": 1.43,
+              "american": "-232",
+              "fractional": "43/100",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 4,
+      "cashout_available": true
+    },
+    {
+      "id": "1107997",
+      "name": "Hartford Wolf Pack at Charlotte Checkers",
+      "start_time": "2026-02-14 21:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "22856",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Charlotte Checkers",
+              "decimal": 1.44,
+              "american": "-227",
+              "fractional": "11/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Hartford Wolf Pack",
+              "decimal": 2.7,
+              "american": "+170",
+              "fractional": "17/10",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Charlotte Checkers",
+              "decimal": 1.69,
+              "american": "-144",
+              "fractional": "69/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.25,
+              "american": "+325",
+              "fractional": "13/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Hartford Wolf Pack",
+              "decimal": 3.65,
+              "american": "+265",
+              "fractional": "53/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "1st Period Winner 3 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 2.7,
+              "american": "+170",
+              "fractional": "17/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Hartford Wolf Pack",
+              "decimal": 3.75,
+              "american": "+275",
+              "fractional": "11/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Charlotte Checkers",
+              "decimal": 2.2,
+              "american": "+120",
+              "fractional": "6/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Charlotte Checkers or Hartford Wolf Pack",
+              "decimal": 1.14,
+              "american": "-714",
+              "fractional": "7/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Charlotte Checkers or Draw",
+              "decimal": 1.22,
+              "american": "-454",
+              "fractional": "11/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or Hartford Wolf Pack",
+              "decimal": 2.0,
+              "american": "+100",
+              "fractional": "1/1",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 4,
+      "cashout_available": true
+    },
+    {
+      "id": "1103771",
+      "name": "Slovakia at Italy",
+      "start_time": "2026-02-13 11:10",
+      "day_of_week": "Friday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Italy",
+              "decimal": 12.0,
+              "american": "+1100",
+              "fractional": "11/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Slovakia",
+              "decimal": 1.03,
+              "american": "-3333",
+              "fractional": "3/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Italy",
+              "decimal": 16.0,
+              "american": "+1500",
+              "fractional": "15/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Slovakia",
+              "decimal": 1.08,
+              "american": "-1249",
+              "fractional": "2/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 10.0,
+              "american": "+900",
+              "fractional": "9/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 5.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 2.25,
+              "american": "+125",
+              "fractional": "5/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.65,
+              "american": "-153",
+              "fractional": "13/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread 2.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Italy",
+              "decimal": 2.9,
+              "american": "+190",
+              "fractional": "19/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Slovakia",
+              "decimal": 1.33,
+              "american": "-303",
+              "fractional": "33/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 4.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 3.65,
+              "american": "+265",
+              "fractional": "53/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 1.25,
+              "american": "-400",
+              "fractional": "1/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Total Goals Over/Under 6.5",
+          "type": "L",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Under",
+              "decimal": 1.61,
+              "american": "-163",
+              "fractional": "61/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Over",
+              "decimal": 2.2,
+              "american": "+120",
+              "fractional": "6/5",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 6,
+      "cashout_available": true
+    },
+    {
+      "id": "1098837",
+      "name": "Sweden at Finland",
+      "start_time": "2026-02-13 11:10",
+      "day_of_week": "Friday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Sweden",
+              "decimal": 1.5,
+              "american": "-200",
+              "fractional": "1/2",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Finland",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 4.25,
+              "american": "+325",
+              "fractional": "13/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Sweden",
+              "decimal": 1.77,
+              "american": "-129",
+              "fractional": "77/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Finland",
+              "decimal": 3.5,
+              "american": "+250",
+              "fractional": "5/2",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread 1.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Finland",
+              "decimal": 1.54,
+              "american": "-185",
+              "fractional": "27/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Sweden",
+              "decimal": 2.25,
+              "american": "+125",
+              "fractional": "5/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw or Sweden",
+              "decimal": 1.29,
+              "american": "-344",
+              "fractional": "29/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Finland or Draw",
+              "decimal": 1.95,
+              "american": "-105",
+              "fractional": "19/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Finland or Sweden",
+              "decimal": 1.2,
+              "american": "-500",
+              "fractional": "1/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread 2.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Finland",
+              "decimal": 1.29,
+              "american": "-344",
+              "fractional": "29/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Sweden",
+              "decimal": 3.25,
+              "american": "+225",
+              "fractional": "9/4",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 5,
+      "cashout_available": true
+    },
+    {
+      "id": "1103772",
+      "name": "Czechia at France",
+      "start_time": "2026-02-13 15:40",
+      "day_of_week": "Friday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Czechia",
+              "decimal": 1.04,
+              "american": "-2499",
+              "fractional": "1/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "France",
+              "decimal": 11.0,
+              "american": "+1000",
+              "fractional": "10/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "France",
+              "decimal": 15.0,
+              "american": "+1400",
+              "fractional": "14/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 11.0,
+              "american": "+1000",
+              "fractional": "10/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Czechia",
+              "decimal": 1.08,
+              "american": "-1249",
+              "fractional": "2/25",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread 2.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "France",
+              "decimal": 3.25,
+              "american": "+225",
+              "fractional": "9/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Czechia",
+              "decimal": 1.29,
+              "american": "-344",
+              "fractional": "29/100",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 3,
+      "cashout_available": true
+    },
+    {
+      "id": "1098831",
+      "name": "Switzerland at Canada",
+      "start_time": "2026-02-13 20:10",
+      "day_of_week": "Friday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Canada",
+              "decimal": 1.22,
+              "american": "-454",
+              "fractional": "11/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Switzerland",
+              "decimal": 5.0,
+              "american": "+400",
+              "fractional": "4/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 6.0,
+              "american": "+500",
+              "fractional": "5/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada",
+              "decimal": 1.29,
+              "american": "-344",
+              "fractional": "29/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Switzerland",
+              "decimal": 7.0,
+              "american": "+600",
+              "fractional": "6/1",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread -2.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Canada",
+              "decimal": 1.8,
+              "american": "-125",
+              "fractional": "4/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Switzerland",
+              "decimal": 1.87,
+              "american": "-114",
+              "fractional": "87/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw or Switzerland",
+              "decimal": 3.5,
+              "american": "+250",
+              "fractional": "5/2",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada or Draw",
+              "decimal": 1.06,
+              "american": "-1666",
+              "fractional": "3/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Canada or Switzerland",
+              "decimal": 1.11,
+              "american": "-909",
+              "fractional": "11/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Spread -1.5",
+          "type": "H",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Canada",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Switzerland",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 5,
+      "cashout_available": true
+    },
+    {
+      "id": "1098843",
+      "name": "Latvia at Germany",
+      "start_time": "2026-02-14 11:10",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Germany",
+              "decimal": 1.61,
+              "american": "-163",
+              "fractional": "61/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Latvia",
+              "decimal": 2.35,
+              "american": "+135",
+              "fractional": "27/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 4.25,
+              "american": "+325",
+              "fractional": "13/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Latvia",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Germany",
+              "decimal": 1.67,
+              "american": "-149",
+              "fractional": "67/100",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 2,
+      "cashout_available": true
+    },
+    {
+      "id": "1098842",
+      "name": "Slovakia at Sweden",
+      "start_time": "2026-02-14 11:10",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Sweden",
+              "decimal": 1.14,
+              "american": "-714",
+              "fractional": "7/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Slovakia",
+              "decimal": 5.75,
+              "american": "+475",
+              "fractional": "19/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Sweden",
+              "decimal": 1.26,
+              "american": "-384",
+              "fractional": "13/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 6.25,
+              "american": "+525",
+              "fractional": "21/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Slovakia",
+              "decimal": 7.5,
+              "american": "+650",
+              "fractional": "13/2",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Sweden or Slovakia",
+              "decimal": 1.1,
+              "american": "-999",
+              "fractional": "1/10",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or Slovakia",
+              "decimal": 3.65,
+              "american": "+265",
+              "fractional": "53/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Sweden or Draw",
+              "decimal": 1.05,
+              "american": "-1999",
+              "fractional": "1/20",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 3,
+      "cashout_available": true
+    },
+    {
+      "id": "1098835",
+      "name": "Italy at Finland",
+      "start_time": "2026-02-14 15:40",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25936",
+      "markets": [
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 17.0,
+              "american": "+1600",
+              "fractional": "16/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Finland",
+              "decimal": 1.02,
+              "american": "-4999",
+              "fractional": "1/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Italy",
+              "decimal": 21.0,
+              "american": "+2000",
+              "fractional": "20/1",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 1,
+      "cashout_available": true
+    },
+    {
+      "id": "1120683",
+      "name": "HC Dukla Jihlava at SC Kolin",
+      "start_time": "2026-02-14 15:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25569",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "SC Kolin",
+              "decimal": 1.73,
+              "american": "-136",
+              "fractional": "73/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Dukla Jihlava",
+              "decimal": 1.91,
+              "american": "-109",
+              "fractional": "91/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 3.75,
+              "american": "+275",
+              "fractional": "11/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "SC Kolin",
+              "decimal": 2.25,
+              "american": "+125",
+              "fractional": "5/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Dukla Jihlava",
+              "decimal": 2.5,
+              "american": "+150",
+              "fractional": "6/4",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 2,
+      "cashout_available": true
+    },
+    {
+      "id": "1122582",
+      "name": "HC Stadion Litomerice at HC Rt Torax Poruba",
+      "start_time": "2026-02-14 15:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25569",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Rt Torax Poruba",
+              "decimal": 1.54,
+              "american": "-185",
+              "fractional": "27/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Stadion Litomerice",
+              "decimal": 2.25,
+              "american": "+125",
+              "fractional": "5/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Stadion Litomerice",
+              "decimal": 3.0,
+              "american": "+200",
+              "fractional": "2/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Rt Torax Poruba",
+              "decimal": 1.91,
+              "american": "-109",
+              "fractional": "91/100",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 2,
+      "cashout_available": true
+    },
+    {
+      "id": "1120686",
+      "name": "HC Banik Sokolov at HC Dynamo Pardubice B",
+      "start_time": "2026-02-14 16:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25569",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Dynamo Pardubice B",
+              "decimal": 1.29,
+              "american": "-344",
+              "fractional": "29/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Banik Sokolov",
+              "decimal": 3.15,
+              "american": "+215",
+              "fractional": "43/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Banik Sokolov",
+              "decimal": 4.25,
+              "american": "+325",
+              "fractional": "13/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Dynamo Pardubice B",
+              "decimal": 1.53,
+              "american": "-188",
+              "fractional": "53/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.5,
+              "american": "+350",
+              "fractional": "7/2",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Dynamo Pardubice B or HC Banik Sokolov",
+              "decimal": 1.14,
+              "american": "-714",
+              "fractional": "7/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Dynamo Pardubice B or Draw",
+              "decimal": 1.14,
+              "american": "-714",
+              "fractional": "7/50",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or HC Banik Sokolov",
+              "decimal": 2.3,
+              "american": "+129",
+              "fractional": "13/10",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 3,
+      "cashout_available": true
+    },
+    {
+      "id": "1124189",
+      "name": "HC Slavia Prague at Vhk Vsetin",
+      "start_time": "2026-02-14 16:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25569",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Slavia Prague",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Vhk Vsetin",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Vhk Vsetin",
+              "decimal": 1.71,
+              "american": "-140",
+              "fractional": "71/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 4.0,
+              "american": "+300",
+              "fractional": "3/1",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Slavia Prague",
+              "decimal": 3.65,
+              "american": "+265",
+              "fractional": "53/20",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 2,
+      "cashout_available": true
+    },
+    {
+      "id": "1123302",
+      "name": "SK Horacka Slavia Trebic at HC Zubr Prerov",
+      "start_time": "2026-02-14 16:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25569",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Zubr Prerov",
+              "decimal": 1.93,
+              "american": "-107",
+              "fractional": "93/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "SK Horacka Slavia Trebic",
+              "decimal": 1.73,
+              "american": "-136",
+              "fractional": "73/100",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Zubr Prerov",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "SK Horacka Slavia Trebic",
+              "decimal": 2.2,
+              "american": "+120",
+              "fractional": "6/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 3.75,
+              "american": "+275",
+              "fractional": "11/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Zubr Prerov or SK Horacka Slavia Trebic",
+              "decimal": 1.2,
+              "american": "-500",
+              "fractional": "1/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or SK Horacka Slavia Trebic",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Zubr Prerov or Draw",
+              "decimal": 1.53,
+              "american": "-188",
+              "fractional": "53/100",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 3,
+      "cashout_available": true
+    },
+    {
+      "id": "1120685",
+      "name": "Tabor at HC Frydek Mistek",
+      "start_time": "2026-02-14 16:00",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25569",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Frydek Mistek",
+              "decimal": 1.63,
+              "american": "-158",
+              "fractional": "63/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Tabor",
+              "decimal": 2.05,
+              "american": "+104",
+              "fractional": "21/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "Draw",
+              "decimal": 3.85,
+              "american": "+285",
+              "fractional": "57/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Tabor",
+              "decimal": 2.75,
+              "american": "+175",
+              "fractional": "7/4",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Frydek Mistek",
+              "decimal": 2.05,
+              "american": "+104",
+              "fractional": "21/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Frydek Mistek or Draw",
+              "decimal": 1.36,
+              "american": "-277",
+              "fractional": "9/25",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or Tabor",
+              "decimal": 1.63,
+              "american": "-158",
+              "fractional": "63/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Frydek Mistek or Tabor",
+              "decimal": 1.18,
+              "american": "-555",
+              "fractional": "9/50",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 3,
+      "cashout_available": true
+    },
+    {
+      "id": "1121508",
+      "name": "PSG Berani Zlin at HC Chomutov",
+      "start_time": "2026-02-14 16:30",
+      "day_of_week": "Saturday",
+      "status": "ACTIVE",
+      "live": false,
+      "competition": "Unknown",
+      "competition_id": "25569",
+      "markets": [
+        {
+          "name": "Winner 2 Way",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Chomutov",
+              "decimal": 1.69,
+              "american": "-144",
+              "fractional": "69/100",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "PSG Berani Zlin",
+              "decimal": 1.95,
+              "american": "-105",
+              "fractional": "19/20",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Winner 3 Way (excluding OT and SO)",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "PSG Berani Zlin",
+              "decimal": 2.6,
+              "american": "+160",
+              "fractional": "8/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Chomutov",
+              "decimal": 2.15,
+              "american": "+114",
+              "fractional": "23/20",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw",
+              "decimal": 3.75,
+              "american": "+275",
+              "fractional": "11/4",
+              "status": "ACTIVE"
+            }
+          ]
+        },
+        {
+          "name": "Double Chance",
+          "type": "-",
+          "status": "ACTIVE",
+          "selections": [
+            {
+              "name": "HC Chomutov or Draw",
+              "decimal": 1.4,
+              "american": "-250",
+              "fractional": "2/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "HC Chomutov or PSG Berani Zlin",
+              "decimal": 1.2,
+              "american": "-500",
+              "fractional": "1/5",
+              "status": "ACTIVE"
+            },
+            {
+              "name": "Draw or PSG Berani Zlin",
+              "decimal": 1.56,
+              "american": "-178",
+              "fractional": "14/25",
+              "status": "ACTIVE"
+            }
+          ]
+        }
+      ],
+      "market_count": 3,
+      "cashout_available": true
+    }
+  ]
+}

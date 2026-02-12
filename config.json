@@ -1,0 +1,96 @@
+{
+  "app_info": {
+    "name": "Espacejeux Odds Scraper",
+    "version": "1.0.0",
+    "description": "Real-time odds scraper for Espacejeux sports betting platform"
+  },
+
+  "endpoints": {
+    "base_url": "https://miseojeuplus.espacejeux.com",
+    "live_events": "/api/PLACEHOLDER/live/events",
+    "prematch_events": "/api/PLACEHOLDER/events",
+    "event_details": "/api/PLACEHOLDER/event/{event_id}",
+    "odds_by_event": "/api/PLACEHOLDER/odds/{event_id}",
+    "sports_list": "/api/PLACEHOLDER/sports",
+    "_comment": "Replace PLACEHOLDER with actual paths discovered using DISCOVERY.md guide"
+  },
+
+  "request_config": {
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Accept": "application/json, text/plain, */*",
+      "Accept-Language": "en-US,en;q=0.9,fr;q=0.8",
+      "Accept-Encoding": "gzip, deflate, br",
+      "Referer": "https://miseojeuplus.espacejeux.com/sports/en/",
+      "Origin": "https://miseojeuplus.espacejeux.com",
+      "DNT": "1",
+      "Connection": "keep-alive",
+      "Sec-Fetch-Dest": "empty",
+      "Sec-Fetch-Mode": "cors",
+      "Sec-Fetch-Site": "same-origin"
+    },
+    "timeout": 30,
+    "max_retries": 3,
+    "retry_delay": 2
+  },
+
+  "polling": {
+    "live_interval_seconds": 15,
+    "prematch_interval_seconds": 30,
+    "max_concurrent_requests": 5,
+    "rate_limit_delay": 1,
+    "_comment": "Adjust intervals based on your needs (10-30 seconds recommended)"
+  },
+
+  "data_storage": {
+    "output_directory": "data",
+    "live_subdirectory": "live",
+    "prematch_subdirectory": "prematch",
+    "keep_history": true,
+    "max_files_per_directory": 1000,
+    "file_naming": "{timestamp}_{type}.json",
+    "timestamp_format": "%Y%m%d_%H%M%S"
+  },
+
+  "logging": {
+    "log_directory": "logs",
+    "log_file": "scraper.log",
+    "log_level": "INFO",
+    "max_log_size_mb": 10,
+    "backup_count": 5,
+    "_levels": "DEBUG, INFO, WARNING, ERROR, CRITICAL"
+  },
+
+  "filters": {
+    "sports": [],
+    "leagues": [],
+    "min_odds": null,
+    "max_odds": null,
+    "_comment": "Leave empty arrays to fetch all. Add specific values to filter (e.g., ['soccer', 'basketball'])"
+  },
+
+  "features": {
+    "fetch_live": true,
+    "fetch_prematch": true,
+    "include_metadata": true,
+    "validate_data": true,
+    "compress_old_files": false,
+    "send_notifications": false
+  },
+
+  "error_handling": {
+    "continue_on_error": true,
+    "log_errors": true,
+    "error_notification_threshold": 5,
+    "cooldown_on_rate_limit": 60
+  },
+
+  "authentication": {
+    "required": false,
+    "type": "none",
+    "token": "",
+    "username": "",
+    "password": "",
+    "_comment": "Update if the API requires authentication"
+  }
+}
