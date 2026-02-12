@@ -1,0 +1,4214 @@
+{
+  "total_nodes": 439,
+  "likely_sports": {
+    "2": {
+      "id": "2",
+      "name": "Sports",
+      "type": "drilldownTag",
+      "path": "Sports",
+      "event_count": 0
+    },
+    "8": {
+      "id": "8",
+      "name": "Hockey",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey",
+      "event_count": 0
+    },
+    "572": {
+      "id": "572",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "1522": {
+      "id": "1522",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Monde",
+      "event_count": 0
+    },
+    "1460": {
+      "id": "1460",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Europ\u00e9en",
+      "event_count": 0
+    },
+    "21990": {
+      "id": "21990",
+      "name": "Angleterre",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Angleterre",
+      "event_count": 0
+    },
+    "1220": {
+      "id": "1220",
+      "name": "Finlande",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Finlande",
+      "event_count": 0
+    },
+    "1233": {
+      "id": "1233",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/France",
+      "event_count": 0
+    },
+    "1304": {
+      "id": "1304",
+      "name": "Norv\u00e8ge",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Norv\u00e8ge",
+      "event_count": 0
+    },
+    "25565": {
+      "id": "25565",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Pologne",
+      "event_count": 0
+    },
+    "1261": {
+      "id": "1261",
+      "name": "Slovaquie",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Slovaquie",
+      "event_count": 0
+    },
+    "1265": {
+      "id": "1265",
+      "name": "Suisse",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Suisse",
+      "event_count": 0
+    },
+    "927": {
+      "id": "927",
+      "name": "Su\u00e8de",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Su\u00e8de",
+      "event_count": 0
+    },
+    "1031": {
+      "id": "1031",
+      "name": "Tch\u00e9quie",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Tch\u00e9quie",
+      "event_count": 0
+    },
+    "3": {
+      "id": "3",
+      "name": "Football",
+      "type": "drilldownTag",
+      "path": "Sports/Football",
+      "event_count": 0
+    },
+    "13": {
+      "id": "13",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Football/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "592": {
+      "id": "592",
+      "name": "Canada",
+      "type": "drilldownTag",
+      "path": "Sports/Football/Canada",
+      "event_count": 0
+    },
+    "11": {
+      "id": "11",
+      "name": "Soccer",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer",
+      "event_count": 0
+    },
+    "611": {
+      "id": "611",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Monde",
+      "event_count": 0
+    },
+    "25276": {
+      "id": "25276",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Europ\u00e9en",
+      "event_count": 0
+    },
+    "777": {
+      "id": "777",
+      "name": "Afrique du Sud",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Afrique du Sud",
+      "event_count": 0
+    },
+    "42": {
+      "id": "42",
+      "name": "Allemagne",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Allemagne",
+      "event_count": 0
+    },
+    "1095": {
+      "id": "1095",
+      "name": "Am\u00e9rique",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique",
+      "event_count": 0
+    },
+    "598": {
+      "id": "598",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "40": {
+      "id": "40",
+      "name": "Angleterre",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre",
+      "event_count": 0
+    },
+    "744": {
+      "id": "744",
+      "name": "Arabie saoudite",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Arabie saoudite",
+      "event_count": 0
+    },
+    "1614": {
+      "id": "1614",
+      "name": "Argentine",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Argentine",
+      "event_count": 0
+    },
+    "1119": {
+      "id": "1119",
+      "name": "Asie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Asie",
+      "event_count": 0
+    },
+    "534": {
+      "id": "534",
+      "name": "Australie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Australie",
+      "event_count": 0
+    },
+    "485": {
+      "id": "485",
+      "name": "Autriche",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Autriche",
+      "event_count": 0
+    },
+    "770": {
+      "id": "770",
+      "name": "Bahre\u00efn",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bahre\u00efn",
+      "event_count": 0
+    },
+    "689": {
+      "id": "689",
+      "name": "Belgique",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Belgique",
+      "event_count": 0
+    },
+    "726": {
+      "id": "726",
+      "name": "Bosnie-Herz\u00e9govine",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bosnie-Herz\u00e9govine",
+      "event_count": 0
+    },
+    "498": {
+      "id": "498",
+      "name": "Br\u00e9sil",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil",
+      "event_count": 0
+    },
+    "691": {
+      "id": "691",
+      "name": "Bulgarie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bulgarie",
+      "event_count": 0
+    },
+    "942": {
+      "id": "942",
+      "name": "Chili",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Chili",
+      "event_count": 0
+    },
+    "930": {
+      "id": "930",
+      "name": "Chypre",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Chypre",
+      "event_count": 0
+    },
+    "1065": {
+      "id": "1065",
+      "name": "Colombie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Colombie",
+      "event_count": 0
+    },
+    "835": {
+      "id": "835",
+      "name": "Costa Rica",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Costa Rica",
+      "event_count": 0
+    },
+    "492": {
+      "id": "492",
+      "name": "Croatie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Croatie",
+      "event_count": 0
+    },
+    "469": {
+      "id": "469",
+      "name": "Danemark",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Danemark",
+      "event_count": 0
+    },
+    "682": {
+      "id": "682",
+      "name": "Ecosse",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Ecosse",
+      "event_count": 0
+    },
+    "762": {
+      "id": "762",
+      "name": "Egypte",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Egypte",
+      "event_count": 0
+    },
+    "1575": {
+      "id": "1575",
+      "name": "El Salvador",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/El Salvador",
+      "event_count": 0
+    },
+    "869": {
+      "id": "869",
+      "name": "Equateur",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Equateur",
+      "event_count": 0
+    },
+    "44": {
+      "id": "44",
+      "name": "Espagne",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Espagne",
+      "event_count": 0
+    },
+    "41": {
+      "id": "41",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/France",
+      "event_count": 0
+    },
+    "487": {
+      "id": "487",
+      "name": "Gr\u00e8ce",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Gr\u00e8ce",
+      "event_count": 0
+    },
+    "959": {
+      "id": "959",
+      "name": "Guatemala",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Guatemala",
+      "event_count": 0
+    },
+    "1248": {
+      "id": "1248",
+      "name": "Honduras",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Honduras",
+      "event_count": 0
+    },
+    "715": {
+      "id": "715",
+      "name": "Hongrie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Hongrie",
+      "event_count": 0
+    },
+    "1587": {
+      "id": "1587",
+      "name": "Inde",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Inde",
+      "event_count": 0
+    },
+    "679": {
+      "id": "679",
+      "name": "Irlande",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Irlande",
+      "event_count": 0
+    },
+    "640": {
+      "id": "640",
+      "name": "Irlande du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Irlande du Nord",
+      "event_count": 0
+    },
+    "652": {
+      "id": "652",
+      "name": "Isra\u00ebl",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Isra\u00ebl",
+      "event_count": 0
+    },
+    "43": {
+      "id": "43",
+      "name": "Italie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Italie",
+      "event_count": 0
+    },
+    "483": {
+      "id": "483",
+      "name": "Japon",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Japon",
+      "event_count": 0
+    },
+    "719": {
+      "id": "719",
+      "name": "Jordanie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Jordanie",
+      "event_count": 0
+    },
+    "798": {
+      "id": "798",
+      "name": "Mac\u00e9doine du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mac\u00e9doine du Nord",
+      "event_count": 0
+    },
+    "626": {
+      "id": "626",
+      "name": "Mexique",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mexique",
+      "event_count": 0
+    },
+    "1438": {
+      "id": "1438",
+      "name": "Panama",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Panama",
+      "event_count": 0
+    },
+    "607": {
+      "id": "607",
+      "name": "Paraguay",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Paraguay",
+      "event_count": 0
+    },
+    "1099": {
+      "id": "1099",
+      "name": "Pays de Galles",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pays de Galles",
+      "event_count": 0
+    },
+    "891": {
+      "id": "891",
+      "name": "Pays-Bas",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pays-Bas",
+      "event_count": 0
+    },
+    "519": {
+      "id": "519",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pologne",
+      "event_count": 0
+    },
+    "471": {
+      "id": "471",
+      "name": "Portugal",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Portugal",
+      "event_count": 0
+    },
+    "775": {
+      "id": "775",
+      "name": "P\u00e9rou",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/P\u00e9rou",
+      "event_count": 0
+    },
+    "490": {
+      "id": "490",
+      "name": "Roumanie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Roumanie",
+      "event_count": 0
+    },
+    "686": {
+      "id": "686",
+      "name": "Serbie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Serbie",
+      "event_count": 0
+    },
+    "721": {
+      "id": "721",
+      "name": "Slovaquie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Slovaquie",
+      "event_count": 0
+    },
+    "536": {
+      "id": "536",
+      "name": "Slov\u00e9nie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Slov\u00e9nie",
+      "event_count": 0
+    },
+    "512": {
+      "id": "512",
+      "name": "Suisse",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Suisse",
+      "event_count": 0
+    },
+    "622": {
+      "id": "622",
+      "name": "Tch\u00e9quie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Tch\u00e9quie",
+      "event_count": 0
+    },
+    "1105": {
+      "id": "1105",
+      "name": "Tha\u00eflande",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Tha\u00eflande",
+      "event_count": 0
+    },
+    "510": {
+      "id": "510",
+      "name": "Turquie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Turquie",
+      "event_count": 0
+    },
+    "792": {
+      "id": "792",
+      "name": "Uruguay",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Uruguay",
+      "event_count": 0
+    },
+    "1365": {
+      "id": "1365",
+      "name": "V\u00e9n\u00e9zuela",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/V\u00e9n\u00e9zuela",
+      "event_count": 0
+    },
+    "4": {
+      "id": "4",
+      "name": "Baseball",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball",
+      "event_count": 0
+    },
+    "594": {
+      "id": "594",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "25568": {
+      "id": "25568",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball/Monde",
+      "event_count": 0
+    },
+    "5": {
+      "id": "5",
+      "name": "Basketball",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball",
+      "event_count": 0
+    },
+    "583": {
+      "id": "583",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "1486": {
+      "id": "1486",
+      "name": "Am\u00e9rique",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique",
+      "event_count": 0
+    },
+    "1520": {
+      "id": "1520",
+      "name": "Argentine",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Argentine",
+      "event_count": 0
+    },
+    "1703": {
+      "id": "1703",
+      "name": "Australie",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Australie",
+      "event_count": 0
+    },
+    "1543": {
+      "id": "1543",
+      "name": "Br\u00e9sil",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Br\u00e9sil",
+      "event_count": 0
+    },
+    "1159": {
+      "id": "1159",
+      "name": "Croatie",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Croatie",
+      "event_count": 0
+    },
+    "1353": {
+      "id": "1353",
+      "name": "Danemark",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Danemark",
+      "event_count": 0
+    },
+    "1068": {
+      "id": "1068",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Europ\u00e9en",
+      "event_count": 0
+    },
+    "1163": {
+      "id": "1163",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/France",
+      "event_count": 0
+    },
+    "1370": {
+      "id": "1370",
+      "name": "Gr\u00e8ce",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Gr\u00e8ce",
+      "event_count": 0
+    },
+    "923": {
+      "id": "923",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Pologne",
+      "event_count": 0
+    },
+    "1334": {
+      "id": "1334",
+      "name": "R\u00e9publique de Cor\u00e9e",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/R\u00e9publique de Cor\u00e9e",
+      "event_count": 0
+    },
+    "1474": {
+      "id": "1474",
+      "name": "Su\u00e8de",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Su\u00e8de",
+      "event_count": 0
+    },
+    "1224": {
+      "id": "1224",
+      "name": "Turquie",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Turquie",
+      "event_count": 0
+    },
+    "12": {
+      "id": "12",
+      "name": "Tennis",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis",
+      "event_count": 0
+    },
+    "938": {
+      "id": "938",
+      "name": "Grand Chelem",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem",
+      "event_count": 0
+    },
+    "896": {
+      "id": "896",
+      "name": "ATP Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour",
+      "event_count": 0
+    },
+    "47": {
+      "id": "47",
+      "name": "WTA Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/WTA Tour",
+      "event_count": 0
+    },
+    "845": {
+      "id": "845",
+      "name": "ATP Challenger Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour",
+      "event_count": 0
+    },
+    "7": {
+      "id": "7",
+      "name": "Golf",
+      "type": "drilldownTag",
+      "path": "Sports/Golf",
+      "event_count": 0
+    },
+    "23": {
+      "id": "23",
+      "name": "PGA Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Golf/PGA Tour",
+      "event_count": 0
+    },
+    "23585": {
+      "id": "23585",
+      "name": "LIV Golf",
+      "type": "drilldownTag",
+      "path": "Sports/Golf/LIV Golf",
+      "event_count": 0
+    },
+    "24581": {
+      "id": "24581",
+      "name": "CMM bonifi\u00e9s",
+      "type": "drilldownTag",
+      "path": "Sports/CMM bonifi\u00e9s",
+      "event_count": 0
+    },
+    "24633": {
+      "id": "24633",
+      "name": "Tous les CMM bonifi\u00e9s",
+      "type": "drilldownTag",
+      "path": "Sports/CMM bonifi\u00e9s/Tous les CMM bonifi\u00e9s",
+      "event_count": 0
+    },
+    "476": {
+      "id": "476",
+      "name": "Esports",
+      "type": "drilldownTag",
+      "path": "Sports/Esports",
+      "event_count": 0
+    },
+    "477": {
+      "id": "477",
+      "name": "CS:GO",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/CS:GO",
+      "event_count": 0
+    },
+    "479": {
+      "id": "479",
+      "name": "Dota 2",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Dota 2",
+      "event_count": 0
+    },
+    "557": {
+      "id": "557",
+      "name": "League of Legends",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends",
+      "event_count": 0
+    },
+    "25811": {
+      "id": "25811",
+      "name": "[LoL] Esports Balkan League",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/[LoL] Esports Balkan League",
+      "event_count": 0
+    },
+    "1022": {
+      "id": "1022",
+      "name": "Rainbow Six",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Rainbow Six",
+      "event_count": 0
+    },
+    "25630": {
+      "id": "25630",
+      "name": "VALORANT",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/VALORANT",
+      "event_count": 0
+    },
+    "6": {
+      "id": "6",
+      "name": "Boxe",
+      "type": "drilldownTag",
+      "path": "Sports/Boxe",
+      "event_count": 0
+    },
+    "749": {
+      "id": "749",
+      "name": "Toute la boxe",
+      "type": "drilldownTag",
+      "path": "Sports/Boxe/Toute la boxe",
+      "event_count": 0
+    },
+    "549": {
+      "id": "549",
+      "name": "Cricket",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket",
+      "event_count": 0
+    },
+    "21814": {
+      "id": "21814",
+      "name": "Afrique du Sud",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Afrique du Sud",
+      "event_count": 0
+    },
+    "1063": {
+      "id": "1063",
+      "name": "Inde",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Inde",
+      "event_count": 0
+    },
+    "1198": {
+      "id": "1198",
+      "name": "Internationale",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Internationale",
+      "event_count": 0
+    },
+    "25817": {
+      "id": "25817",
+      "name": "Nouvelle-Z\u00e9lande",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Nouvelle-Z\u00e9lande",
+      "event_count": 0
+    },
+    "21962": {
+      "id": "21962",
+      "name": "Curling",
+      "type": "drilldownTag",
+      "path": "Sports/Curling",
+      "event_count": 0
+    },
+    "23330": {
+      "id": "23330",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Curling/Monde",
+      "event_count": 0
+    },
+    "501": {
+      "id": "501",
+      "name": "Fl\u00e9chettes",
+      "type": "drilldownTag",
+      "path": "Sports/Fl\u00e9chettes",
+      "event_count": 0
+    },
+    "578": {
+      "id": "578",
+      "name": "Internationale",
+      "type": "drilldownTag",
+      "path": "Sports/Fl\u00e9chettes/Internationale",
+      "event_count": 0
+    },
+    "550": {
+      "id": "550",
+      "name": "Handball",
+      "type": "drilldownTag",
+      "path": "Sports/Handball",
+      "event_count": 0
+    },
+    "986": {
+      "id": "986",
+      "name": "Danemark",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Danemark",
+      "event_count": 0
+    },
+    "973": {
+      "id": "973",
+      "name": "Espagne",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Espagne",
+      "event_count": 0
+    },
+    "1057": {
+      "id": "1057",
+      "name": "Europe",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Europe",
+      "event_count": 0
+    },
+    "1194": {
+      "id": "1194",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/France",
+      "event_count": 0
+    },
+    "24949": {
+      "id": "24949",
+      "name": "Lacrosse",
+      "type": "drilldownTag",
+      "path": "Sports/Lacrosse",
+      "event_count": 0
+    },
+    "24950": {
+      "id": "24950",
+      "name": "Etats-Unis",
+      "type": "drilldownTag",
+      "path": "Sports/Lacrosse/Etats-Unis",
+      "event_count": 0
+    },
+    "9": {
+      "id": "9",
+      "name": "MMA",
+      "type": "drilldownTag",
+      "path": "Sports/MMA",
+      "event_count": 0
+    },
+    "32": {
+      "id": "32",
+      "name": "Tous les MMA",
+      "type": "drilldownTag",
+      "path": "Sports/MMA/Tous les MMA",
+      "event_count": 0
+    },
+    "21818": {
+      "id": "21818",
+      "name": "Non sportif",
+      "type": "drilldownTag",
+      "path": "Sports/Non sportif",
+      "event_count": 0
+    },
+    "21819": {
+      "id": "21819",
+      "name": "Cin\u00e9ma & T\u00e9l\u00e9vision",
+      "type": "drilldownTag",
+      "path": "Sports/Non sportif/Cin\u00e9ma & T\u00e9l\u00e9vision",
+      "event_count": 0
+    },
+    "523": {
+      "id": "523",
+      "name": "Rugby League",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League",
+      "event_count": 0
+    },
+    "827": {
+      "id": "827",
+      "name": "Angleterre",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Angleterre",
+      "event_count": 0
+    },
+    "576": {
+      "id": "576",
+      "name": "Australie",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Australie",
+      "event_count": 0
+    },
+    "23997": {
+      "id": "23997",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Monde",
+      "event_count": 0
+    },
+    "540": {
+      "id": "540",
+      "name": "Rugby Union",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union",
+      "event_count": 0
+    },
+    "855": {
+      "id": "855",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/Europ\u00e9en",
+      "event_count": 0
+    },
+    "857": {
+      "id": "857",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/France",
+      "event_count": 0
+    },
+    "541": {
+      "id": "541",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/Monde",
+      "event_count": 0
+    },
+    "543": {
+      "id": "543",
+      "name": "Snooker",
+      "type": "drilldownTag",
+      "path": "Sports/Snooker",
+      "event_count": 0
+    },
+    "746": {
+      "id": "746",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Snooker/Monde",
+      "event_count": 0
+    },
+    "23190": {
+      "id": "23190",
+      "name": "Sports d'hiver",
+      "type": "drilldownTag",
+      "path": "Sports/Sports d'hiver",
+      "event_count": 0
+    },
+    "26685": {
+      "id": "26685",
+      "name": "Jeux olympiques",
+      "type": "drilldownTag",
+      "path": "Sports/Sports d'hiver/Jeux olympiques",
+      "event_count": 0
+    },
+    "10": {
+      "id": "10",
+      "name": "Sports motoris\u00e9s",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s",
+      "event_count": 0
+    },
+    "789": {
+      "id": "789",
+      "name": "Formule 1",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s/Formule 1",
+      "event_count": 0
+    },
+    "35": {
+      "id": "35",
+      "name": "NASCAR",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s/NASCAR",
+      "event_count": 0
+    },
+    "580": {
+      "id": "580",
+      "name": "Tennis de table",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table",
+      "event_count": 0
+    },
+    "25947": {
+      "id": "25947",
+      "name": "WTT Star Contender",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table/WTT Star Contender",
+      "event_count": 0
+    },
+    "552": {
+      "id": "552",
+      "name": "Volleyball",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball",
+      "event_count": 0
+    },
+    "1726": {
+      "id": "1726",
+      "name": "Argentine",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Argentine",
+      "event_count": 0
+    },
+    "1482": {
+      "id": "1482",
+      "name": "Br\u00e9sil",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Br\u00e9sil",
+      "event_count": 0
+    },
+    "965": {
+      "id": "965",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Europ\u00e9en",
+      "event_count": 0
+    },
+    "1274": {
+      "id": "1274",
+      "name": "Finlande",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Finlande",
+      "event_count": 0
+    },
+    "1182": {
+      "id": "1182",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/France",
+      "event_count": 0
+    },
+    "1417": {
+      "id": "1417",
+      "name": "Gr\u00e8ce",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Gr\u00e8ce",
+      "event_count": 0
+    },
+    "1429": {
+      "id": "1429",
+      "name": "Pays-Bas",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Pays-Bas",
+      "event_count": 0
+    },
+    "1046": {
+      "id": "1046",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Pologne",
+      "event_count": 0
+    },
+    "1423": {
+      "id": "1423",
+      "name": "Suisse",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Suisse",
+      "event_count": 0
+    },
+    "1165": {
+      "id": "1165",
+      "name": "Tch\u00e9quie",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Tch\u00e9quie",
+      "event_count": 0
+    }
+  },
+  "all_nodes": {
+    "2": {
+      "id": "2",
+      "name": "Sports",
+      "type": "drilldownTag",
+      "path": "Sports",
+      "event_count": 0
+    },
+    "8": {
+      "id": "8",
+      "name": "Hockey",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey",
+      "event_count": 0
+    },
+    "572": {
+      "id": "572",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "574": {
+      "id": "574",
+      "name": "NHL",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Am\u00e9rique du Nord/NHL",
+      "event_count": 0
+    },
+    "22856": {
+      "id": "22856",
+      "name": "AHL",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Am\u00e9rique du Nord/AHL",
+      "event_count": 0
+    },
+    "21968": {
+      "id": "21968",
+      "name": "NCAA",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Am\u00e9rique du Nord/NCAA",
+      "event_count": 0
+    },
+    "24733": {
+      "id": "24733",
+      "name": "LPHF",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Am\u00e9rique du Nord/LPHF",
+      "event_count": 0
+    },
+    "1522": {
+      "id": "1522",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Monde",
+      "event_count": 0
+    },
+    "25927": {
+      "id": "25927",
+      "name": "Jeux Olympiques",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Monde/Jeux Olympiques",
+      "event_count": 0
+    },
+    "26463": {
+      "id": "26463",
+      "name": "Jeux Olympiques, Femmes",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Monde/Jeux Olympiques, Femmes",
+      "event_count": 0
+    },
+    "1460": {
+      "id": "1460",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Europ\u00e9en",
+      "event_count": 0
+    },
+    "22625": {
+      "id": "22625",
+      "name": "Ligue des Champions",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Europ\u00e9en/Ligue des Champions",
+      "event_count": 0
+    },
+    "21990": {
+      "id": "21990",
+      "name": "Angleterre",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Angleterre",
+      "event_count": 0
+    },
+    "25330": {
+      "id": "25330",
+      "name": "Angleterre Ligue Elite",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Angleterre/Angleterre Ligue Elite",
+      "event_count": 0
+    },
+    "1220": {
+      "id": "1220",
+      "name": "Finlande",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Finlande",
+      "event_count": 0
+    },
+    "1263": {
+      "id": "1263",
+      "name": "Finlande Liiga",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Finlande/Finlande Liiga",
+      "event_count": 0
+    },
+    "1221": {
+      "id": "1221",
+      "name": "Finlande Mestis",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Finlande/Finlande Mestis",
+      "event_count": 0
+    },
+    "1233": {
+      "id": "1233",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/France",
+      "event_count": 0
+    },
+    "1234": {
+      "id": "1234",
+      "name": "France Ligue Magnus",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/France/France Ligue Magnus",
+      "event_count": 0
+    },
+    "1304": {
+      "id": "1304",
+      "name": "Norv\u00e8ge",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Norv\u00e8ge",
+      "event_count": 0
+    },
+    "1305": {
+      "id": "1305",
+      "name": "Norv\u00e8ge GET-ligaen",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Norv\u00e8ge/Norv\u00e8ge GET-ligaen",
+      "event_count": 0
+    },
+    "25565": {
+      "id": "25565",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Pologne",
+      "event_count": 0
+    },
+    "25566": {
+      "id": "25566",
+      "name": "Pologne Extraliga",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Pologne/Pologne Extraliga",
+      "event_count": 0
+    },
+    "1261": {
+      "id": "1261",
+      "name": "Slovaquie",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Slovaquie",
+      "event_count": 0
+    },
+    "1262": {
+      "id": "1262",
+      "name": "Slovaquie Extraliga",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Slovaquie/Slovaquie Extraliga",
+      "event_count": 0
+    },
+    "1265": {
+      "id": "1265",
+      "name": "Suisse",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Suisse",
+      "event_count": 0
+    },
+    "1266": {
+      "id": "1266",
+      "name": "Suisse LNA",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Suisse/Suisse LNA",
+      "event_count": 0
+    },
+    "25671": {
+      "id": "25671",
+      "name": "Suisse Swiss League",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Suisse/Suisse Swiss League",
+      "event_count": 0
+    },
+    "927": {
+      "id": "927",
+      "name": "Su\u00e8de",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Su\u00e8de",
+      "event_count": 0
+    },
+    "928": {
+      "id": "928",
+      "name": "Su\u00e8de SHL",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Su\u00e8de/Su\u00e8de SHL",
+      "event_count": 0
+    },
+    "1031": {
+      "id": "1031",
+      "name": "Tch\u00e9quie",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Tch\u00e9quie",
+      "event_count": 0
+    },
+    "25564": {
+      "id": "25564",
+      "name": "R\u00e9publique tch\u00e8que Chance Liga",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Tch\u00e9quie/R\u00e9publique tch\u00e8que Chance Liga",
+      "event_count": 0
+    },
+    "1032": {
+      "id": "1032",
+      "name": "R\u00e9publique tch\u00e8que Extraliga",
+      "type": "drilldownTag",
+      "path": "Sports/Hockey/Tch\u00e9quie/R\u00e9publique tch\u00e8que Extraliga",
+      "event_count": 0
+    },
+    "3": {
+      "id": "3",
+      "name": "Football",
+      "type": "drilldownTag",
+      "path": "Sports/Football",
+      "event_count": 0
+    },
+    "13": {
+      "id": "13",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Football/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "55": {
+      "id": "55",
+      "name": "NFL",
+      "type": "drilldownTag",
+      "path": "Sports/Football/Am\u00e9rique du Nord/NFL",
+      "event_count": 0
+    },
+    "58": {
+      "id": "58",
+      "name": "NCAA Football",
+      "type": "drilldownTag",
+      "path": "Sports/Football/Am\u00e9rique du Nord/NCAA Football",
+      "event_count": 0
+    },
+    "592": {
+      "id": "592",
+      "name": "Canada",
+      "type": "drilldownTag",
+      "path": "Sports/Football/Canada",
+      "event_count": 0
+    },
+    "593": {
+      "id": "593",
+      "name": "CFL",
+      "type": "drilldownTag",
+      "path": "Sports/Football/Canada/CFL",
+      "event_count": 0
+    },
+    "11": {
+      "id": "11",
+      "name": "Soccer",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer",
+      "event_count": 0
+    },
+    "611": {
+      "id": "611",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Monde",
+      "event_count": 0
+    },
+    "23370": {
+      "id": "23370",
+      "name": "Coupe du monde",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Monde/Coupe du monde",
+      "event_count": 0
+    },
+    "25276": {
+      "id": "25276",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Europ\u00e9en",
+      "event_count": 0
+    },
+    "25277": {
+      "id": "25277",
+      "name": "Ligue des champions de l'UEFA",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Europ\u00e9en/Ligue des champions de l'UEFA",
+      "event_count": 0
+    },
+    "25278": {
+      "id": "25278",
+      "name": "Ligue Europa de l'UEFA",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Europ\u00e9en/Ligue Europa de l'UEFA",
+      "event_count": 0
+    },
+    "25279": {
+      "id": "25279",
+      "name": "Ligue Europa Conf\u00e9rence de l'UEFA",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Europ\u00e9en/Ligue Europa Conf\u00e9rence de l'UEFA",
+      "event_count": 0
+    },
+    "25280": {
+      "id": "25280",
+      "name": "Ligue des champions f\u00e9minine de l'UEFA",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Europ\u00e9en/Ligue des champions f\u00e9minine de l'UEFA",
+      "event_count": 0
+    },
+    "25963": {
+      "id": "25963",
+      "name": "Qualification Coupe du Monde de l'UEFA",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Europ\u00e9en/Qualification Coupe du Monde de l'UEFA",
+      "event_count": 0
+    },
+    "777": {
+      "id": "777",
+      "name": "Afrique du Sud",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Afrique du Sud",
+      "event_count": 0
+    },
+    "778": {
+      "id": "778",
+      "name": "Afrique du Sud Premier Soccer League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Afrique du Sud/Afrique du Sud Premier Soccer League",
+      "event_count": 0
+    },
+    "42": {
+      "id": "42",
+      "name": "Allemagne",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Allemagne",
+      "event_count": 0
+    },
+    "134": {
+      "id": "134",
+      "name": "Allemagne Bundesliga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Allemagne/Allemagne Bundesliga",
+      "event_count": 0
+    },
+    "135": {
+      "id": "135",
+      "name": "Allemagne Bundesliga 2",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Allemagne/Allemagne Bundesliga 2",
+      "event_count": 0
+    },
+    "982": {
+      "id": "982",
+      "name": "Allemagne Liga 3",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Allemagne/Allemagne Liga 3",
+      "event_count": 0
+    },
+    "1095": {
+      "id": "1095",
+      "name": "Am\u00e9rique",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique",
+      "event_count": 0
+    },
+    "24877": {
+      "id": "24877",
+      "name": "CONCACAF Champions Cup",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique/CONCACAF Champions Cup",
+      "event_count": 0
+    },
+    "22020": {
+      "id": "22020",
+      "name": "Recopa Sudamericana",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique/Recopa Sudamericana",
+      "event_count": 0
+    },
+    "1096": {
+      "id": "1096",
+      "name": "Copa Libertadores",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique/Copa Libertadores",
+      "event_count": 0
+    },
+    "1451": {
+      "id": "1451",
+      "name": "Copa Sudamericana",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique/Copa Sudamericana",
+      "event_count": 0
+    },
+    "598": {
+      "id": "598",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "599": {
+      "id": "599",
+      "name": "MLS",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Am\u00e9rique du Nord/MLS",
+      "event_count": 0
+    },
+    "40": {
+      "id": "40",
+      "name": "Angleterre",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre",
+      "event_count": 0
+    },
+    "125": {
+      "id": "125",
+      "name": "Angleterre Premier League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre Premier League",
+      "event_count": 0
+    },
+    "127": {
+      "id": "127",
+      "name": "Angleterre FA Cup",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre FA Cup",
+      "event_count": 0
+    },
+    "128": {
+      "id": "128",
+      "name": "Angleterre League Cup",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre League Cup",
+      "event_count": 0
+    },
+    "126": {
+      "id": "126",
+      "name": "Angleterre Champ.",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre Champ.",
+      "event_count": 0
+    },
+    "945": {
+      "id": "945",
+      "name": "Angleterre League 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre League 1",
+      "event_count": 0
+    },
+    "946": {
+      "id": "946",
+      "name": "Angleterre League 2",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre League 2",
+      "event_count": 0
+    },
+    "1027": {
+      "id": "1027",
+      "name": "Angleterre FA Super League f\u00e9minine",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre FA Super League f\u00e9minine",
+      "event_count": 0
+    },
+    "26443": {
+      "id": "26443",
+      "name": "Angleterre National League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre National League",
+      "event_count": 0
+    },
+    "24545": {
+      "id": "24545",
+      "name": "Angleterre National League North",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre National League North",
+      "event_count": 0
+    },
+    "24540": {
+      "id": "24540",
+      "name": "Angleterre National League South",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Angleterre/Angleterre National League South",
+      "event_count": 0
+    },
+    "744": {
+      "id": "744",
+      "name": "Arabie saoudite",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Arabie saoudite",
+      "event_count": 0
+    },
+    "745": {
+      "id": "745",
+      "name": "Arabie saoudite Professional League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Arabie saoudite/Arabie saoudite Professional League",
+      "event_count": 0
+    },
+    "1614": {
+      "id": "1614",
+      "name": "Argentine",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Argentine",
+      "event_count": 0
+    },
+    "22360": {
+      "id": "22360",
+      "name": "Argentine Superliga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Argentine/Argentine Superliga",
+      "event_count": 0
+    },
+    "1616": {
+      "id": "1616",
+      "name": "Argentine Primera Nacional",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Argentine/Argentine Primera Nacional",
+      "event_count": 0
+    },
+    "1119": {
+      "id": "1119",
+      "name": "Asie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Asie",
+      "event_count": 0
+    },
+    "25206": {
+      "id": "25206",
+      "name": "AFC Ligue des champions 2",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Asie/AFC Ligue des champions 2",
+      "event_count": 0
+    },
+    "534": {
+      "id": "534",
+      "name": "Australie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Australie",
+      "event_count": 0
+    },
+    "535": {
+      "id": "535",
+      "name": "Australie A-League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Australie/Australie A-League",
+      "event_count": 0
+    },
+    "1084": {
+      "id": "1084",
+      "name": "Australie NPL NSW",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Australie/Australie NPL NSW",
+      "event_count": 0
+    },
+    "1086": {
+      "id": "1086",
+      "name": "Australie NPL Victoria",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Australie/Australie NPL Victoria",
+      "event_count": 0
+    },
+    "25613": {
+      "id": "25613",
+      "name": "Australie W-League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Australie/Australie W-League",
+      "event_count": 0
+    },
+    "485": {
+      "id": "485",
+      "name": "Autriche",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Autriche",
+      "event_count": 0
+    },
+    "935": {
+      "id": "935",
+      "name": "Autriche Bundesliga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Autriche/Autriche Bundesliga",
+      "event_count": 0
+    },
+    "770": {
+      "id": "770",
+      "name": "Bahre\u00efn",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bahre\u00efn",
+      "event_count": 0
+    },
+    "771": {
+      "id": "771",
+      "name": "Bahre\u00efn Premier League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bahre\u00efn/Bahre\u00efn Premier League",
+      "event_count": 0
+    },
+    "689": {
+      "id": "689",
+      "name": "Belgique",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Belgique",
+      "event_count": 0
+    },
+    "767": {
+      "id": "767",
+      "name": "Belgique Pro League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Belgique/Belgique Pro League",
+      "event_count": 0
+    },
+    "690": {
+      "id": "690",
+      "name": "Coupe de Belgique",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Belgique/Coupe de Belgique",
+      "event_count": 0
+    },
+    "718": {
+      "id": "718",
+      "name": "Belgique Division 1B",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Belgique/Belgique Division 1B",
+      "event_count": 0
+    },
+    "726": {
+      "id": "726",
+      "name": "Bosnie-Herz\u00e9govine",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bosnie-Herz\u00e9govine",
+      "event_count": 0
+    },
+    "1399": {
+      "id": "1399",
+      "name": "Bosnie-Herz\u00e9govine Kup",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bosnie-Herz\u00e9govine/Bosnie-Herz\u00e9govine Kup",
+      "event_count": 0
+    },
+    "498": {
+      "id": "498",
+      "name": "Br\u00e9sil",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil",
+      "event_count": 0
+    },
+    "774": {
+      "id": "774",
+      "name": "Br\u00e9sil S\u00e9rie A",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil S\u00e9rie A",
+      "event_count": 0
+    },
+    "784": {
+      "id": "784",
+      "name": "Br\u00e9sil S\u00e9rie B",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil S\u00e9rie B",
+      "event_count": 0
+    },
+    "21843": {
+      "id": "21843",
+      "name": "Br\u00e9sil Campeonato Amazonense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Amazonense",
+      "event_count": 0
+    },
+    "21821": {
+      "id": "21821",
+      "name": "Br\u00e9sil Campeonato Baiano",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Baiano",
+      "event_count": 0
+    },
+    "786": {
+      "id": "786",
+      "name": "Br\u00e9sil Campeonato Brasiliense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Brasiliense",
+      "event_count": 0
+    },
+    "25797": {
+      "id": "25797",
+      "name": "Br\u00e9sil Campeonato Capixaba",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Capixaba",
+      "event_count": 0
+    },
+    "500": {
+      "id": "500",
+      "name": "Br\u00e9sil Campeonato Carioca",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Carioca",
+      "event_count": 0
+    },
+    "499": {
+      "id": "499",
+      "name": "Br\u00e9sil Campeonato Cearense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Cearense",
+      "event_count": 0
+    },
+    "25788": {
+      "id": "25788",
+      "name": "Br\u00e9sil Campeonato Ga\u00facho",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Ga\u00facho",
+      "event_count": 0
+    },
+    "25795": {
+      "id": "25795",
+      "name": "Br\u00e9sil Campeonato Goiano",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Goiano",
+      "event_count": 0
+    },
+    "738": {
+      "id": "738",
+      "name": "Br\u00e9sil Campeonato Maranhense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Maranhense",
+      "event_count": 0
+    },
+    "25796": {
+      "id": "25796",
+      "name": "Br\u00e9sil Campeonato Mato-Grossense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Mato-Grossense",
+      "event_count": 0
+    },
+    "650": {
+      "id": "650",
+      "name": "Br\u00e9sil Campeonato Mineiro",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Mineiro",
+      "event_count": 0
+    },
+    "736": {
+      "id": "736",
+      "name": "Br\u00e9sil Campeonato Paraense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Paraense",
+      "event_count": 0
+    },
+    "737": {
+      "id": "737",
+      "name": "Br\u00e9sil Campeonato Paraibano",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Paraibano",
+      "event_count": 0
+    },
+    "25789": {
+      "id": "25789",
+      "name": "Br\u00e9sil Campeonato Paranaense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Paranaense",
+      "event_count": 0
+    },
+    "605": {
+      "id": "605",
+      "name": "Br\u00e9sil Campeonato Paulista",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Paulista",
+      "event_count": 0
+    },
+    "787": {
+      "id": "787",
+      "name": "Br\u00e9sil Campeonato Sergipano",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Sergipano",
+      "event_count": 0
+    },
+    "25793": {
+      "id": "25793",
+      "name": "Br\u00e9sil Campeonato Sul-Mato-Grossense",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Br\u00e9sil/Br\u00e9sil Campeonato Sul-Mato-Grossense",
+      "event_count": 0
+    },
+    "691": {
+      "id": "691",
+      "name": "Bulgarie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bulgarie",
+      "event_count": 0
+    },
+    "781": {
+      "id": "781",
+      "name": "Bulgarie Parva liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bulgarie/Bulgarie Parva liga",
+      "event_count": 0
+    },
+    "1407": {
+      "id": "1407",
+      "name": "Bulgarie Kupa",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bulgarie/Bulgarie Kupa",
+      "event_count": 0
+    },
+    "782": {
+      "id": "782",
+      "name": "Bulgarie Vtora liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Bulgarie/Bulgarie Vtora liga",
+      "event_count": 0
+    },
+    "942": {
+      "id": "942",
+      "name": "Chili",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Chili",
+      "event_count": 0
+    },
+    "943": {
+      "id": "943",
+      "name": "Chili Campeonato Nacional",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Chili/Chili Campeonato Nacional",
+      "event_count": 0
+    },
+    "930": {
+      "id": "930",
+      "name": "Chypre",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Chypre",
+      "event_count": 0
+    },
+    "931": {
+      "id": "931",
+      "name": "Chypre Division 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Chypre/Chypre Division 1",
+      "event_count": 0
+    },
+    "1065": {
+      "id": "1065",
+      "name": "Colombie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Colombie",
+      "event_count": 0
+    },
+    "1066": {
+      "id": "1066",
+      "name": "Colombie Categoria Primera A",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Colombie/Colombie Categoria Primera A",
+      "event_count": 0
+    },
+    "1101": {
+      "id": "1101",
+      "name": "Colombie Categoria Primera B",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Colombie/Colombie Categoria Primera B",
+      "event_count": 0
+    },
+    "835": {
+      "id": "835",
+      "name": "Costa Rica",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Costa Rica",
+      "event_count": 0
+    },
+    "836": {
+      "id": "836",
+      "name": "Costa Rica Liga FPD",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Costa Rica/Costa Rica Liga FPD",
+      "event_count": 0
+    },
+    "1043": {
+      "id": "1043",
+      "name": "Costa Rica Liga de Ascenso",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Costa Rica/Costa Rica Liga de Ascenso",
+      "event_count": 0
+    },
+    "492": {
+      "id": "492",
+      "name": "Croatie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Croatie",
+      "event_count": 0
+    },
+    "493": {
+      "id": "493",
+      "name": "Croatie Prva HNL",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Croatie/Croatie Prva HNL",
+      "event_count": 0
+    },
+    "469": {
+      "id": "469",
+      "name": "Danemark",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Danemark",
+      "event_count": 0
+    },
+    "470": {
+      "id": "470",
+      "name": "Danemark Superliga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Danemark/Danemark Superliga",
+      "event_count": 0
+    },
+    "979": {
+      "id": "979",
+      "name": "Coupe du Danemark",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Danemark/Coupe du Danemark",
+      "event_count": 0
+    },
+    "682": {
+      "id": "682",
+      "name": "Ecosse",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Ecosse",
+      "event_count": 0
+    },
+    "683": {
+      "id": "683",
+      "name": "Ecosse Premiership",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Ecosse/Ecosse Premiership",
+      "event_count": 0
+    },
+    "1448": {
+      "id": "1448",
+      "name": "Ecosse FA Cup",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Ecosse/Ecosse FA Cup",
+      "event_count": 0
+    },
+    "1349": {
+      "id": "1349",
+      "name": "Ecosse Championship",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Ecosse/Ecosse Championship",
+      "event_count": 0
+    },
+    "1350": {
+      "id": "1350",
+      "name": "Ecosse League One",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Ecosse/Ecosse League One",
+      "event_count": 0
+    },
+    "1352": {
+      "id": "1352",
+      "name": "Ecosse League Two",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Ecosse/Ecosse League Two",
+      "event_count": 0
+    },
+    "762": {
+      "id": "762",
+      "name": "Egypte",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Egypte",
+      "event_count": 0
+    },
+    "763": {
+      "id": "763",
+      "name": "Egypte Premier League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Egypte/Egypte Premier League",
+      "event_count": 0
+    },
+    "1575": {
+      "id": "1575",
+      "name": "El Salvador",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/El Salvador",
+      "event_count": 0
+    },
+    "1576": {
+      "id": "1576",
+      "name": "El Salvador Primera Divisi\u00f3n",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/El Salvador/El Salvador Primera Divisi\u00f3n",
+      "event_count": 0
+    },
+    "869": {
+      "id": "869",
+      "name": "Equateur",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Equateur",
+      "event_count": 0
+    },
+    "870": {
+      "id": "870",
+      "name": "Equateur Liga PRO Serie A",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Equateur/Equateur Liga PRO Serie A",
+      "event_count": 0
+    },
+    "44": {
+      "id": "44",
+      "name": "Espagne",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Espagne",
+      "event_count": 0
+    },
+    "143": {
+      "id": "143",
+      "name": "Espagne La Liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Espagne/Espagne La Liga",
+      "event_count": 0
+    },
+    "145": {
+      "id": "145",
+      "name": "Copa del Rey",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Espagne/Copa del Rey",
+      "event_count": 0
+    },
+    "144": {
+      "id": "144",
+      "name": "Espagne Segunda Divisi\u00f3n",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Espagne/Espagne Segunda Divisi\u00f3n",
+      "event_count": 0
+    },
+    "25288": {
+      "id": "25288",
+      "name": "Espagne Segunda Federacion",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Espagne/Espagne Segunda Federacion",
+      "event_count": 0
+    },
+    "41": {
+      "id": "41",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/France",
+      "event_count": 0
+    },
+    "130": {
+      "id": "130",
+      "name": "France Ligue 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/France/France Ligue 1",
+      "event_count": 0
+    },
+    "834": {
+      "id": "834",
+      "name": "France Ligue 2",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/France/France Ligue 2",
+      "event_count": 0
+    },
+    "929": {
+      "id": "929",
+      "name": "France National",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/France/France National",
+      "event_count": 0
+    },
+    "487": {
+      "id": "487",
+      "name": "Gr\u00e8ce",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Gr\u00e8ce",
+      "event_count": 0
+    },
+    "488": {
+      "id": "488",
+      "name": "Gr\u00e8ce Super League 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Gr\u00e8ce/Gr\u00e8ce Super League 1",
+      "event_count": 0
+    },
+    "1706": {
+      "id": "1706",
+      "name": "Gr\u00e8ce Super League 2",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Gr\u00e8ce/Gr\u00e8ce Super League 2",
+      "event_count": 0
+    },
+    "959": {
+      "id": "959",
+      "name": "Guatemala",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Guatemala",
+      "event_count": 0
+    },
+    "960": {
+      "id": "960",
+      "name": "Guatemala Liga Nacional",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Guatemala/Guatemala Liga Nacional",
+      "event_count": 0
+    },
+    "1248": {
+      "id": "1248",
+      "name": "Honduras",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Honduras",
+      "event_count": 0
+    },
+    "1249": {
+      "id": "1249",
+      "name": "Honduras Liga Nacional de Futbol",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Honduras/Honduras Liga Nacional de Futbol",
+      "event_count": 0
+    },
+    "715": {
+      "id": "715",
+      "name": "Hongrie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Hongrie",
+      "event_count": 0
+    },
+    "716": {
+      "id": "716",
+      "name": "Hongrie NB 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Hongrie/Hongrie NB 1",
+      "event_count": 0
+    },
+    "1155": {
+      "id": "1155",
+      "name": "Hongrie Magyar Kupa",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Hongrie/Hongrie Magyar Kupa",
+      "event_count": 0
+    },
+    "724": {
+      "id": "724",
+      "name": "Hongrie NB 2",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Hongrie/Hongrie NB 2",
+      "event_count": 0
+    },
+    "1587": {
+      "id": "1587",
+      "name": "Inde",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Inde",
+      "event_count": 0
+    },
+    "1588": {
+      "id": "1588",
+      "name": "Inde Super League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Inde/Inde Super League",
+      "event_count": 0
+    },
+    "679": {
+      "id": "679",
+      "name": "Irlande",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Irlande",
+      "event_count": 0
+    },
+    "680": {
+      "id": "680",
+      "name": "Irlande Premier Division",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Irlande/Irlande Premier Division",
+      "event_count": 0
+    },
+    "681": {
+      "id": "681",
+      "name": "Irlande First Division",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Irlande/Irlande First Division",
+      "event_count": 0
+    },
+    "640": {
+      "id": "640",
+      "name": "Irlande du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Irlande du Nord",
+      "event_count": 0
+    },
+    "1363": {
+      "id": "1363",
+      "name": "Irlande du Nord NIFL Premiership",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Irlande du Nord/Irlande du Nord NIFL Premiership",
+      "event_count": 0
+    },
+    "652": {
+      "id": "652",
+      "name": "Isra\u00ebl",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Isra\u00ebl",
+      "event_count": 0
+    },
+    "941": {
+      "id": "941",
+      "name": "Isra\u00ebl Ligat Ha'Al",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Isra\u00ebl/Isra\u00ebl Ligat Ha'Al",
+      "event_count": 0
+    },
+    "653": {
+      "id": "653",
+      "name": "Isra\u00ebl Liga Leumit",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Isra\u00ebl/Isra\u00ebl Liga Leumit",
+      "event_count": 0
+    },
+    "43": {
+      "id": "43",
+      "name": "Italie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Italie",
+      "event_count": 0
+    },
+    "139": {
+      "id": "139",
+      "name": "Italie Serie A",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Italie/Italie Serie A",
+      "event_count": 0
+    },
+    "140": {
+      "id": "140",
+      "name": "Italie Serie B",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Italie/Italie Serie B",
+      "event_count": 0
+    },
+    "25283": {
+      "id": "25283",
+      "name": "Italie Serie C",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Italie/Italie Serie C",
+      "event_count": 0
+    },
+    "483": {
+      "id": "483",
+      "name": "Japon",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Japon",
+      "event_count": 0
+    },
+    "527": {
+      "id": "527",
+      "name": "Japon J1 League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Japon/Japon J1 League",
+      "event_count": 0
+    },
+    "719": {
+      "id": "719",
+      "name": "Jordanie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Jordanie",
+      "event_count": 0
+    },
+    "720": {
+      "id": "720",
+      "name": "Jordanie Pro League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Jordanie/Jordanie Pro League",
+      "event_count": 0
+    },
+    "798": {
+      "id": "798",
+      "name": "Mac\u00e9doine du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mac\u00e9doine du Nord",
+      "event_count": 0
+    },
+    "799": {
+      "id": "799",
+      "name": "Mac\u00e9doine du Nord 1. MFL",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mac\u00e9doine du Nord/Mac\u00e9doine du Nord 1. MFL",
+      "event_count": 0
+    },
+    "626": {
+      "id": "626",
+      "name": "Mexique",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mexique",
+      "event_count": 0
+    },
+    "627": {
+      "id": "627",
+      "name": "Mexique Liga MX",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mexique/Mexique Liga MX",
+      "event_count": 0
+    },
+    "25287": {
+      "id": "25287",
+      "name": "Mexique Liga Expansion MX",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mexique/Mexique Liga Expansion MX",
+      "event_count": 0
+    },
+    "819": {
+      "id": "819",
+      "name": "Mexique Liga MX Femenil",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Mexique/Mexique Liga MX Femenil",
+      "event_count": 0
+    },
+    "1438": {
+      "id": "1438",
+      "name": "Panama",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Panama",
+      "event_count": 0
+    },
+    "1439": {
+      "id": "1439",
+      "name": "Panama Liga de Futbol",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Panama/Panama Liga de Futbol",
+      "event_count": 0
+    },
+    "607": {
+      "id": "607",
+      "name": "Paraguay",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Paraguay",
+      "event_count": 0
+    },
+    "608": {
+      "id": "608",
+      "name": "Paraguay Primera Divisi\u00f3n",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Paraguay/Paraguay Primera Divisi\u00f3n",
+      "event_count": 0
+    },
+    "1099": {
+      "id": "1099",
+      "name": "Pays de Galles",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pays de Galles",
+      "event_count": 0
+    },
+    "1100": {
+      "id": "1100",
+      "name": "Pays de Galles Cymru Premier",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pays de Galles/Pays de Galles Cymru Premier",
+      "event_count": 0
+    },
+    "891": {
+      "id": "891",
+      "name": "Pays-Bas",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pays-Bas",
+      "event_count": 0
+    },
+    "1014": {
+      "id": "1014",
+      "name": "Pays-Bas Eredivisie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pays-Bas/Pays-Bas Eredivisie",
+      "event_count": 0
+    },
+    "892": {
+      "id": "892",
+      "name": "Pays-Bas Eerste Divisie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pays-Bas/Pays-Bas Eerste Divisie",
+      "event_count": 0
+    },
+    "519": {
+      "id": "519",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pologne",
+      "event_count": 0
+    },
+    "520": {
+      "id": "520",
+      "name": "Pologne Ekstraklasa",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pologne/Pologne Ekstraklasa",
+      "event_count": 0
+    },
+    "521": {
+      "id": "521",
+      "name": "Pologne I liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Pologne/Pologne I liga",
+      "event_count": 0
+    },
+    "471": {
+      "id": "471",
+      "name": "Portugal",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Portugal",
+      "event_count": 0
+    },
+    "472": {
+      "id": "472",
+      "name": "Portugal Primeira Liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Portugal/Portugal Primeira Liga",
+      "event_count": 0
+    },
+    "475": {
+      "id": "475",
+      "name": "Portugal Segunda Liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Portugal/Portugal Segunda Liga",
+      "event_count": 0
+    },
+    "775": {
+      "id": "775",
+      "name": "P\u00e9rou",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/P\u00e9rou",
+      "event_count": 0
+    },
+    "776": {
+      "id": "776",
+      "name": "P\u00e9rou Liga 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/P\u00e9rou/P\u00e9rou Liga 1",
+      "event_count": 0
+    },
+    "490": {
+      "id": "490",
+      "name": "Roumanie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Roumanie",
+      "event_count": 0
+    },
+    "491": {
+      "id": "491",
+      "name": "Roumanie Liga 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Roumanie/Roumanie Liga 1",
+      "event_count": 0
+    },
+    "602": {
+      "id": "602",
+      "name": "Coupe de Roumanie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Roumanie/Coupe de Roumanie",
+      "event_count": 0
+    },
+    "686": {
+      "id": "686",
+      "name": "Serbie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Serbie",
+      "event_count": 0
+    },
+    "687": {
+      "id": "687",
+      "name": "Serbie SuperLiga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Serbie/Serbie SuperLiga",
+      "event_count": 0
+    },
+    "721": {
+      "id": "721",
+      "name": "Slovaquie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Slovaquie",
+      "event_count": 0
+    },
+    "788": {
+      "id": "788",
+      "name": "Slovaquie Super Liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Slovaquie/Slovaquie Super Liga",
+      "event_count": 0
+    },
+    "536": {
+      "id": "536",
+      "name": "Slov\u00e9nie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Slov\u00e9nie",
+      "event_count": 0
+    },
+    "537": {
+      "id": "537",
+      "name": "Slov\u00e9nie Prva Liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Slov\u00e9nie/Slov\u00e9nie Prva Liga",
+      "event_count": 0
+    },
+    "512": {
+      "id": "512",
+      "name": "Suisse",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Suisse",
+      "event_count": 0
+    },
+    "513": {
+      "id": "513",
+      "name": "Suisse Super League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Suisse/Suisse Super League",
+      "event_count": 0
+    },
+    "514": {
+      "id": "514",
+      "name": "Suisse Challenge League",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Suisse/Suisse Challenge League",
+      "event_count": 0
+    },
+    "622": {
+      "id": "622",
+      "name": "Tch\u00e9quie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Tch\u00e9quie",
+      "event_count": 0
+    },
+    "623": {
+      "id": "623",
+      "name": "Tch\u00e9quie Liga",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Tch\u00e9quie/Tch\u00e9quie Liga",
+      "event_count": 0
+    },
+    "1105": {
+      "id": "1105",
+      "name": "Tha\u00eflande",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Tha\u00eflande",
+      "event_count": 0
+    },
+    "1106": {
+      "id": "1106",
+      "name": "Tha\u00eflande League 1",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Tha\u00eflande/Tha\u00eflande League 1",
+      "event_count": 0
+    },
+    "510": {
+      "id": "510",
+      "name": "Turquie",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Turquie",
+      "event_count": 0
+    },
+    "511": {
+      "id": "511",
+      "name": "Turquie S\u00fcper Lig",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Turquie/Turquie S\u00fcper Lig",
+      "event_count": 0
+    },
+    "610": {
+      "id": "610",
+      "name": "Turquie 1. Lig",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Turquie/Turquie 1. Lig",
+      "event_count": 0
+    },
+    "792": {
+      "id": "792",
+      "name": "Uruguay",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Uruguay",
+      "event_count": 0
+    },
+    "793": {
+      "id": "793",
+      "name": "Uruguay Primera Division",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/Uruguay/Uruguay Primera Division",
+      "event_count": 0
+    },
+    "1365": {
+      "id": "1365",
+      "name": "V\u00e9n\u00e9zuela",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/V\u00e9n\u00e9zuela",
+      "event_count": 0
+    },
+    "1366": {
+      "id": "1366",
+      "name": "V\u00e9n\u00e9zuela Primera Divisi\u00f3n",
+      "type": "drilldownTag",
+      "path": "Sports/Soccer/V\u00e9n\u00e9zuela/V\u00e9n\u00e9zuela Primera Divisi\u00f3n",
+      "event_count": 0
+    },
+    "4": {
+      "id": "4",
+      "name": "Baseball",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball",
+      "event_count": 0
+    },
+    "594": {
+      "id": "594",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "597": {
+      "id": "597",
+      "name": "MLB",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball/Am\u00e9rique du Nord/MLB",
+      "event_count": 0
+    },
+    "25568": {
+      "id": "25568",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball/Monde",
+      "event_count": 0
+    },
+    "25856": {
+      "id": "25856",
+      "name": "Classique mondiale de baseball",
+      "type": "drilldownTag",
+      "path": "Sports/Baseball/Monde/Classique mondiale de baseball",
+      "event_count": 0
+    },
+    "5": {
+      "id": "5",
+      "name": "Basketball",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball",
+      "event_count": 0
+    },
+    "583": {
+      "id": "583",
+      "name": "Am\u00e9rique du Nord",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique du Nord",
+      "event_count": 0
+    },
+    "584": {
+      "id": "584",
+      "name": "NBA",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique du Nord/NBA",
+      "event_count": 0
+    },
+    "1597": {
+      "id": "1597",
+      "name": "NCAA",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique du Nord/NCAA",
+      "event_count": 0
+    },
+    "25354": {
+      "id": "25354",
+      "name": "WNBA",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique du Nord/WNBA",
+      "event_count": 0
+    },
+    "24845": {
+      "id": "24845",
+      "name": "NCAA Femmes",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique du Nord/NCAA Femmes",
+      "event_count": 0
+    },
+    "1486": {
+      "id": "1486",
+      "name": "Am\u00e9rique",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique",
+      "event_count": 0
+    },
+    "1487": {
+      "id": "1487",
+      "name": "Am\u00e9riques Ligue des Champions",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Am\u00e9rique/Am\u00e9riques Ligue des Champions",
+      "event_count": 0
+    },
+    "1520": {
+      "id": "1520",
+      "name": "Argentine",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Argentine",
+      "event_count": 0
+    },
+    "22927": {
+      "id": "22927",
+      "name": "Argentine National Basketball League A",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Argentine/Argentine National Basketball League A",
+      "event_count": 0
+    },
+    "1703": {
+      "id": "1703",
+      "name": "Australie",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Australie",
+      "event_count": 0
+    },
+    "1704": {
+      "id": "1704",
+      "name": "Australie NBL",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Australie/Australie NBL",
+      "event_count": 0
+    },
+    "1543": {
+      "id": "1543",
+      "name": "Br\u00e9sil",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Br\u00e9sil",
+      "event_count": 0
+    },
+    "1544": {
+      "id": "1544",
+      "name": "Br\u00e9sil NBB",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Br\u00e9sil/Br\u00e9sil NBB",
+      "event_count": 0
+    },
+    "1159": {
+      "id": "1159",
+      "name": "Croatie",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Croatie",
+      "event_count": 0
+    },
+    "1160": {
+      "id": "1160",
+      "name": "Croatie Ligue A1",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Croatie/Croatie Ligue A1",
+      "event_count": 0
+    },
+    "1353": {
+      "id": "1353",
+      "name": "Danemark",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Danemark",
+      "event_count": 0
+    },
+    "1354": {
+      "id": "1354",
+      "name": "Danemark Basketligaen",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Danemark/Danemark Basketligaen",
+      "event_count": 0
+    },
+    "1068": {
+      "id": "1068",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Europ\u00e9en",
+      "event_count": 0
+    },
+    "1069": {
+      "id": "1069",
+      "name": "Euroligue",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Europ\u00e9en/Euroligue",
+      "event_count": 0
+    },
+    "1357": {
+      "id": "1357",
+      "name": "Ligue adriatique",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Europ\u00e9en/Ligue adriatique",
+      "event_count": 0
+    },
+    "24974": {
+      "id": "24974",
+      "name": "ULEB EuroCoupe",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Europ\u00e9en/ULEB EuroCoupe",
+      "event_count": 0
+    },
+    "22897": {
+      "id": "22897",
+      "name": "BNXT League",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Europ\u00e9en/BNXT League",
+      "event_count": 0
+    },
+    "22896": {
+      "id": "22896",
+      "name": "FIBA EuroCoupe Femmes",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Europ\u00e9en/FIBA EuroCoupe Femmes",
+      "event_count": 0
+    },
+    "1163": {
+      "id": "1163",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/France",
+      "event_count": 0
+    },
+    "1369": {
+      "id": "1369",
+      "name": "France LNB Pro B",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/France/France LNB Pro B",
+      "event_count": 0
+    },
+    "1370": {
+      "id": "1370",
+      "name": "Gr\u00e8ce",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Gr\u00e8ce",
+      "event_count": 0
+    },
+    "1371": {
+      "id": "1371",
+      "name": "Gr\u00e8ce A1 Ethniki",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Gr\u00e8ce/Gr\u00e8ce A1 Ethniki",
+      "event_count": 0
+    },
+    "923": {
+      "id": "923",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Pologne",
+      "event_count": 0
+    },
+    "924": {
+      "id": "924",
+      "name": "Pologne Ekstraliga",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Pologne/Pologne Ekstraliga",
+      "event_count": 0
+    },
+    "1334": {
+      "id": "1334",
+      "name": "R\u00e9publique de Cor\u00e9e",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/R\u00e9publique de Cor\u00e9e",
+      "event_count": 0
+    },
+    "1335": {
+      "id": "1335",
+      "name": "Ligue de la R\u00e9publique de Cor\u00e9e",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/R\u00e9publique de Cor\u00e9e/Ligue de la R\u00e9publique de Cor\u00e9e",
+      "event_count": 0
+    },
+    "1474": {
+      "id": "1474",
+      "name": "Su\u00e8de",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Su\u00e8de",
+      "event_count": 0
+    },
+    "1475": {
+      "id": "1475",
+      "name": "Su\u00e8de Basketligan",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Su\u00e8de/Su\u00e8de Basketligan",
+      "event_count": 0
+    },
+    "1224": {
+      "id": "1224",
+      "name": "Turquie",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Turquie",
+      "event_count": 0
+    },
+    "1225": {
+      "id": "1225",
+      "name": "Turquie BSL",
+      "type": "drilldownTag",
+      "path": "Sports/Basketball/Turquie/Turquie BSL",
+      "event_count": 0
+    },
+    "12": {
+      "id": "12",
+      "name": "Tennis",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis",
+      "event_count": 0
+    },
+    "938": {
+      "id": "938",
+      "name": "Grand Chelem",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem",
+      "event_count": 0
+    },
+    "1200": {
+      "id": "1200",
+      "name": "Roland-Garros, Femmes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Roland-Garros, Femmes, Simple",
+      "event_count": 0
+    },
+    "1192": {
+      "id": "1192",
+      "name": "Roland-Garros, Hommes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Roland-Garros, Hommes, Simple",
+      "event_count": 0
+    },
+    "22128": {
+      "id": "22128",
+      "name": "Wimbledon, Femmes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Wimbledon, Femmes, Simple",
+      "event_count": 0
+    },
+    "22122": {
+      "id": "22122",
+      "name": "Wimbledon, Hommes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Wimbledon, Hommes, Simple",
+      "event_count": 0
+    },
+    "939": {
+      "id": "939",
+      "name": "Internationaux des \u00c9tats-Unis, Femmes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Internationaux des \u00c9tats-Unis, Femmes, Simple",
+      "event_count": 0
+    },
+    "22481": {
+      "id": "22481",
+      "name": "Internationaux des \u00c9tats-Unis, Hommes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Internationaux des \u00c9tats-Unis, Hommes, Simple",
+      "event_count": 0
+    },
+    "1695": {
+      "id": "1695",
+      "name": "Open d'Australie, Femmes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Open d'Australie, Femmes, Simple",
+      "event_count": 0
+    },
+    "22926": {
+      "id": "22926",
+      "name": "Open d'Australie, Hommes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/Grand Chelem/Open d'Australie, Hommes, Simple",
+      "event_count": 0
+    },
+    "896": {
+      "id": "896",
+      "name": "ATP Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour",
+      "event_count": 0
+    },
+    "25835": {
+      "id": "25835",
+      "name": "ATP Buenos Aires, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour/ATP Buenos Aires, Simple",
+      "event_count": 0
+    },
+    "23224": {
+      "id": "23224",
+      "name": "ATP Dallas, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour/ATP Dallas, Simple",
+      "event_count": 0
+    },
+    "23215": {
+      "id": "23215",
+      "name": "ATP Rotterdam, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour/ATP Rotterdam, Simple",
+      "event_count": 0
+    },
+    "25843": {
+      "id": "25843",
+      "name": "ATP Buenos Aires, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour/ATP Buenos Aires, Double",
+      "event_count": 0
+    },
+    "23223": {
+      "id": "23223",
+      "name": "ATP Dallas, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour/ATP Dallas, Double",
+      "event_count": 0
+    },
+    "23216": {
+      "id": "23216",
+      "name": "ATP Rotterdam, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour/ATP Rotterdam, Double",
+      "event_count": 0
+    },
+    "25750": {
+      "id": "25750",
+      "name": "ATP - Paris sp\u00e9ciaux",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Tour/ATP - Paris sp\u00e9ciaux",
+      "event_count": 0
+    },
+    "47": {
+      "id": "47",
+      "name": "WTA Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/WTA Tour",
+      "event_count": 0
+    },
+    "25832": {
+      "id": "25832",
+      "name": "WTA Doha, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/WTA Tour/WTA Doha, Simple",
+      "event_count": 0
+    },
+    "23260": {
+      "id": "23260",
+      "name": "WTA Doha, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/WTA Tour/WTA Doha, Double",
+      "event_count": 0
+    },
+    "24869": {
+      "id": "24869",
+      "name": "WTA 125 Oeiras, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/WTA Tour/WTA 125 Oeiras, Simple",
+      "event_count": 0
+    },
+    "24874": {
+      "id": "24874",
+      "name": "WTA 125 Oeiras, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/WTA Tour/WTA 125 Oeiras, Double",
+      "event_count": 0
+    },
+    "25749": {
+      "id": "25749",
+      "name": "WTA - Paris sp\u00e9ciaux",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/WTA Tour/WTA - Paris sp\u00e9ciaux",
+      "event_count": 0
+    },
+    "845": {
+      "id": "845",
+      "name": "ATP Challenger Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour",
+      "event_count": 0
+    },
+    "25800": {
+      "id": "25800",
+      "name": "ATP Challenger Brisbane 2, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Brisbane 2, Simple",
+      "event_count": 0
+    },
+    "24247": {
+      "id": "24247",
+      "name": "ATP Challenger Chennai, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Chennai, Simple",
+      "event_count": 0
+    },
+    "25867": {
+      "id": "25867",
+      "name": "ATP Challenger Pau, simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Pau, simple",
+      "event_count": 0
+    },
+    "25841": {
+      "id": "25841",
+      "name": "ATP Challenger Tenerife 2 Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Tenerife 2 Simple",
+      "event_count": 0
+    },
+    "25806": {
+      "id": "25806",
+      "name": "ATP Challenger Brisbane 2, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Brisbane 2, Double",
+      "event_count": 0
+    },
+    "24248": {
+      "id": "24248",
+      "name": "ATP Challenger Chennai, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Chennai, Double",
+      "event_count": 0
+    },
+    "25872": {
+      "id": "25872",
+      "name": "ATP Challenger Pau, double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Pau, double",
+      "event_count": 0
+    },
+    "25849": {
+      "id": "25849",
+      "name": "ATP Challenger Tenerife 2 Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis/ATP Challenger Tour/ATP Challenger Tenerife 2 Double",
+      "event_count": 0
+    },
+    "7": {
+      "id": "7",
+      "name": "Golf",
+      "type": "drilldownTag",
+      "path": "Sports/Golf",
+      "event_count": 0
+    },
+    "23": {
+      "id": "23",
+      "name": "PGA Tour",
+      "type": "drilldownTag",
+      "path": "Sports/Golf/PGA Tour",
+      "event_count": 0
+    },
+    "24208": {
+      "id": "24208",
+      "name": "AT&T Pebble Beach Pro-Am",
+      "type": "drilldownTag",
+      "path": "Sports/Golf/PGA Tour/AT&T Pebble Beach Pro-Am",
+      "event_count": 0
+    },
+    "23585": {
+      "id": "23585",
+      "name": "LIV Golf",
+      "type": "drilldownTag",
+      "path": "Sports/Golf/LIV Golf",
+      "event_count": 0
+    },
+    "24359": {
+      "id": "24359",
+      "name": "LIV Golf Adelaide",
+      "type": "drilldownTag",
+      "path": "Sports/Golf/LIV Golf/LIV Golf Adelaide",
+      "event_count": 0
+    },
+    "24581": {
+      "id": "24581",
+      "name": "CMM bonifi\u00e9s",
+      "type": "drilldownTag",
+      "path": "Sports/CMM bonifi\u00e9s",
+      "event_count": 0
+    },
+    "24633": {
+      "id": "24633",
+      "name": "Tous les CMM bonifi\u00e9s",
+      "type": "drilldownTag",
+      "path": "Sports/CMM bonifi\u00e9s/Tous les CMM bonifi\u00e9s",
+      "event_count": 0
+    },
+    "24634": {
+      "id": "24634",
+      "name": "CMM bonifi\u00e9s",
+      "type": "drilldownTag",
+      "path": "Sports/CMM bonifi\u00e9s/Tous les CMM bonifi\u00e9s/CMM bonifi\u00e9s",
+      "event_count": 0
+    },
+    "476": {
+      "id": "476",
+      "name": "Esports",
+      "type": "drilldownTag",
+      "path": "Sports/Esports",
+      "event_count": 0
+    },
+    "477": {
+      "id": "477",
+      "name": "CS:GO",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/CS:GO",
+      "event_count": 0
+    },
+    "24667": {
+      "id": "24667",
+      "name": "European Pro League",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/CS:GO/European Pro League",
+      "event_count": 0
+    },
+    "25853": {
+      "id": "25853",
+      "name": "[CS] PGL Cluj-Napoca",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/CS:GO/[CS] PGL Cluj-Napoca",
+      "event_count": 0
+    },
+    "479": {
+      "id": "479",
+      "name": "Dota 2",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Dota 2",
+      "event_count": 0
+    },
+    "25175": {
+      "id": "25175",
+      "name": "DOTA CCT Dota2",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Dota 2/DOTA CCT Dota2",
+      "event_count": 0
+    },
+    "25202": {
+      "id": "25202",
+      "name": "European Pro League",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Dota 2/European Pro League",
+      "event_count": 0
+    },
+    "25612": {
+      "id": "25612",
+      "name": "[DOTA] BLAST Slam",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Dota 2/[DOTA] BLAST Slam",
+      "event_count": 0
+    },
+    "26477": {
+      "id": "26477",
+      "name": "[DOTA] DreamLeague Division 2",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Dota 2/[DOTA] DreamLeague Division 2",
+      "event_count": 0
+    },
+    "25739": {
+      "id": "25739",
+      "name": "[DOTA] EPL World Series: SEA",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Dota 2/[DOTA] EPL World Series: SEA",
+      "event_count": 0
+    },
+    "557": {
+      "id": "557",
+      "name": "League of Legends",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends",
+      "event_count": 0
+    },
+    "25463": {
+      "id": "25463",
+      "name": "Hitpoint Winter",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/Hitpoint Winter",
+      "event_count": 0
+    },
+    "25102": {
+      "id": "25102",
+      "name": "LoL CBLOL",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/LoL CBLOL",
+      "event_count": 0
+    },
+    "22219": {
+      "id": "22219",
+      "name": "LoL LFL",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/LoL LFL",
+      "event_count": 0
+    },
+    "25097": {
+      "id": "25097",
+      "name": "LoL TCL",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/LoL TCL",
+      "event_count": 0
+    },
+    "25811": {
+      "id": "25811",
+      "name": "[LoL] Esports Balkan League",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/[LoL] Esports Balkan League",
+      "event_count": 0
+    },
+    "25717": {
+      "id": "25717",
+      "name": "[LoL] LCK Cup",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/[LoL] LCK Cup",
+      "event_count": 0
+    },
+    "25742": {
+      "id": "25742",
+      "name": "[LoL] LCP",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/[LoL] LCP",
+      "event_count": 0
+    },
+    "559": {
+      "id": "559",
+      "name": "[LoL] LCS",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/[LoL] LCS",
+      "event_count": 0
+    },
+    "22192": {
+      "id": "22192",
+      "name": "[LoL] Prime League Pro",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/[LoL] Prime League Pro",
+      "event_count": 0
+    },
+    "26689": {
+      "id": "26689",
+      "name": "[LoL] Rift Legends",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/League of Legends/[LoL] Rift Legends",
+      "event_count": 0
+    },
+    "1022": {
+      "id": "1022",
+      "name": "Rainbow Six",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Rainbow Six",
+      "event_count": 0
+    },
+    "1660": {
+      "id": "1660",
+      "name": "[R6] Six invitational",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/Rainbow Six/[R6] Six invitational",
+      "event_count": 0
+    },
+    "25630": {
+      "id": "25630",
+      "name": "VALORANT",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/VALORANT",
+      "event_count": 0
+    },
+    "25747": {
+      "id": "25747",
+      "name": "[VALORANT] VCL DACH",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/VALORANT/[VALORANT] VCL DACH",
+      "event_count": 0
+    },
+    "25735": {
+      "id": "25735",
+      "name": "[VALORANT] VCT Americas",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/VALORANT/[VALORANT] VCT Americas",
+      "event_count": 0
+    },
+    "25732": {
+      "id": "25732",
+      "name": "[VALORANT] VCT EMEA",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/VALORANT/[VALORANT] VCT EMEA",
+      "event_count": 0
+    },
+    "25743": {
+      "id": "25743",
+      "name": "[VALORANT] VCT Pacific",
+      "type": "drilldownTag",
+      "path": "Sports/Esports/VALORANT/[VALORANT] VCT Pacific",
+      "event_count": 0
+    },
+    "6": {
+      "id": "6",
+      "name": "Boxe",
+      "type": "drilldownTag",
+      "path": "Sports/Boxe",
+      "event_count": 0
+    },
+    "749": {
+      "id": "749",
+      "name": "Toute la boxe",
+      "type": "drilldownTag",
+      "path": "Sports/Boxe/Toute la boxe",
+      "event_count": 0
+    },
+    "25285": {
+      "id": "25285",
+      "name": "Boxe professionnelle",
+      "type": "drilldownTag",
+      "path": "Sports/Boxe/Toute la boxe/Boxe professionnelle",
+      "event_count": 0
+    },
+    "549": {
+      "id": "549",
+      "name": "Cricket",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket",
+      "event_count": 0
+    },
+    "21814": {
+      "id": "21814",
+      "name": "Afrique du Sud",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Afrique du Sud",
+      "event_count": 0
+    },
+    "25524": {
+      "id": "25524",
+      "name": "Afrique du Sud First Class CSA 4-Day Series Division 1",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Afrique du Sud/Afrique du Sud First Class CSA 4-Day Series Division 1",
+      "event_count": 0
+    },
+    "1063": {
+      "id": "1063",
+      "name": "Inde",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Inde",
+      "event_count": 0
+    },
+    "1064": {
+      "id": "1064",
+      "name": "Inde Premier League",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Inde/Inde Premier League",
+      "event_count": 0
+    },
+    "1198": {
+      "id": "1198",
+      "name": "Internationale",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Internationale",
+      "event_count": 0
+    },
+    "25193": {
+      "id": "25193",
+      "name": "T20 Series Femmes",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Internationale/T20 Series Femmes",
+      "event_count": 0
+    },
+    "22830": {
+      "id": "22830",
+      "name": "Twenty20 Coupe du monde",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Internationale/Twenty20 Coupe du monde",
+      "event_count": 0
+    },
+    "22325": {
+      "id": "22325",
+      "name": "T20 Series",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Internationale/T20 Series",
+      "event_count": 0
+    },
+    "25817": {
+      "id": "25817",
+      "name": "Nouvelle-Z\u00e9lande",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Nouvelle-Z\u00e9lande",
+      "event_count": 0
+    },
+    "25818": {
+      "id": "25818",
+      "name": "Nouvelle-Z\u00e9lande Ford Trophy",
+      "type": "drilldownTag",
+      "path": "Sports/Cricket/Nouvelle-Z\u00e9lande/Nouvelle-Z\u00e9lande Ford Trophy",
+      "event_count": 0
+    },
+    "21962": {
+      "id": "21962",
+      "name": "Curling",
+      "type": "drilldownTag",
+      "path": "Sports/Curling",
+      "event_count": 0
+    },
+    "23330": {
+      "id": "23330",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Curling/Monde",
+      "event_count": 0
+    },
+    "26612": {
+      "id": "26612",
+      "name": "Jeux Olympiques",
+      "type": "drilldownTag",
+      "path": "Sports/Curling/Monde/Jeux Olympiques",
+      "event_count": 0
+    },
+    "501": {
+      "id": "501",
+      "name": "Fl\u00e9chettes",
+      "type": "drilldownTag",
+      "path": "Sports/Fl\u00e9chettes",
+      "event_count": 0
+    },
+    "578": {
+      "id": "578",
+      "name": "Internationale",
+      "type": "drilldownTag",
+      "path": "Sports/Fl\u00e9chettes/Internationale",
+      "event_count": 0
+    },
+    "25815": {
+      "id": "25815",
+      "name": "PDC Premier League",
+      "type": "drilldownTag",
+      "path": "Sports/Fl\u00e9chettes/Internationale/PDC Premier League",
+      "event_count": 0
+    },
+    "550": {
+      "id": "550",
+      "name": "Handball",
+      "type": "drilldownTag",
+      "path": "Sports/Handball",
+      "event_count": 0
+    },
+    "986": {
+      "id": "986",
+      "name": "Danemark",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Danemark",
+      "event_count": 0
+    },
+    "987": {
+      "id": "987",
+      "name": "Danemark Handbold Ligaen",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Danemark/Danemark Handbold Ligaen",
+      "event_count": 0
+    },
+    "973": {
+      "id": "973",
+      "name": "Espagne",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Espagne",
+      "event_count": 0
+    },
+    "974": {
+      "id": "974",
+      "name": "Espagne Liga Asobal",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Espagne/Espagne Liga Asobal",
+      "event_count": 0
+    },
+    "1057": {
+      "id": "1057",
+      "name": "Europe",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Europe",
+      "event_count": 0
+    },
+    "1631": {
+      "id": "1631",
+      "name": "EHF Ligue d'Europe",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Europe/EHF Ligue d'Europe",
+      "event_count": 0
+    },
+    "1088": {
+      "id": "1088",
+      "name": "EHF Ligue des champions",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Europe/EHF Ligue des champions",
+      "event_count": 0
+    },
+    "1058": {
+      "id": "1058",
+      "name": "EHF Ligue des champions Femmes",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/Europe/EHF Ligue des champions Femmes",
+      "event_count": 0
+    },
+    "1194": {
+      "id": "1194",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/France",
+      "event_count": 0
+    },
+    "1195": {
+      "id": "1195",
+      "name": "France Championnat D1",
+      "type": "drilldownTag",
+      "path": "Sports/Handball/France/France Championnat D1",
+      "event_count": 0
+    },
+    "24949": {
+      "id": "24949",
+      "name": "Lacrosse",
+      "type": "drilldownTag",
+      "path": "Sports/Lacrosse",
+      "event_count": 0
+    },
+    "24950": {
+      "id": "24950",
+      "name": "Etats-Unis",
+      "type": "drilldownTag",
+      "path": "Sports/Lacrosse/Etats-Unis",
+      "event_count": 0
+    },
+    "25224": {
+      "id": "25224",
+      "name": "Ligue nationale de crosse",
+      "type": "drilldownTag",
+      "path": "Sports/Lacrosse/Etats-Unis/Ligue nationale de crosse",
+      "event_count": 0
+    },
+    "9": {
+      "id": "9",
+      "name": "MMA",
+      "type": "drilldownTag",
+      "path": "Sports/MMA",
+      "event_count": 0
+    },
+    "32": {
+      "id": "32",
+      "name": "Tous les MMA",
+      "type": "drilldownTag",
+      "path": "Sports/MMA/Tous les MMA",
+      "event_count": 0
+    },
+    "93": {
+      "id": "93",
+      "name": "UFC",
+      "type": "drilldownTag",
+      "path": "Sports/MMA/Tous les MMA/UFC",
+      "event_count": 0
+    },
+    "21818": {
+      "id": "21818",
+      "name": "Non sportif",
+      "type": "drilldownTag",
+      "path": "Sports/Non sportif",
+      "event_count": 0
+    },
+    "21819": {
+      "id": "21819",
+      "name": "Cin\u00e9ma & T\u00e9l\u00e9vision",
+      "type": "drilldownTag",
+      "path": "Sports/Non sportif/Cin\u00e9ma & T\u00e9l\u00e9vision",
+      "event_count": 0
+    },
+    "21922": {
+      "id": "21922",
+      "name": "Oscars",
+      "type": "drilldownTag",
+      "path": "Sports/Non sportif/Cin\u00e9ma & T\u00e9l\u00e9vision/Oscars",
+      "event_count": 0
+    },
+    "26642": {
+      "id": "26642",
+      "name": "SAG",
+      "type": "drilldownTag",
+      "path": "Sports/Non sportif/Cin\u00e9ma & T\u00e9l\u00e9vision/SAG",
+      "event_count": 0
+    },
+    "25860": {
+      "id": "25860",
+      "name": "BAFTAs",
+      "type": "drilldownTag",
+      "path": "Sports/Non sportif/Cin\u00e9ma & T\u00e9l\u00e9vision/BAFTAs",
+      "event_count": 0
+    },
+    "523": {
+      "id": "523",
+      "name": "Rugby League",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League",
+      "event_count": 0
+    },
+    "827": {
+      "id": "827",
+      "name": "Angleterre",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Angleterre",
+      "event_count": 0
+    },
+    "828": {
+      "id": "828",
+      "name": "Angleterre Super League",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Angleterre/Angleterre Super League",
+      "event_count": 0
+    },
+    "576": {
+      "id": "576",
+      "name": "Australie",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Australie",
+      "event_count": 0
+    },
+    "1308": {
+      "id": "1308",
+      "name": "Australie National Rugby League",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Australie/Australie National Rugby League",
+      "event_count": 0
+    },
+    "25837": {
+      "id": "25837",
+      "name": "NRL All Star Game",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Australie/NRL All Star Game",
+      "event_count": 0
+    },
+    "25855": {
+      "id": "25855",
+      "name": "NRL Preseason",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Australie/NRL Preseason",
+      "event_count": 0
+    },
+    "23997": {
+      "id": "23997",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Monde",
+      "event_count": 0
+    },
+    "26687": {
+      "id": "26687",
+      "name": "World Club Series",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby League/Monde/World Club Series",
+      "event_count": 0
+    },
+    "540": {
+      "id": "540",
+      "name": "Rugby Union",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union",
+      "event_count": 0
+    },
+    "855": {
+      "id": "855",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/Europ\u00e9en",
+      "event_count": 0
+    },
+    "1143": {
+      "id": "1143",
+      "name": "Tournoi des Six Nations",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/Europ\u00e9en/Tournoi des Six Nations",
+      "event_count": 0
+    },
+    "857": {
+      "id": "857",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/France",
+      "event_count": 0
+    },
+    "1003": {
+      "id": "1003",
+      "name": "France Pro D2",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/France/France Pro D2",
+      "event_count": 0
+    },
+    "858": {
+      "id": "858",
+      "name": "France Top 14",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/France/France Top 14",
+      "event_count": 0
+    },
+    "541": {
+      "id": "541",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/Monde",
+      "event_count": 0
+    },
+    "25783": {
+      "id": "25783",
+      "name": "Super Rugby Pacific",
+      "type": "drilldownTag",
+      "path": "Sports/Rugby Union/Monde/Super Rugby Pacific",
+      "event_count": 0
+    },
+    "543": {
+      "id": "543",
+      "name": "Snooker",
+      "type": "drilldownTag",
+      "path": "Sports/Snooker",
+      "event_count": 0
+    },
+    "746": {
+      "id": "746",
+      "name": "Monde",
+      "type": "drilldownTag",
+      "path": "Sports/Snooker/Monde",
+      "event_count": 0
+    },
+    "25694": {
+      "id": "25694",
+      "name": "World Open",
+      "type": "drilldownTag",
+      "path": "Sports/Snooker/Monde/World Open",
+      "event_count": 0
+    },
+    "23190": {
+      "id": "23190",
+      "name": "Sports d'hiver",
+      "type": "drilldownTag",
+      "path": "Sports/Sports d'hiver",
+      "event_count": 0
+    },
+    "26685": {
+      "id": "26685",
+      "name": "Jeux olympiques",
+      "type": "drilldownTag",
+      "path": "Sports/Sports d'hiver/Jeux olympiques",
+      "event_count": 0
+    },
+    "26686": {
+      "id": "26686",
+      "name": "Jeux olympiques",
+      "type": "drilldownTag",
+      "path": "Sports/Sports d'hiver/Jeux olympiques/Jeux olympiques",
+      "event_count": 0
+    },
+    "10": {
+      "id": "10",
+      "name": "Sports motoris\u00e9s",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s",
+      "event_count": 0
+    },
+    "789": {
+      "id": "789",
+      "name": "Formule 1",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s/Formule 1",
+      "event_count": 0
+    },
+    "790": {
+      "id": "790",
+      "name": "Formule 1",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s/Formule 1/Formule 1",
+      "event_count": 0
+    },
+    "35": {
+      "id": "35",
+      "name": "NASCAR",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s/NASCAR",
+      "event_count": 0
+    },
+    "25374": {
+      "id": "25374",
+      "name": "NASCAR",
+      "type": "drilldownTag",
+      "path": "Sports/Sports motoris\u00e9s/NASCAR/NASCAR",
+      "event_count": 0
+    },
+    "580": {
+      "id": "580",
+      "name": "Tennis de table",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table",
+      "event_count": 0
+    },
+    "25947": {
+      "id": "25947",
+      "name": "WTT Star Contender",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table/WTT Star Contender",
+      "event_count": 0
+    },
+    "25957": {
+      "id": "25957",
+      "name": "WTT Star Contender Chennai, Femmes, Double",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table/WTT Star Contender/WTT Star Contender Chennai, Femmes, Double",
+      "event_count": 0
+    },
+    "25948": {
+      "id": "25948",
+      "name": "WTT Star Contender Chennai, Femmes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table/WTT Star Contender/WTT Star Contender Chennai, Femmes, Simple",
+      "event_count": 0
+    },
+    "25949": {
+      "id": "25949",
+      "name": "WTT Star Contender Chennai, Hommes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table/WTT Star Contender/WTT Star Contender Chennai, Hommes, Simple",
+      "event_count": 0
+    },
+    "25959": {
+      "id": "25959",
+      "name": "WTT Star Contender Chennai, Hommes, Simple",
+      "type": "drilldownTag",
+      "path": "Sports/Tennis de table/WTT Star Contender/WTT Star Contender Chennai, Hommes, Simple",
+      "event_count": 0
+    },
+    "552": {
+      "id": "552",
+      "name": "Volleyball",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball",
+      "event_count": 0
+    },
+    "1726": {
+      "id": "1726",
+      "name": "Argentine",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Argentine",
+      "event_count": 0
+    },
+    "1727": {
+      "id": "1727",
+      "name": "Argentine - Serie A1",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Argentine/Argentine - Serie A1",
+      "event_count": 0
+    },
+    "1482": {
+      "id": "1482",
+      "name": "Br\u00e9sil",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Br\u00e9sil",
+      "event_count": 0
+    },
+    "1483": {
+      "id": "1483",
+      "name": "Br\u00e9sil - Superliga",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Br\u00e9sil/Br\u00e9sil - Superliga",
+      "event_count": 0
+    },
+    "1542": {
+      "id": "1542",
+      "name": "Br\u00e9sil - Superliga (F)",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Br\u00e9sil/Br\u00e9sil - Superliga (F)",
+      "event_count": 0
+    },
+    "965": {
+      "id": "965",
+      "name": "Europ\u00e9en",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Europ\u00e9en",
+      "event_count": 0
+    },
+    "1203": {
+      "id": "1203",
+      "name": "CEV Ligue des Champions",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Europ\u00e9en/CEV Ligue des Champions",
+      "event_count": 0
+    },
+    "1274": {
+      "id": "1274",
+      "name": "Finlande",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Finlande",
+      "event_count": 0
+    },
+    "1275": {
+      "id": "1275",
+      "name": "Finlande - Mestaruusliiga",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Finlande/Finlande - Mestaruusliiga",
+      "event_count": 0
+    },
+    "1182": {
+      "id": "1182",
+      "name": "France",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/France",
+      "event_count": 0
+    },
+    "1288": {
+      "id": "1288",
+      "name": "France - Ligue A",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/France/France - Ligue A",
+      "event_count": 0
+    },
+    "1417": {
+      "id": "1417",
+      "name": "Gr\u00e8ce",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Gr\u00e8ce",
+      "event_count": 0
+    },
+    "1418": {
+      "id": "1418",
+      "name": "Gr\u00e8ce - Volleyleague",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Gr\u00e8ce/Gr\u00e8ce - Volleyleague",
+      "event_count": 0
+    },
+    "1419": {
+      "id": "1419",
+      "name": "Gr\u00e8ce - Ligue A1 (F)",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Gr\u00e8ce/Gr\u00e8ce - Ligue A1 (F)",
+      "event_count": 0
+    },
+    "1429": {
+      "id": "1429",
+      "name": "Pays-Bas",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Pays-Bas",
+      "event_count": 0
+    },
+    "1430": {
+      "id": "1430",
+      "name": "Pays-Bas - Eredivisie (F)",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Pays-Bas/Pays-Bas - Eredivisie (F)",
+      "event_count": 0
+    },
+    "1046": {
+      "id": "1046",
+      "name": "Pologne",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Pologne",
+      "event_count": 0
+    },
+    "1047": {
+      "id": "1047",
+      "name": "Pologne - PlusLiga",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Pologne/Pologne - PlusLiga",
+      "event_count": 0
+    },
+    "1147": {
+      "id": "1147",
+      "name": "Pologne - Ligue de volleyball (F)",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Pologne/Pologne - Ligue de volleyball (F)",
+      "event_count": 0
+    },
+    "1423": {
+      "id": "1423",
+      "name": "Suisse",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Suisse",
+      "event_count": 0
+    },
+    "1424": {
+      "id": "1424",
+      "name": "Suisse - NLA (F)",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Suisse/Suisse - NLA (F)",
+      "event_count": 0
+    },
+    "1165": {
+      "id": "1165",
+      "name": "Tch\u00e9quie",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Tch\u00e9quie",
+      "event_count": 0
+    },
+    "1167": {
+      "id": "1167",
+      "name": "Tch\u00e9quie - Extraliga (F)",
+      "type": "drilldownTag",
+      "path": "Sports/Volleyball/Tch\u00e9quie/Tch\u00e9quie - Extraliga (F)",
+      "event_count": 0
+    }
+  }
+}
